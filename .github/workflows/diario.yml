@@ -1,0 +1,28 @@
+name: Búsqueda diaria de cursos
+
+on:
+  schedule:
+    - cron: "0 12 * * *"   # todos los días a las 7:00 a. m. hora de Lima
+  workflow_dispatch: {}      # también se puede lanzar a mano desde la pestaña Actions
+
+permissions:
+  contents: write
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Buscar cursos
+        run: python radar.py --max-detalles 80
+      - name: Guardar resultados
+        run: |
+          git config user.name "radar-cursos"
+          git config user.email "radar-cursos@users.noreply.github.com"
+          git add data docs
+          git diff --cached --quiet || git commit -m "Búsqueda diaria $(date -u +%F)"
+          git push

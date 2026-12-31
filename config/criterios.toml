@@ -1,0 +1,39 @@
+# Criterios de relevancia del radar. Son editables: cambia palabras, pesos o umbrales.
+# Puntaje = suma de temas encontrados + señales positivas - señales negativas.
+
+[umbrales]
+muy_relevante = 7      # puntaje desde el cual un curso va arriba de la lista
+relevante = 4          # puntaje desde el cual se muestra como relevante
+horas_minimas = 10     # cursos con menos horas declaradas se penalizan
+horas_buenas = 20      # cursos con estas horas o más suman puntos
+horas_especializacion = 100
+
+# Temas de interés. Cada tema suma su peso una sola vez si aparece cualquiera de sus palabras.
+[temas]
+"Gestión y fiscalización ambiental" = { peso = 4, palabras = ["fiscalización ambiental", "gestión ambiental", "supervisión ambiental", "monitoreo ambiental", "calidad ambiental", "evaluación ambiental", "impacto ambiental", "certificación ambiental"] }
+"Normativa e instrumentos de gestión ambiental" = { peso = 3, palabras = ["instrumento de gestión ambiental", "instrumentos de gestión ambiental", "iga", "eia", "normativa ambiental", "derecho ambiental", "regulación ambiental", "pas ambiental", "procedimiento administrativo sancionador"] }
+"Residuos sólidos y economía circular" = { peso = 3, palabras = ["residuos sólidos", "residuos", "sigersol", "economía circular", "reciclaje", "ecoeficiencia"] }
+"Agua y saneamiento" = { peso = 2, palabras = ["recursos hídricos", "agua potable", "saneamiento", "calidad del agua", "aguas residuales", "cuencas"] }
+"Gestión del riesgo de desastres y clima" = { peso = 3, palabras = ["gestión del riesgo", "riesgo de desastres", "grd", "fenómeno el niño", "cambio climático", "adaptación", "servicios climáticos", "emergencias"] }
+"Salud ambiental y vectores" = { peso = 4, palabras = ["salud ambiental", "dengue", "vector", "vectorial", "metaxénica", "arbovirus", "aedes", "zoonosis", "vigilancia epidemiológica", "control de enfermedades transmisibles", "toxicología"] }
+"Seguridad y salud en el trabajo" = { peso = 3, palabras = ["seguridad y salud en el trabajo", "sst", "salud ocupacional", "prevención de riesgos laborales", "riesgos laborales", "ergonómic", "ssoma", "riesgo químico"] }
+"Bosques, biodiversidad y áreas protegidas" = { peso = 2, palabras = ["forestal", "fauna silvestre", "biodiversidad", "áreas naturales protegidas", "ecosistemas", "regencia"] }
+"Herramientas técnicas" = { peso = 1, palabras = ["sig", "gis", "teledetección", "satelital", "python", "análisis de datos", "geoespacial"] }
+
+# Palabras que indican que el anuncio es un curso o programa formativo.
+[formativo]
+palabras = ["curso", "cursos", "diplomado", "programa de especialización", "programa de extensión", "extensión universitaria", "especialización", "capacitación", "mooc", "escuela", "taller", "seminario", "becas", "formación", "aula virtual", "inscripciones", "verano de la ciencia"]
+
+[positivas]
+gratis = { peso = 2, palabras = ["gratuito", "gratuita", "gratis", "beca del 100", "beca completa", "becas integrales", "sin costo", "libre y gratuito"] }
+certificado = { peso = 1, palabras = ["certificado", "certificación", "constancia"] }
+virtual = { peso = 1, palabras = ["virtual", "asincrónic", "asíncron", "autoaprendizaje", "autoformativ", "en línea"] }
+largo = { peso = 2, palabras = ["programa de especialización", "curso de especialización", "diplomado", "extensión universitaria"] }
+
+[negativas]
+# "corto" y "resultado" se buscan solo en el título; el resto en todo el anuncio.
+pago = { peso = 5, palabras = ["costo del curso", "inversión:", "precio", "s/ ", "s/.", "matrícula: s/"] }
+restringido = { peso = 2, palabras = ["dirigido exclusivamente", "solo para", "únicamente para", "personal de las", "egresados del", "estudiantes de los"] }
+corto = { peso = 3, palabras = ["charla", "webinar", "conversatorio", "microcurso"] }
+resultado = { peso = 3, palabras = ["ganan becas", "ganadores", "premian", "premia", "inaugura", "culminó", "clausura", "resultados", "egresan", "certifica a"] }
+cerrado = { peso = 4, palabras = ["proceso finalizado", "campaña finalizada", "convocatoria cerrada", "inscripciones cerradas"] }

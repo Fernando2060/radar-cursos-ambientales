@@ -1,0 +1,97 @@
+# Fuentes que revisa el radar. Edita este archivo para agregar o quitar entidades.
+# Solo se leen páginas públicas: no se inicia sesión en ninguna aula virtual.
+
+[gobpe]
+# Entidades del Estado peruano en gob.pe. Para cada una se leen sus páginas de
+# "Campañas y eventos" y de "Noticias" (https://www.gob.pe/institucion/<slug>/...).
+# slug = nombre corto que usa gob.pe en la dirección de la entidad.
+entidades = [
+  # Ambiente y fiscalización
+  { slug = "oefa",       nombre = "OEFA",       area = "Ambiental" },
+  { slug = "minam",      nombre = "MINAM",      area = "Ambiental" },
+  { slug = "senace",     nombre = "SENACE",     area = "Ambiental" },
+  { slug = "ana",        nombre = "ANA",        area = "Ambiental" },
+  { slug = "serfor",     nombre = "SERFOR",     area = "Ambiental" },
+  { slug = "citeforestal-pucallpa", nombre = "CITEforestal Pucallpa", area = "Ambiental" },
+  { slug = "sernanp",    nombre = "SERNANP",    area = "Ambiental" },
+  { slug = "senamhi",    nombre = "SENAMHI",    area = "Ambiental" },
+  { slug = "iiap",       nombre = "IIAP",       area = "Ambiental" },
+  { slug = "inaigem",    nombre = "INAIGEM",    area = "Ambiental" },
+  { slug = "igp",        nombre = "IGP",        area = "Ambiental" },
+  # Vivienda, saneamiento y agua
+  { slug = "vivienda",   nombre = "MVCS",       area = "Ambiental" },
+  { slug = "sunass",     nombre = "SUNASS",     area = "Ambiental" },
+  { slug = "otass",      nombre = "OTASS",      area = "Ambiental" },
+  # Energía, minas y producción
+  { slug = "osinergmin", nombre = "OSINERGMIN", area = "Ambiental" },
+  { slug = "minem",      nombre = "MINEM",      area = "Ambiental" },
+  { slug = "ingemmet",   nombre = "INGEMMET",   area = "Ambiental" },
+  { slug = "produce",    nombre = "PRODUCE",    area = "Ciencia e innovación" },
+  { slug = "itp",        nombre = "ITP red CITE", area = "Ciencia e innovación" },
+  { slug = "proinnovate", nombre = "ProInnóvate", area = "Ciencia e innovación" },
+  { slug = "concytec",   nombre = "CONCYTEC",   area = "Ciencia e innovación" },
+  { slug = "inacal",     nombre = "INACAL",     area = "Ciencia e innovación" },
+  { slug = "mincetur",   nombre = "MINCETUR",   area = "Ambiental" },
+  { slug = "midagri",    nombre = "MIDAGRI",    area = "Ambiental" },
+  { slug = "senasa",     nombre = "SENASA",     area = "Ambiental" },
+  # Riesgo de desastres
+  { slug = "cenepred",   nombre = "CENEPRED",   area = "Gestión del riesgo" },
+  { slug = "indeci",     nombre = "INDECI",     area = "Gestión del riesgo" },
+  # Salud
+  { slug = "minsa",      nombre = "MINSA",      area = "Salud" },
+  { slug = "ensap",      nombre = "ENSAP",      area = "Salud" },
+  { slug = "ins",        nombre = "INS",        area = "Salud" },
+  { slug = "essalud",    nombre = "EsSalud",    area = "Salud" },
+  { slug = "devida",     nombre = "DEVIDA",     area = "Salud" },
+  # Trabajo y SST
+  { slug = "sunafil",    nombre = "SUNAFIL",    area = "SST" },
+  { slug = "mtpe",       nombre = "MTPE",       area = "SST" },
+  # Gestión pública
+  { slug = "servir",     nombre = "SERVIR",     area = "Gestión pública" },
+  { slug = "enap",       nombre = "ENAP",       area = "Gestión pública" },
+  { slug = "contraloria", nombre = "Contraloría", area = "Gestión pública" },
+]
+
+# Páginas de catálogo públicas (Perú e internacionales). Se leen sus enlaces y se
+# guardan los que parecen cursos (patron = expresión regular sobre la dirección del enlace).
+[[catalogos]]
+nombre = "Capacíta-T (MTPE)"
+area = "SST"
+url = "https://capacitacionlaboral.trabajo.gob.pe/cursos/"
+patron = "/cursos?/[^/?#]+/?$"
+
+[[catalogos]]
+nombre = "Campus Virtual de Salud Pública (OPS) - Nodo Perú"
+area = "Salud"
+url = "https://campus.paho.org/peru/"
+patron = "/(curso|course|cursos)/"
+
+[[catalogos]]
+nombre = "FAO elearning Academy"
+area = "Internacional"
+url = "https://elearning.fao.org/course/index.php?lang=es"
+patron = "course/(view|index)\\.php\\?(id|categoryid)="
+
+[[catalogos]]
+nombre = "UN CC:e-Learn (UNITAR)"
+area = "Internacional"
+url = "https://unccelearn.org/courses/?lang=es&language=es"
+patron = "/course/view/"
+
+[[catalogos]]
+nombre = "BID - Medioambiente y desastres"
+area = "Internacional"
+url = "https://cursos.iadb.org/es/sectores/medioambiente-y-desastres-naturales"
+patron = "/es/(cursos|indes|node)/"
+
+[[catalogos]]
+nombre = "OIT Centro de Turín - SST"
+area = "SST"
+url = "https://www.itcilo.org/es/topics/seguridad-y-salud-en-el-trabajo"
+patron = "/(courses|es/courses|cursos)/"
+
+[[catalogos]]
+nombre = "CEPAL - Cursos"
+area = "Internacional"
+url = "https://www.cepal.org/es/cursos"
+patron = "/es/cursos/[^/?#]+$"
