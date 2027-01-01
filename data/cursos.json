@@ -10,6 +10,8 @@
   "inscripcion": "postulación: 13 y 14 de mayo",
   "cierre": "2026-05-14",
   "requisitos": "Requisitos: Bachiller o titulado de universidades públicas y/o privadas a nivel nacional. Obtener nota aprobatoria igual o mayor a trece (13) en la evaluación de selección. Contar con un (01) año de experiencia relacionado a temas ambientales. DJ de no contar…",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "puntaje": 18,
   "nivel": "Muy relevante",
   "temas": [
@@ -27,8 +29,9 @@
    "inscripción cerrada"
   ],
   "horas": 130,
-  "desde_pdf": [],
-  "pdf_revisado": true,
+  "lleno": false,
+  "permanente": false,
+  "revisado_v": 2,
   "senales": [
    "asincrónic",
    "asíncron",
@@ -62,6 +65,8 @@
   "inscripcion": "",
   "cierre": "",
   "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "puntaje": 13,
   "nivel": "Muy relevante",
   "temas": [
@@ -72,11 +77,13 @@
   "motivos": [
    "gratis",
    "certificado",
-   "virtual"
+   "virtual",
+   "abierto todo el año"
   ],
   "horas": null,
-  "desde_pdf": [],
-  "pdf_revisado": true,
+  "lleno": false,
+  "permanente": true,
+  "revisado_v": 2,
   "senales": [
    "autoaprendizaje",
    "capacitación",
@@ -107,6 +114,8 @@
   "inscripcion": "",
   "cierre": "",
   "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "puntaje": 13,
   "nivel": "Muy relevante",
   "temas": [
@@ -120,8 +129,9 @@
    "virtual"
   ],
   "horas": null,
-  "desde_pdf": [],
-  "pdf_revisado": true,
+  "lleno": false,
+  "permanente": false,
+  "revisado_v": 2,
   "senales": [
    "capacitación",
    "certificación",
@@ -150,6 +160,8 @@
   "inscripcion": "",
   "cierre": "",
   "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "puntaje": 10,
   "nivel": "Muy relevante",
   "temas": [
@@ -159,11 +171,13 @@
    "gratis",
    "certificado",
    "virtual",
-   "56 h"
+   "56 h",
+   "abierto todo el año"
   ],
   "horas": 56,
-  "desde_pdf": [],
-  "pdf_revisado": true,
+  "lleno": false,
+  "permanente": true,
+  "revisado_v": 2,
   "senales": [
    "autoformativ",
    "capacitación",
@@ -176,44 +190,6 @@
    "inscripciones",
    "mooc",
    "vigilancia epidemiológica",
-   "virtual"
-  ]
- },
- {
-  "url": "https://www.gob.pe/institucion/oefa/campa%C3%B1as/146943-programa-de-extension-universitaria-del-oefa-peu-2027",
-  "titulo": "Programa de Extensión Universitaria del OEFA - PEU 2027",
-  "fuente": "OEFA",
-  "area": "Ambiental",
-  "tipo": "Campaña",
-  "horas_texto": 160,
-  "visto_desde": "2026-12-31 07:53",
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "dirigido a estudiantes de los dos últimos años de carrera y egresados del 2026 que cumplan los requisitos de la convocatoria, de las especialidades de Ciencias, Derecho y Economía . El PEU 2027 se desarrollará de manera virtual durante seis semanas, del 18 de…",
-  "puntaje": 10,
-  "nivel": "Muy relevante",
-  "temas": [
-   "Gestión y fiscalización ambiental"
-  ],
-  "motivos": [
-   "gratis",
-   "virtual",
-   "largo",
-   "restringido",
-   "160 h"
-  ],
-  "horas": 160,
-  "desde_pdf": [],
-  "pdf_revisado": true,
-  "senales": [
-   "beca del 100",
-   "egresados del",
-   "estudiantes de los",
-   "extensión universitaria",
-   "fiscalización ambiental",
-   "formación",
-   "gestión ambiental",
-   "programa de extensión",
    "virtual"
   ]
  },
@@ -242,6 +218,9 @@
   "requisitos": "",
   "desde_pdf": [],
   "pdf_revisado": true,
+  "lleno": false,
+  "permanente": false,
+  "revisado_v": 2,
   "senales": [
    "becas",
    "extensión universitaria",
@@ -265,6 +244,8 @@
   "inscripcion": "",
   "cierre": "",
   "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "puntaje": 9,
   "nivel": "Muy relevante",
   "temas": [
@@ -276,8 +257,9 @@
    "virtual"
   ],
   "horas": null,
-  "desde_pdf": [],
-  "pdf_revisado": true,
+  "lleno": false,
+  "permanente": false,
+  "revisado_v": 2,
   "senales": [
    "aula virtual",
    "curso",
@@ -300,6 +282,8 @@
   "inscripcion": "",
   "cierre": "",
   "requisitos": "dirigido a los profesionales de la salud del Ministerio de Salud y a la sociedad civil en general. Comprende 24 horas académicas, desarrolladas a través de módulos interactivos que permiten a los participantes avanzar de manera autónoma. Su contenido está…",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "puntaje": 9,
   "nivel": "Muy relevante",
   "temas": [
@@ -311,8 +295,9 @@
    "24 h"
   ],
   "horas": 24,
-  "desde_pdf": [],
-  "pdf_revisado": true,
+  "lleno": false,
+  "permanente": false,
+  "revisado_v": 2,
   "senales": [
    "capacitación",
    "curso",
@@ -336,6 +321,8 @@
   "inscripcion": "",
   "cierre": "",
   "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "puntaje": 9,
   "nivel": "Muy relevante",
   "temas": [],
@@ -347,8 +334,9 @@
    "200 h"
   ],
   "horas": 200,
-  "desde_pdf": [],
-  "pdf_revisado": true,
+  "lleno": false,
+  "permanente": false,
+  "revisado_v": 2,
   "senales": [
    "beca completa",
    "capacitación",
@@ -386,6 +374,9 @@
   "requisitos": "dirigido a estudiantes que, durante el 2026, hayan cursado el último año académico o su equivalente en ciclos, así como a egresados de los años 2025 y 2026 que no cuenten con título profesional al momento de la inscripción. Además, podrán postular estudiantes…",
   "desde_pdf": [],
   "pdf_revisado": true,
+  "lleno": false,
+  "permanente": false,
+  "revisado_v": 2,
   "senales": [
    "curso",
    "extensión universitaria",
@@ -406,6 +397,8 @@
   "inscripcion": "",
   "cierre": "",
   "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "puntaje": 7,
   "nivel": "Muy relevante",
   "temas": [
@@ -419,8 +412,9 @@
    "150 h"
   ],
   "horas": 150,
-  "desde_pdf": [],
-  "pdf_revisado": true,
+  "lleno": false,
+  "permanente": false,
+  "revisado_v": 2,
   "senales": [
    "agua potable",
    "becas",
@@ -431,6 +425,50 @@
    "gratuita",
    "programa de extensión",
    "saneamiento",
+   "virtual"
+  ]
+ },
+ {
+  "url": "https://www.gob.pe/institucion/oefa/campa%C3%B1as/146943-programa-de-extension-universitaria-del-oefa-peu-2027",
+  "titulo": "Programa de Extensión Universitaria del OEFA - PEU 2027",
+  "fuente": "OEFA",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "horas_texto": 160,
+  "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "Inscripción mediante el registro Web (registro de datos) Del 09 al 22 de noviembre de 2026 Revisión de la ficha de inscripción Del 23 al 24 de noviemb",
+  "cierre": "2026-11-22",
+  "requisitos": "dirigido a estudiantes de los dos últimos años de carrera y egresados del 2026 que cumplan los requisitos de la convocatoria, de las especialidades de Ciencias, Derecho y Economía . El PEU 2027 se desarrollará de manera virtual durante seis semanas, del 18 de…",
+  "desde_pdf": [
+   "inscripción"
+  ],
+  "pdf_revisado": true,
+  "puntaje": 6,
+  "nivel": "Relevante",
+  "temas": [
+   "Gestión y fiscalización ambiental"
+  ],
+  "motivos": [
+   "gratis",
+   "virtual",
+   "largo",
+   "restringido",
+   "160 h",
+   "inscripción cerrada"
+  ],
+  "horas": 160,
+  "lleno": false,
+  "permanente": false,
+  "revisado_v": 2,
+  "senales": [
+   "beca del 100",
+   "egresados del",
+   "estudiantes de los",
+   "extensión universitaria",
+   "fiscalización ambiental",
+   "formación",
+   "gestión ambiental",
+   "programa de extensión",
    "virtual"
   ]
  },
@@ -461,6 +499,9 @@
   "requisitos": "",
   "desde_pdf": [],
   "pdf_revisado": true,
+  "lleno": false,
+  "permanente": false,
+  "revisado_v": 2,
   "senales": [
    "aula virtual",
    "cambio climático",
@@ -486,6 +527,8 @@
   "inscripcion": "",
   "cierre": "",
   "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "puntaje": 5,
   "nivel": "Relevante",
   "temas": [
@@ -496,8 +539,9 @@
    "gratis"
   ],
   "horas": null,
-  "desde_pdf": [],
-  "pdf_revisado": true,
+  "lleno": false,
+  "permanente": false,
+  "revisado_v": 2,
   "senales": [
    "capacitación",
    "curso",
@@ -505,41 +549,6 @@
    "forestal",
    "gratuito",
    "sig"
-  ]
- },
- {
-  "url": "https://www.gob.pe/institucion/oefa/campa%C3%B1as/82448-curso-de-extension-universitaria-del-oefa-ceu-2025",
-  "titulo": "Curso de Extensión Universitaria del OEFA - CEU 2025",
-  "fuente": "OEFA",
-  "area": "Ambiental",
-  "tipo": "Campaña",
-  "horas_texto": 160,
-  "visto_desde": "2026-12-31 07:53",
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "",
-  "puntaje": 5,
-  "nivel": "Relevante",
-  "temas": [
-   "Gestión y fiscalización ambiental"
-  ],
-  "motivos": [
-   "edición pasada",
-   "virtual",
-   "largo",
-   "160 h"
-  ],
-  "horas": 160,
-  "desde_pdf": [],
-  "pdf_revisado": true,
-  "senales": [
-   "asincrónic",
-   "asíncron",
-   "curso",
-   "evaluación ambiental",
-   "extensión universitaria",
-   "fiscalización ambiental",
-   "virtual"
   ]
  },
  {
@@ -553,6 +562,8 @@
   "inscripcion": "",
   "cierre": "",
   "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "puntaje": 5,
   "nivel": "Relevante",
   "temas": [
@@ -561,8 +572,9 @@
   ],
   "motivos": [],
   "horas": null,
-  "desde_pdf": [],
-  "pdf_revisado": true,
+  "lleno": false,
+  "permanente": false,
+  "revisado_v": 2,
   "senales": [
    "cambio climático",
    "capacitación",
@@ -572,42 +584,6 @@
    "forestal",
    "formación",
    "áreas naturales protegidas"
-  ]
- },
- {
-  "url": "https://www.gob.pe/institucion/oefa/campa%C3%B1as/126610-programa-de-extension-universitaria-del-oefa-peu-2026",
-  "titulo": "Programa de Extensión Universitaria del OEFA - PEU 2026",
-  "fuente": "OEFA",
-  "area": "Ambiental",
-  "tipo": "Campaña",
-  "horas_texto": 160,
-  "visto_desde": "2026-12-31 07:53",
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "dirigido a estudiantes y egresados recientes de ciencias, derecho, economía y ciencias sociales. El PEU 2026 se desarrollará de forma virtual durante seis semanas, del 19 de enero al 27 de febrero de 2026, con 160 horas cronológicas que combinan clases en…",
-  "puntaje": 5,
-  "nivel": "Relevante",
-  "temas": [
-   "Gestión y fiscalización ambiental"
-  ],
-  "motivos": [
-   "edición pasada",
-   "virtual",
-   "largo",
-   "160 h"
-  ],
-  "horas": 160,
-  "desde_pdf": [],
-  "pdf_revisado": true,
-  "senales": [
-   "curso",
-   "extensión universitaria",
-   "fiscalización ambiental",
-   "formación",
-   "monitoreo ambiental",
-   "programa de extensión",
-   "taller",
-   "virtual"
   ]
  },
  {
@@ -621,6 +597,8 @@
   "inscripcion": "",
   "cierre": "",
   "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "puntaje": 5,
   "nivel": "Relevante",
   "temas": [
@@ -629,8 +607,9 @@
   ],
   "motivos": [],
   "horas": null,
-  "desde_pdf": [],
-  "pdf_revisado": true,
+  "lleno": false,
+  "permanente": false,
+  "revisado_v": 2,
   "senales": [
    "economía circular",
    "resultados",
@@ -649,6 +628,8 @@
   "inscripcion": "",
   "cierre": "",
   "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "puntaje": 5,
   "nivel": "Relevante",
   "temas": [
@@ -663,8 +644,9 @@
    "150 h"
   ],
   "horas": 150,
-  "desde_pdf": [],
-  "pdf_revisado": true,
+  "lleno": false,
+  "permanente": false,
+  "revisado_v": 2,
   "senales": [
    "agua potable",
    "becas",
@@ -690,6 +672,8 @@
   "inscripcion": "",
   "cierre": "",
   "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "puntaje": 5,
   "nivel": "Relevante",
   "temas": [
@@ -698,8 +682,9 @@
   ],
   "motivos": [],
   "horas": null,
-  "desde_pdf": [],
-  "pdf_revisado": true,
+  "lleno": false,
+  "permanente": false,
+  "revisado_v": 2,
   "senales": [
    "biodiversidad",
    "capacitación",
@@ -738,6 +723,9 @@
   "requisitos": "Requisitos y mayor información AQUÍ",
   "desde_pdf": [],
   "pdf_revisado": true,
+  "lleno": false,
+  "permanente": false,
+  "revisado_v": 2,
   "senales": [
    "aula virtual",
    "capacitación",
@@ -747,131 +735,6 @@
    "gratuito",
    "inscripciones",
    "virtual"
-  ]
- },
- {
-  "url": "https://www.gob.pe/institucion/inacal/campa%C3%B1as/146468-curso-mooc-economia-circular-e-infraestructura-de-la-calidad-sector-manufactura",
-  "titulo": "Curso MOOC: Economía Circular e Infraestructura de la Calidad sector Manufactura",
-  "fuente": "INACAL",
-  "area": "Ciencia e innovación",
-  "tipo": "Campaña",
-  "horas_texto": null,
-  "visto_desde": "2026-12-31 07:53",
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "",
-  "puntaje": 4,
-  "nivel": "Relevante",
-  "temas": [
-   "Residuos sólidos y economía circular"
-  ],
-  "motivos": [
-   "virtual"
-  ],
-  "horas": null,
-  "desde_pdf": [],
-  "pdf_revisado": true,
-  "senales": [
-   "asíncron",
-   "autoaprendizaje",
-   "curso",
-   "economía circular",
-   "inscripciones",
-   "mooc",
-   "residuos"
-  ]
- },
- {
-  "url": "https://www.gob.pe/institucion/inacal/campa%C3%B1as/145573-curso-mooc-economia-circular-e-infraestructura-de-la-calidad-sector-manufactura",
-  "titulo": "Curso MOOC: Economía Circular e Infraestructura de la Calidad sector Manufactura",
-  "fuente": "INACAL",
-  "area": "Ciencia e innovación",
-  "tipo": "Campaña",
-  "horas_texto": null,
-  "visto_desde": "2026-12-31 07:53",
-  "puntaje": 4,
-  "nivel": "Relevante",
-  "temas": [
-   "Residuos sólidos y economía circular"
-  ],
-  "motivos": [
-   "virtual"
-  ],
-  "horas": null,
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "",
-  "desde_pdf": [],
-  "pdf_revisado": true,
-  "senales": [
-   "asíncron",
-   "autoaprendizaje",
-   "curso",
-   "economía circular",
-   "inscripciones",
-   "mooc",
-   "residuos"
-  ]
- },
- {
-  "url": "https://www.gob.pe/institucion/inacal/campa%C3%B1as/146470-curso-mooc-economia-circular-para-empresas-del-sector-turismo-noviembre",
-  "titulo": "Curso MOOC: Economía Circular para empresas del sector Turismo | NOVIEMBRE",
-  "fuente": "INACAL",
-  "area": "Ciencia e innovación",
-  "tipo": "Campaña",
-  "horas_texto": null,
-  "visto_desde": "2026-12-31 07:53",
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "Dirigido a: Micro, pequeñas y medianas empresas (MIPYME) del sector turismo: hoteles, restaurantes, agencias de viaje, operadores turísticos y gestores de destinos. Inscríbete aquí: [ultimo cambio 2026]",
-  "puntaje": 4,
-  "nivel": "Relevante",
-  "temas": [
-   "Residuos sólidos y economía circular"
-  ],
-  "motivos": [
-   "virtual"
-  ],
-  "horas": null,
-  "desde_pdf": [],
-  "pdf_revisado": true,
-  "senales": [
-   "asíncron",
-   "autoaprendizaje",
-   "curso",
-   "economía circular",
-   "inscripciones",
-   "mooc"
-  ]
- },
- {
-  "url": "https://www.gob.pe/institucion/inacal/campa%C3%B1as/145575-curso-mooc-economia-circular-para-empresas-del-sector-turismo-octubre",
-  "titulo": "Curso MOOC: Economía Circular para empresas del sector Turismo | OCTUBRE",
-  "fuente": "INACAL",
-  "area": "Ciencia e innovación",
-  "tipo": "Campaña",
-  "horas_texto": null,
-  "visto_desde": "2027-01-01 11:24",
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "Dirigido a: Micro, pequeñas y medianas empresas (MIPYME) del sector turismo: hoteles, restaurantes, agencias de viaje, operadores turísticos y gestores de destinos. Inscríbete aquí: [ultimo cambio 2026]",
-  "puntaje": 4,
-  "nivel": "Relevante",
-  "temas": [
-   "Residuos sólidos y economía circular"
-  ],
-  "motivos": [
-   "virtual"
-  ],
-  "horas": null,
-  "desde_pdf": [],
-  "pdf_revisado": true,
-  "senales": [
-   "asíncron",
-   "autoaprendizaje",
-   "curso",
-   "economía circular",
-   "mooc"
   ]
  },
  {
@@ -885,6 +748,8 @@
   "inscripcion": "",
   "cierre": "",
   "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "puntaje": 4,
   "nivel": "Relevante",
   "temas": [
@@ -894,8 +759,9 @@
    "gratis"
   ],
   "horas": null,
-  "desde_pdf": [],
-  "pdf_revisado": true,
+  "lleno": false,
+  "permanente": false,
+  "revisado_v": 2,
   "senales": [
    "agua potable",
    "aguas residuales",
@@ -915,6 +781,8 @@
   "inscripcion": "inscripciones son gratuitas y estarán abiertas del 11 al 17 de diciembre de 2026 , a través de la plataforma oficial",
   "cierre": "2026-12-17",
   "requisitos": "dirigido a estudiantes de los últimos años y recién egresados de las universidades del país. Ofrecerá formación gratuita y oportunidades de acceso a prácticas en la institución. Fotos: INGEMMET 11 de diciembre de 2026 - 9:30 a. m. El Instituto Geológico,…",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "puntaje": 4,
   "nivel": "Relevante",
   "temas": [
@@ -930,8 +798,9 @@
    "inscripción cerrada"
   ],
   "horas": 160,
-  "desde_pdf": [],
-  "pdf_revisado": true,
+  "lleno": false,
+  "permanente": false,
+  "revisado_v": 2,
   "senales": [
    "análisis de datos",
    "becas",
@@ -959,6 +828,8 @@
   "inscripcion": "",
   "cierre": "",
   "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "puntaje": 4,
   "nivel": "Relevante",
   "temas": [
@@ -971,8 +842,9 @@
    "certificado"
   ],
   "horas": null,
-  "desde_pdf": [],
-  "pdf_revisado": true,
+  "lleno": false,
+  "permanente": false,
+  "revisado_v": 2,
   "senales": [
    "capacitación",
    "certificación",
@@ -995,6 +867,8 @@
   "inscripcion": "Inscripciones: del 21 de setiembre al 15 de noviembre de 2026",
   "cierre": "2026-11-15",
   "requisitos": "¿Quiénes pueden postular? Pueden postular estudiantes de los tres últimos ciclos o egresados/as recientes de: Economía Derecho Ingeniería Sanitaria Además, deberán contar con disponibilidad exclusiva durante las siete semanas del programa y no haber sido…",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "puntaje": 4,
   "nivel": "Relevante",
   "temas": [
@@ -1009,8 +883,9 @@
    "inscripción cerrada"
   ],
   "horas": 150,
-  "desde_pdf": [],
-  "pdf_revisado": true,
+  "lleno": false,
+  "permanente": false,
+  "revisado_v": 2,
   "senales": [
    "agua potable",
    "becas",
@@ -1049,6 +924,9 @@
   "requisitos": "",
   "desde_pdf": [],
   "pdf_revisado": true,
+  "lleno": false,
+  "permanente": false,
+  "revisado_v": 2,
   "senales": [
    "aula virtual",
    "curso",
@@ -1083,6 +961,9 @@
   "requisitos": "",
   "desde_pdf": [],
   "pdf_revisado": true,
+  "lleno": false,
+  "permanente": false,
+  "revisado_v": 2,
   "senales": [
    "curso",
    "gestión ambiental",
@@ -1104,6 +985,8 @@
   "inscripcion": "",
   "cierre": "",
   "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "puntaje": 4,
   "nivel": "Relevante",
   "temas": [
@@ -1113,8 +996,9 @@
    "virtual"
   ],
   "horas": null,
-  "desde_pdf": [],
-  "pdf_revisado": true,
+  "lleno": false,
+  "permanente": false,
+  "revisado_v": 2,
   "senales": [
    "aula virtual",
    "riesgo de desastres",
@@ -1267,6 +1151,7 @@
   "fuente": "OIT Centro de Turín - SST",
   "area": "SST",
   "tipo": "Catálogo",
+  "permanente": false,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": 3,
   "nivel": "Otros",
@@ -1738,6 +1623,7 @@
   "fuente": "OIT Centro de Turín - SST",
   "area": "SST",
   "tipo": "Catálogo",
+  "permanente": false,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": 2,
   "nivel": "Otros",
@@ -1845,11 +1731,29 @@
   "fuente": "SUNASS",
   "area": "Ambiental",
   "tipo": "Campaña",
+  "senales": [
+   "agua potable",
+   "certificación",
+   "diplomado",
+   "especialización",
+   "extensión universitaria",
+   "formación",
+   "gratuita",
+   "programa de especialización",
+   "programa de extensión",
+   "saneamiento",
+   "virtual"
+  ],
   "horas_texto": 150,
   "visto_desde": "2026-12-31 07:53",
   "inscripcion": "Inscripciones Publicación de becarios/as 22 de septiembre al 09 de noviembre del 2025 05 de diciembre de 2025 Hasta el 10 de diciembre de 2025 Hasta e",
   "cierre": "2025-12-10",
   "requisitos": "Requisitos para postular • Estudiantes de los tres últimos ciclos o egresados/as a partir de febrero de 2025 en las carreras de Derecho, Economía (o Ingeniería Económica), Ingeniería Ambiental o Sanitaria. • Pertenecer a una universidad licenciada por la…",
+  "desde_pdf": [
+   "inscripción",
+   "requisitos"
+  ],
+  "pdf_revisado": true,
   "puntaje": 2,
   "nivel": "Otros",
   "temas": [
@@ -1864,25 +1768,7 @@
    "150 h",
    "inscripción cerrada"
   ],
-  "horas": 150,
-  "desde_pdf": [
-   "inscripción",
-   "requisitos"
-  ],
-  "pdf_revisado": true,
-  "senales": [
-   "agua potable",
-   "certificación",
-   "diplomado",
-   "especialización",
-   "extensión universitaria",
-   "formación",
-   "gratuita",
-   "programa de especialización",
-   "programa de extensión",
-   "saneamiento",
-   "virtual"
-  ]
+  "horas": 150
  },
  {
   "url": "https://www.gob.pe/institucion/sunafil/campa%C3%B1as/112293-seminario-presencial-gratuito",
@@ -2066,6 +1952,48 @@
   "horas": null
  },
  {
+  "url": "https://www.gob.pe/institucion/oefa/campa%C3%B1as/82448-curso-de-extension-universitaria-del-oefa-ceu-2025",
+  "titulo": "Curso de Extensión Universitaria del OEFA - CEU 2025",
+  "fuente": "OEFA",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "horas_texto": 160,
+  "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "Inscripción mediante el registro Web (registro de datos) Del 21 de octubre al 11 de noviembre del 2024",
+  "cierre": "2024-11-11",
+  "requisitos": "Requisitos Temario Preguntas Frecuentes Inscríbete Perfil y requisitos del/la participante El curso está dirigido a 77 estudiantes de los dos últimos años o recién egresados/as (no titulados/as) en el 2024 procedentes de las especialidades de: Ciencias,…",
+  "desde_pdf": [
+   "inscripción",
+   "requisitos"
+  ],
+  "pdf_revisado": true,
+  "puntaje": 1,
+  "nivel": "Otros",
+  "temas": [
+   "Gestión y fiscalización ambiental"
+  ],
+  "motivos": [
+   "edición pasada",
+   "virtual",
+   "largo",
+   "160 h",
+   "inscripción cerrada"
+  ],
+  "horas": 160,
+  "lleno": false,
+  "permanente": false,
+  "revisado_v": 2,
+  "senales": [
+   "asincrónic",
+   "asíncron",
+   "curso",
+   "evaluación ambiental",
+   "extensión universitaria",
+   "fiscalización ambiental",
+   "virtual"
+  ]
+ },
+ {
   "url": "https://www.gob.pe/institucion/devida/noticias/1489356-devida-culmina-semana-de-la-integridad-con-jornadas-de-capacitacion-para-prevenir-la-corrupcion",
   "titulo": "DEVIDA culmina Semana de la Integridad con jornadas de capacitación para prevenir la corrupción",
   "fuente": "DEVIDA",
@@ -2168,11 +2096,28 @@
   "fuente": "SUNASS",
   "area": "Ambiental",
   "tipo": "Campaña",
+  "senales": [
+   "certificación",
+   "diplomado",
+   "especialización",
+   "extensión universitaria",
+   "formación",
+   "gratuita",
+   "programa de especialización",
+   "programa de extensión",
+   "resultados",
+   "saneamiento"
+  ],
   "horas_texto": 150,
   "visto_desde": "2026-12-31 07:53",
   "inscripcion": "Inscripciones Publicación de becarios y becarias 1 de octubre al 17 de noviembre del 2024 4 de diciembre de 2024 Hasta el 07 de diciembre de 2024 Hast",
   "cierre": "2024-12-07",
   "requisitos": "Requisitos SUNASS PEU 2025 4 Razonamiento Matemático Razonamiento Verbal Conocimientos sobre la especialidad* Total de preguntas 80 20 20 40 Economía Derecho Ingeniería ESPECIALIDAD Total de vacantes 19 36 5 60 13 20 20 20 13 10 - - 5 7 LIMA VACANTES…",
+  "desde_pdf": [
+   "inscripción",
+   "requisitos"
+  ],
+  "pdf_revisado": true,
   "puntaje": 1,
   "nivel": "Otros",
   "temas": [
@@ -2186,23 +2131,48 @@
    "150 h",
    "inscripción cerrada"
   ],
-  "horas": 150,
+  "horas": 150
+ },
+ {
+  "url": "https://www.gob.pe/institucion/oefa/campa%C3%B1as/126610-programa-de-extension-universitaria-del-oefa-peu-2026",
+  "titulo": "Programa de Extensión Universitaria del OEFA - PEU 2026",
+  "fuente": "OEFA",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "horas_texto": 160,
+  "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "Inscripción mediante el registro Web (registro de datos) Del 03 al 14 de noviembre de 2025 Revisión de la ficha de inscripción Del 15 al 17 de noviemb",
+  "cierre": "2025-11-14",
+  "requisitos": "dirigido a estudiantes y egresados recientes de ciencias, derecho, economía y ciencias sociales. El PEU 2026 se desarrollará de forma virtual durante seis semanas, del 19 de enero al 27 de febrero de 2026, con 160 horas cronológicas que combinan clases en…",
   "desde_pdf": [
-   "inscripción",
-   "requisitos"
+   "inscripción"
   ],
   "pdf_revisado": true,
+  "puntaje": 1,
+  "nivel": "Otros",
+  "temas": [
+   "Gestión y fiscalización ambiental"
+  ],
+  "motivos": [
+   "edición pasada",
+   "virtual",
+   "largo",
+   "160 h",
+   "inscripción cerrada"
+  ],
+  "horas": 160,
+  "lleno": false,
+  "permanente": false,
+  "revisado_v": 2,
   "senales": [
-   "certificación",
-   "diplomado",
-   "especialización",
+   "curso",
    "extensión universitaria",
+   "fiscalización ambiental",
    "formación",
-   "gratuita",
-   "programa de especialización",
+   "monitoreo ambiental",
    "programa de extensión",
-   "resultados",
-   "saneamiento"
+   "taller",
+   "virtual"
   ]
  },
  {
@@ -2452,6 +2422,147 @@
   "horas": null
  },
  {
+  "url": "https://www.gob.pe/institucion/inacal/campa%C3%B1as/146468-curso-mooc-economia-circular-e-infraestructura-de-la-calidad-sector-manufactura",
+  "titulo": "Curso MOOC: Economía Circular e Infraestructura de la Calidad sector Manufactura",
+  "fuente": "INACAL",
+  "area": "Ciencia e innovación",
+  "tipo": "Campaña",
+  "horas_texto": null,
+  "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
+  "puntaje": 0,
+  "nivel": "Otros",
+  "temas": [
+   "Residuos sólidos y economía circular"
+  ],
+  "motivos": [
+   "virtual",
+   "cupo lleno"
+  ],
+  "horas": null,
+  "lleno": true,
+  "permanente": true,
+  "revisado_v": 2,
+  "senales": [
+   "asíncron",
+   "autoaprendizaje",
+   "curso",
+   "economía circular",
+   "inscripciones",
+   "mooc",
+   "residuos"
+  ]
+ },
+ {
+  "url": "https://www.gob.pe/institucion/inacal/campa%C3%B1as/145573-curso-mooc-economia-circular-e-infraestructura-de-la-calidad-sector-manufactura",
+  "titulo": "Curso MOOC: Economía Circular e Infraestructura de la Calidad sector Manufactura",
+  "fuente": "INACAL",
+  "area": "Ciencia e innovación",
+  "tipo": "Campaña",
+  "horas_texto": null,
+  "visto_desde": "2026-12-31 07:53",
+  "puntaje": 0,
+  "nivel": "Otros",
+  "temas": [
+   "Residuos sólidos y economía circular"
+  ],
+  "motivos": [
+   "virtual",
+   "cupo lleno"
+  ],
+  "horas": null,
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
+  "lleno": true,
+  "permanente": true,
+  "revisado_v": 2,
+  "senales": [
+   "asíncron",
+   "autoaprendizaje",
+   "curso",
+   "economía circular",
+   "inscripciones",
+   "mooc",
+   "residuos"
+  ]
+ },
+ {
+  "url": "https://www.gob.pe/institucion/inacal/campa%C3%B1as/146470-curso-mooc-economia-circular-para-empresas-del-sector-turismo-noviembre",
+  "titulo": "Curso MOOC: Economía Circular para empresas del sector Turismo | NOVIEMBRE",
+  "fuente": "INACAL",
+  "area": "Ciencia e innovación",
+  "tipo": "Campaña",
+  "horas_texto": null,
+  "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "Dirigido a: Micro, pequeñas y medianas empresas (MIPYME) del sector turismo: hoteles, restaurantes, agencias de viaje, operadores turísticos y gestores de destinos. Inscríbete aquí: [ultimo cambio 2026]",
+  "desde_pdf": [],
+  "pdf_revisado": true,
+  "puntaje": 0,
+  "nivel": "Otros",
+  "temas": [
+   "Residuos sólidos y economía circular"
+  ],
+  "motivos": [
+   "virtual",
+   "cupo lleno"
+  ],
+  "horas": null,
+  "lleno": true,
+  "permanente": true,
+  "revisado_v": 2,
+  "senales": [
+   "asíncron",
+   "autoaprendizaje",
+   "curso",
+   "economía circular",
+   "inscripciones",
+   "mooc"
+  ]
+ },
+ {
+  "url": "https://www.gob.pe/institucion/inacal/campa%C3%B1as/145575-curso-mooc-economia-circular-para-empresas-del-sector-turismo-octubre",
+  "titulo": "Curso MOOC: Economía Circular para empresas del sector Turismo | OCTUBRE",
+  "fuente": "INACAL",
+  "area": "Ciencia e innovación",
+  "tipo": "Campaña",
+  "horas_texto": null,
+  "visto_desde": "2027-01-01 11:24",
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "Dirigido a: Micro, pequeñas y medianas empresas (MIPYME) del sector turismo: hoteles, restaurantes, agencias de viaje, operadores turísticos y gestores de destinos. Inscríbete aquí: [ultimo cambio 2026]",
+  "desde_pdf": [],
+  "pdf_revisado": true,
+  "puntaje": 0,
+  "nivel": "Otros",
+  "temas": [
+   "Residuos sólidos y economía circular"
+  ],
+  "motivos": [
+   "virtual",
+   "cupo lleno"
+  ],
+  "horas": null,
+  "lleno": true,
+  "permanente": true,
+  "revisado_v": 2,
+  "senales": [
+   "asíncron",
+   "autoaprendizaje",
+   "curso",
+   "economía circular",
+   "mooc"
+  ]
+ },
+ {
   "url": "https://www.gob.pe/institucion/enap/campa%C3%B1as/140585-curso-mooc-gestion-por-procesos-en-la-administracion-publica",
   "titulo": "Curso MOOC: Gestión por procesos en la administración pública",
   "fuente": "ENAP",
@@ -2502,26 +2613,6 @@
   "fuente": "ENAP",
   "area": "Gestión pública",
   "tipo": "Campaña",
-  "horas_texto": 16,
-  "visto_desde": "2027-01-01 11:24",
-  "inscripcion": "Inscripciones y estudio: A través del aula virtual ENAP Desde el 02 de septiembre hasta el 23 de noviembre de 2025 2 EN",
-  "cierre": "2025-11-23",
-  "requisitos": "Dirigido a: Servidoras y servidores civiles de entidades públicas del país. Duración: 16 horas académicas Contenidos: Módulo 1: Prevención del hostigamiento sexual laboral en las entidades públicas. Módulo 2: Atención de la víctima e investigación y sanción…",
-  "puntaje": 0,
-  "nivel": "Otros",
-  "temas": [],
-  "motivos": [
-   "gratis",
-   "certificado",
-   "virtual",
-   "16 h",
-   "inscripción cerrada"
-  ],
-  "horas": 16,
-  "desde_pdf": [
-   "inscripción"
-  ],
-  "pdf_revisado": true,
   "senales": [
    "aula virtual",
    "autoaprendizaje",
@@ -2534,7 +2625,27 @@
    "gratuito",
    "mooc",
    "virtual"
-  ]
+  ],
+  "horas_texto": 16,
+  "visto_desde": "2027-01-01 11:24",
+  "inscripcion": "Inscripciones y estudio: A través del aula virtual ENAP Desde el 02 de septiembre hasta el 23 de noviembre de 2025 2 EN",
+  "cierre": "2025-11-23",
+  "requisitos": "Dirigido a: Servidoras y servidores civiles de entidades públicas del país. Duración: 16 horas académicas Contenidos: Módulo 1: Prevención del hostigamiento sexual laboral en las entidades públicas. Módulo 2: Atención de la víctima e investigación y sanción…",
+  "desde_pdf": [
+   "inscripción"
+  ],
+  "pdf_revisado": true,
+  "puntaje": 0,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "gratis",
+   "certificado",
+   "virtual",
+   "16 h",
+   "inscripción cerrada"
+  ],
+  "horas": 16
  },
  {
   "url": "https://www.gob.pe/institucion/enap/campa%C3%B1as/58138-curso-mooc-seguimiento-y-evaluacion-de-politicas-y-planes",
@@ -2671,6 +2782,7 @@
   "fuente": "OIT Centro de Turín - SST",
   "area": "SST",
   "tipo": "Catálogo",
+  "permanente": false,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": 0,
   "nivel": "Otros",
@@ -2690,6 +2802,7 @@
   "fuente": "OIT Centro de Turín - SST",
   "area": "SST",
   "tipo": "Catálogo",
+  "permanente": false,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": 0,
   "nivel": "Otros",
@@ -2709,6 +2822,7 @@
   "fuente": "OIT Centro de Turín - SST",
   "area": "SST",
   "tipo": "Catálogo",
+  "permanente": false,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": 0,
   "nivel": "Otros",
@@ -2728,6 +2842,7 @@
   "fuente": "OIT Centro de Turín - SST",
   "area": "SST",
   "tipo": "Catálogo",
+  "permanente": false,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": 0,
   "nivel": "Otros",
@@ -2747,6 +2862,7 @@
   "fuente": "OIT Centro de Turín - SST",
   "area": "SST",
   "tipo": "Catálogo",
+  "permanente": false,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": 0,
   "nivel": "Otros",
@@ -2766,6 +2882,7 @@
   "fuente": "OIT Centro de Turín - SST",
   "area": "SST",
   "tipo": "Catálogo",
+  "permanente": false,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": 0,
   "nivel": "Otros",
@@ -2943,6 +3060,7 @@
   "fuente": "OIT Centro de Turín - SST",
   "area": "SST",
   "tipo": "Catálogo",
+  "permanente": false,
   "senales": [
    "certificación",
    "curso",
@@ -3276,6 +3394,7 @@
   "fuente": "OIT Centro de Turín - SST",
   "area": "SST",
   "tipo": "Catálogo",
+  "permanente": false,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -1,
   "nivel": "Otros",
@@ -3294,6 +3413,7 @@
   "fuente": "OIT Centro de Turín - SST",
   "area": "SST",
   "tipo": "Catálogo",
+  "permanente": false,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -1,
   "nivel": "Otros",
@@ -4515,6 +4635,7 @@
   "fuente": "OIT Centro de Turín - SST",
   "area": "SST",
   "tipo": "Catálogo",
+  "permanente": false,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -2,
   "nivel": "Otros",
@@ -4533,6 +4654,7 @@
   "fuente": "OIT Centro de Turín - SST",
   "area": "SST",
   "tipo": "Catálogo",
+  "permanente": false,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -2,
   "nivel": "Otros",
@@ -4551,6 +4673,7 @@
   "fuente": "OIT Centro de Turín - SST",
   "area": "SST",
   "tipo": "Catálogo",
+  "permanente": false,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -2,
   "nivel": "Otros",
@@ -5233,6 +5356,7 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -3,
   "nivel": "Otros",
@@ -5240,7 +5364,8 @@
    "Gestión del riesgo de desastres y clima"
   ],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -5814,6 +5939,7 @@
   "fuente": "OIT Centro de Turín - SST",
   "area": "SST",
   "tipo": "Catálogo",
+  "permanente": false,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -3,
   "nivel": "Otros",
@@ -7334,6 +7460,7 @@
   "fuente": "OIT Centro de Turín - SST",
   "area": "SST",
   "tipo": "Catálogo",
+  "permanente": false,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -3,
   "nivel": "Otros",
@@ -7351,6 +7478,7 @@
   "fuente": "OIT Centro de Turín - SST",
   "area": "SST",
   "tipo": "Catálogo",
+  "permanente": false,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -3,
   "nivel": "Otros",
@@ -7368,6 +7496,7 @@
   "fuente": "OIT Centro de Turín - SST",
   "area": "SST",
   "tipo": "Catálogo",
+  "permanente": false,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -3,
   "nivel": "Otros",
@@ -7385,6 +7514,7 @@
   "fuente": "OIT Centro de Turín - SST",
   "area": "SST",
   "tipo": "Catálogo",
+  "permanente": false,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -3,
   "nivel": "Otros",
@@ -7402,6 +7532,7 @@
   "fuente": "OIT Centro de Turín - SST",
   "area": "SST",
   "tipo": "Catálogo",
+  "permanente": false,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -3,
   "nivel": "Otros",
@@ -8368,6 +8499,7 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -4,
   "nivel": "Otros",
@@ -8375,7 +8507,8 @@
    "Bosques, biodiversidad y áreas protegidas"
   ],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -9576,6 +9709,7 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -5,
   "nivel": "Otros",
@@ -9583,7 +9717,8 @@
    "Herramientas técnicas"
   ],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -10681,12 +10816,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -10696,12 +10833,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -10811,12 +10950,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -10843,12 +10984,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -12520,12 +12663,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -12555,12 +12700,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -12728,12 +12875,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -13028,12 +13177,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -13060,12 +13211,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -13075,12 +13228,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -13090,12 +13245,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -13154,12 +13311,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -14446,12 +14605,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -14461,12 +14622,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -14519,12 +14682,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -14789,12 +14954,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -15276,12 +15443,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -15308,12 +15477,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -15946,12 +16117,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -15961,12 +16134,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -16348,12 +16523,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -16729,12 +16906,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -16744,12 +16923,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -16759,12 +16940,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -16902,12 +17085,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -16917,12 +17102,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -16932,12 +17119,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -16947,12 +17136,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -16962,12 +17153,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -16977,12 +17170,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -17009,12 +17204,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -17056,12 +17253,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -17173,12 +17372,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -17271,12 +17472,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -17418,12 +17621,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -18922,12 +19127,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -18937,12 +19144,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -18969,12 +19178,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -19118,12 +19329,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -19148,6 +19361,7 @@
   "fuente": "OIT Centro de Turín - SST",
   "area": "SST",
   "tipo": "Catálogo",
+  "permanente": false,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
@@ -19265,6 +19479,7 @@
   "fuente": "OIT Centro de Turín - SST",
   "area": "SST",
   "tipo": "Catálogo",
+  "permanente": false,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
@@ -19331,12 +19546,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -19346,12 +19563,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -19478,12 +19697,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -19765,12 +19986,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -21631,12 +21854,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -22622,12 +22847,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -23156,12 +23383,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -23171,12 +23400,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -23186,12 +23417,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -24776,12 +25009,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -24825,12 +25060,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -24874,12 +25111,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -25591,12 +25830,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -25942,12 +26183,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -25957,12 +26200,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -26023,12 +26268,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -26072,12 +26319,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -26087,12 +26336,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -26102,12 +26353,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -26978,12 +27231,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -27807,12 +28062,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -27873,12 +28130,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -27888,12 +28147,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -28124,12 +28385,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -28139,12 +28402,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -28171,12 +28436,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -28335,12 +28602,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -28350,12 +28619,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -28397,12 +28668,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -29207,12 +29480,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -29760,12 +30035,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -29775,12 +30052,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -29790,12 +30069,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },
@@ -29805,12 +30086,14 @@
   "fuente": "FAO elearning Academy",
   "area": "Internacional",
   "tipo": "Catálogo",
+  "permanente": true,
   "visto_desde": "2026-12-31 08:46",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
   "motivos": [
-   "no parece un curso"
+   "no parece un curso",
+   "abierto todo el año"
   ],
   "horas": null
  },

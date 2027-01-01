@@ -1,3 +1,3 @@
-# Nuevos cursos relevantes (2027-01-01 11:47)
+# Nuevos cursos relevantes (2027-01-01 12:00)
 
 Nada nuevo relevante hoy.
