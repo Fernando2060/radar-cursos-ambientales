@@ -99,7 +99,7 @@ def items_catalogo(cat):
             continue
         vistos.add(href)
         yield {"url": href, "titulo": titulo[:220], "fuente": cat["nombre"],
-               "area": cat["area"], "tipo": "Catálogo"}
+               "area": cat["area"], "tipo": "Catálogo", "permanente": bool(cat.get("autoaprendizaje"))}
 
 
 def bajar_bytes(url, maximo=8_000_000):
@@ -129,6 +129,8 @@ def pdfs_de(pagina, base, maximo=2):
 
 
 def texto_de_pdf(datos, paginas=12):
+    import logging
+    logging.getLogger("pypdf").setLevel(logging.ERROR)
     try:
         from pypdf import PdfReader
         import io
@@ -140,18 +142,85 @@ def texto_de_pdf(datos, paginas=12):
         return ""
 
 
-def pdfs_del_anuncio(url):
-    """Texto de las bases en PDF enlazadas desde el anuncio (hasta 2 archivos)."""
-    pag = bajar(url)
-    if not pag:
-        return ""
+OFICIALES = (".gob.pe", "campus.paho.org", "elearning.fao.org", "unccelearn.org", "cursos.iadb.org",
+             "itcilo.org", "cepal.org", "capacitacionlaboral.trabajo.gob.pe")
+NO_SEGUIR = re.compile(r"forms\.gle|docs\.google\.com/forms|forms\.office|forms\.cloud\.microsoft|"
+                       r"login|logout|signup|registrarse|/user/|facebook|twitter|x\.com|instagram|"
+                       r"linkedin|youtube|wa\.me|tiktok|mailto:", re.I)
+BOTON_INSCRIPCION = re.compile(r"ingres|inscr|postul|más información|mas información|bases|convocatoria|"
+                               r"requisit|cronograma|brochure|curso|programa|aula|matr", re.I)
+
+
+def es_oficial(href):
+    host = urlparse(href).netloc.lower()
+    return any(host == d.lstrip(".") or host.endswith(d) for d in OFICIALES)
+
+
+def cuerpo_html(pagina):
+    """HTML del cuerpo del anuncio de gob.pe (sin menú ni pie), para no seguir enlaces del menú."""
+    i = pagina.find("Campañas y eventos")
+    if i < 0:
+        i = pagina.find("Nota de prensa")
+    j = pagina.find("Imprimir", max(i, 0) + 200)
+    return pagina[max(i, 0):j if j > 0 else None]
+
+
+def enlaces_inscripcion(pagina, base, maximo=2):
+    """Botones del anuncio que llevan a otra página oficial: micrositio, plataforma o aula."""
+    out = []
+    for href, texto in enlaces(cuerpo_html(pagina), base):
+        if href in out or NO_SEGUIR.search(href) or re.search(r"\.pdf($|\?)", href, re.I):
+            continue
+        if not es_oficial(href) or href.rstrip("/") == base.rstrip("/"):
+            continue
+        host, ruta = urlparse(href).netloc, urlparse(href).path
+        if host == "www.gob.pe" and "/institucion/" in ruta and "/campa" not in ruta:
+            continue  # menú o noticias de gob.pe
+        # plataformas de cursos (OPS, FAO, etc.) se siguen siempre; en .gob.pe solo botones de inscripción
+        if not host.endswith("gob.pe") or BOTON_INSCRIPCION.search(texto + " " + href):
+            out.append(href)
+        if len(out) >= maximo:
+            break
+    return out
+
+
+def leer_pdfs(pagina, base, maximo=2):
     textos = []
-    for h in pdfs_de(pag, url):
+    for h in pdfs_de(pagina, base, maximo):
         datos = bajar_bytes(h)
         if datos:
             textos.append(texto_de_pdf(datos))
         time.sleep(0.5)
-    return " ".join(t for t in textos if t)
+    return [t for t in textos if t]
+
+
+def material_del_anuncio(url):
+    """Texto extra para completar inscripción y requisitos, sin iniciar sesión ni llenar nada:
+    1) PDF enlazados en el anuncio; 2) páginas oficiales a las que lleva el botón de inscripción,
+    sus PDF y, en el mismo sitio, sus secciones de requisitos o bases."""
+    pag = bajar(url)
+    if not pag:
+        return "", []
+    textos, visitados = leer_pdfs(pag, url), []
+    for destino in enlaces_inscripcion(pag, url):
+        p2 = bajar(destino)
+        visitados.append(destino)
+        if not p2:
+            continue
+        textos += leer_pdfs(p2, destino)  # primero las bases, que traen el cronograma completo
+        host = urlparse(destino).netloc
+        sub = [h for h, t in enlaces(p2, destino)
+               if urlparse(h).netloc == host and not NO_SEGUIR.search(h)
+               and re.search(r"requisit|inscr|bases|cronograma|convocatoria", h + " " + t, re.I)
+               and not re.search(r"\.pdf($|\?)", h, re.I)]
+        for h in list(dict.fromkeys(sub))[:2]:
+            p3 = bajar(h)
+            if p3:
+                textos.append(texto_plano(p3)[:8000])
+            time.sleep(0.5)
+        textos.append(texto_plano(p2)[:8000])
+        time.sleep(0.5)
+    return " ".join(textos), visitados
 
 
 def detalle_gobpe(url):
@@ -279,7 +348,7 @@ def analizar_detalle(item, texto, hoy, texto_pdf=""):
     insc = extraer_inscripcion(t, hoy.year)
     req = extraer_requisitos(t)
     origen = []
-    if texto_pdf and not insc:
+    if texto_pdf and not insc:  # texto_pdf = PDF y páginas oficiales enlazadas
         insc = extraer_inscripcion(texto_pdf + " " + t[-30:], hoy.year)
         if insc:
             origen.append("inscripción")
@@ -291,7 +360,13 @@ def analizar_detalle(item, texto, hoy, texto_pdf=""):
     item["cierre"] = insc["cierre"] if insc else ""
     item["requisitos"] = req or ""
     item["desde_pdf"] = origen
-    item["pdf_revisado"] = True
+    todo = (t + " " + texto_pdf).lower()
+    item["lleno"] = bool(re.search(r"cubrió su capacidad|cupo(s)? (lleno|cubierto|agotado)|vacantes agotadas|"
+                                   r"no hay vacantes|inscripciones cerradas", todo))
+    item["permanente"] = (not item["cierre"]) and bool(re.search(
+        r"autoaprendizaje|autoformativ|a tu ritmo|a su propio ritmo|acceso libre|abierto todo el año|"
+        r"disponible todo el año|inscripción permanente", todo))
+    item["revisado_v"] = 2
 
 
 # ---------- puntaje ----------
@@ -353,7 +428,11 @@ def puntuar(item, crit, anio):
             pts -= 3; motivos.append(f"solo {h} h")
         else:
             motivos.append(f"{h} h")
-    if item.get("cierre"):
+    if item.get("lleno"):
+        pts -= 4; motivos.append("cupo lleno")
+    elif item.get("permanente"):
+        motivos.append("abierto todo el año")
+    elif item.get("cierre"):
         if item["cierre"] < dt.date.today().isoformat():
             pts -= 4; motivos.append("inscripción cerrada")
         else:
@@ -367,10 +446,14 @@ def puntuar(item, crit, anio):
 # ---------- salida ----------
 
 def celda_inscripcion(it):
+    if it.get("lleno"):
+        return "<span class='ce'>Cupo lleno</span>"
+    if it.get("permanente"):
+        return "<span class='ab'>Abierto todo el año (autoaprendizaje)</span>"
     c = it.get("cierre")
     frase = html.escape(it.get("inscripcion") or "")
     if "inscripción" in it.get("desde_pdf", []):
-        frase += " (según las bases en PDF)"
+        frase += " (según las bases o la página de inscripción)"
     if c:
         fecha = dt.date.fromisoformat(c).strftime("%d/%m/%Y")
         if c >= dt.date.today().isoformat():
@@ -378,7 +461,7 @@ def celda_inscripcion(it):
         return f"<span class='ce'>Cerrada el {fecha}</span><div class='f'>{frase}</div>"
     if "requisitos" not in it:
         return "<span class='nd'>Aún no revisado</span>"
-    return "<span class='nd'>Fechas no indicadas en el anuncio ni en sus PDF; revisa la página</span>"
+    return "<span class='nd'>Fechas no indicadas en el anuncio, sus PDF ni su página de inscripción</span>"
 
 
 def pagina_html(items, generado):
@@ -389,8 +472,8 @@ def pagina_html(items, generado):
         filas.append(
             "<tr class='{c}'><td>{p}</td><td><a href='{u}'>{t}</a><div class='m'>{m}</div></td>"
             "<td>{ins}</td><td class='rq'>{rq}</td><td>{f}</td><td>{te}</td><td>{d}</td></tr>".format(
-                ins=celda_inscripcion(it), rq=html.escape((it.get("requisitos") + (" (según las bases en PDF)" if "requisitos" in it.get("desde_pdf", []) else ""))
-                             if it.get("requisitos") else "No indicados en el anuncio ni en sus PDF; revisa la página"),
+                ins=celda_inscripcion(it), rq=html.escape((it.get("requisitos") + (" (según las bases o la página de inscripción)" if "requisitos" in it.get("desde_pdf", []) else ""))
+                             if it.get("requisitos") else "No indicados en el anuncio, sus PDF ni su página de inscripción"),
                 c="muy" if it["nivel"] == "Muy relevante" else "rel", p=it["puntaje"],
                 u=html.escape(it["url"]), t=html.escape(it["titulo"]),
                 m=html.escape(", ".join(it["motivos"])), f=html.escape(it["fuente"]),
@@ -444,7 +527,7 @@ def main():
         prev = previos.get(it["url"])
         if prev:
             for k in ("senales", "horas_texto", "visto_desde", "inscripcion", "cierre", "requisitos",
-                      "desde_pdf", "pdf_revisado"):
+                      "desde_pdf", "pdf_revisado", "revisado_v", "lleno", "permanente"):
                 if k in prev:
                     it[k] = prev[k]
         else:
@@ -453,8 +536,8 @@ def main():
             # solo se abre el detalle de los anuncios que parecen formativos
             if it["tipo"] != "Catálogo" and leidos < a.max_detalles and any(contiene(tn, p) for p in formativo):
                 it["texto"] = detalle_gobpe(it["url"]); leidos += 1
-                pdf = pdfs_del_anuncio(it["url"]) if it["texto"] else ""
-                analizar_detalle(it, it["texto"], hoy, pdf)
+                extra, _ = material_del_anuncio(it["url"]) if it["texto"] else ("", [])
+                analizar_detalle(it, it["texto"], hoy, extra)
                 time.sleep(0.5)
             nuevos.append(it)
         actuales[it["url"]] = puntuar(it, crit, anio)
@@ -469,11 +552,11 @@ def main():
         for it in sorted(actuales.values(), key=lambda x: -x["puntaje"]):
             if leidos >= a.max_detalles or it["nivel"] == "Otros":
                 continue
-            if it.get("pdf_revisado") or it["tipo"] == "Catálogo":
+            if it.get("revisado_v", 0) >= 2 or it["tipo"] == "Catálogo":
                 continue
             texto = detalle_gobpe(it["url"]); leidos += 1
             if texto:
-                analizar_detalle(it, texto, hoy, pdfs_del_anuncio(it["url"]))
+                analizar_detalle(it, texto, hoy, material_del_anuncio(it["url"])[0])
                 it.pop("senales", None)
                 it["texto"] = texto
                 puntuar(it, crit, anio)

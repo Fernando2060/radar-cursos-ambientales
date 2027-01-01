@@ -47,5 +47,5 @@ La búsqueda diaria corre sola con GitHub Actions (`.github/workflows/diario.yml
   en `data/cursos.json` desde la primera búsqueda.
 - El puntaje se basa en palabras: puede subir alguna noticia que no es un curso o dejar
   abajo uno bueno con título poco claro.
-- Vigencia de inscripción y requisitos se toman del texto del anuncio y, si no están ahí, de hasta dos PDF enlazados en él (bases, brochure, cronograma). Si el dato está en un formulario externo o en un PDF escaneado, la tabla lo indica.
+- Vigencia de inscripción y requisitos se toman del texto del anuncio; si no están, de sus PDF y de la página oficial a la que lleva el botón de inscripción (micrositio, plataforma o aula), con sus bases. Nunca inicia sesión ni llena formularios. Marca "Cupo lleno" y "Abierto todo el año" para cursos de autoaprendizaje. Si el dato está en un formulario externo o en un PDF escaneado, la tabla lo indica.
 - Las aulas virtuales (OEFA, CENEPRED, Serfor Educa, ENAP) no se revisan por dentro.

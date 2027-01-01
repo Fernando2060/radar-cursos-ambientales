@@ -56,24 +56,28 @@ entidades = [
 # guardan los que parecen cursos (patron = expresión regular sobre la dirección del enlace).
 [[catalogos]]
 nombre = "Capacíta-T (MTPE)"
+autoaprendizaje = true
 area = "SST"
 url = "https://capacitacionlaboral.trabajo.gob.pe/cursos/"
 patron = "/cursos?/[^/?#]+/?$"
 
 [[catalogos]]
 nombre = "Campus Virtual de Salud Pública (OPS) - Nodo Perú"
+autoaprendizaje = true
 area = "Salud"
 url = "https://campus.paho.org/peru/"
 patron = "/(curso|course|cursos)/"
 
 [[catalogos]]
 nombre = "FAO elearning Academy"
+autoaprendizaje = true
 area = "Internacional"
 url = "https://elearning.fao.org/course/index.php?lang=es"
 patron = "course/(view|index)\\.php\\?(id|categoryid)="
 
 [[catalogos]]
 nombre = "UN CC:e-Learn (UNITAR)"
+autoaprendizaje = true
 area = "Internacional"
 url = "https://unccelearn.org/courses/?lang=es&language=es"
 patron = "/course/view/"
