@@ -5,33 +5,6 @@
   "fuente": "MVCS",
   "area": "Ambiental",
   "tipo": "Campaña",
-  "horas_texto": 130,
-  "visto_desde": "2026-12-31 07:53",
-  "inscripcion": "postulación: 13 y 14 de mayo",
-  "cierre": "2026-05-14",
-  "requisitos": "Requisitos: Bachiller o titulado de universidades públicas y/o privadas a nivel nacional. Obtener nota aprobatoria igual o mayor a trece (13) en la evaluación de selección. Contar con un (01) año de experiencia relacionado a temas ambientales. DJ de no contar…",
-  "desde_pdf": [],
-  "pdf_revisado": true,
-  "puntaje": 18,
-  "nivel": "Muy relevante",
-  "temas": [
-   "Gestión y fiscalización ambiental",
-   "Normativa e instrumentos de gestión ambiental",
-   "Residuos sólidos y economía circular",
-   "Agua y saneamiento",
-   "Gestión del riesgo de desastres y clima"
-  ],
-  "motivos": [
-   "certificado",
-   "virtual",
-   "largo",
-   "130 h",
-   "inscripción cerrada"
-  ],
-  "horas": 130,
-  "lleno": false,
-  "permanente": false,
-  "revisado_v": 2,
   "senales": [
    "asincrónic",
    "asíncron",
@@ -52,7 +25,34 @@
    "resultados",
    "saneamiento",
    "virtual"
-  ]
+  ],
+  "horas_texto": 130,
+  "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "postulación: 13 y 14 de mayo",
+  "cierre": "2026-05-14",
+  "requisitos": "Requisitos: Bachiller o titulado de universidades públicas y/o privadas a nivel nacional. Obtener nota aprobatoria igual o mayor a trece (13) en la evaluación de selección. Contar con un (01) año de experiencia relacionado a temas ambientales. DJ de no contar…",
+  "desde_pdf": [],
+  "pdf_revisado": true,
+  "revisado_v": 2,
+  "lleno": false,
+  "permanente": false,
+  "puntaje": 18,
+  "nivel": "Muy relevante",
+  "temas": [
+   "Gestión y fiscalización ambiental",
+   "Normativa e instrumentos de gestión ambiental",
+   "Residuos sólidos y economía circular",
+   "Agua y saneamiento",
+   "Gestión del riesgo de desastres y clima"
+  ],
+  "motivos": [
+   "certificado",
+   "virtual",
+   "largo",
+   "130 h",
+   "inscripción cerrada"
+  ],
+  "horas": 130
  },
  {
   "url": "https://www.gob.pe/institucion/ensap/noticias/1489500-ensap-promueve-capacitacion-gratuita-de-la-ops-para-fortalecer-la-respuesta-sanitaria-frente-al-fenomeno-el-nino",
@@ -60,30 +60,6 @@
   "fuente": "ENSAP",
   "area": "Salud",
   "tipo": "Noticia",
-  "horas_texto": null,
-  "visto_desde": "2026-12-31 07:53",
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "",
-  "desde_pdf": [],
-  "pdf_revisado": true,
-  "puntaje": 13,
-  "nivel": "Muy relevante",
-  "temas": [
-   "Agua y saneamiento",
-   "Gestión del riesgo de desastres y clima",
-   "Salud ambiental y vectores"
-  ],
-  "motivos": [
-   "gratis",
-   "certificado",
-   "virtual",
-   "abierto todo el año"
-  ],
-  "horas": null,
-  "lleno": false,
-  "permanente": true,
-  "revisado_v": 2,
   "senales": [
    "autoaprendizaje",
    "capacitación",
@@ -101,14 +77,7 @@
    "saneamiento",
    "vigilancia epidemiológica",
    "virtual"
-  ]
- },
- {
-  "url": "https://www.gob.pe/institucion/ensap/noticias/1452555-minsa-y-la-ops-lanzan-cursos-virtuales-especializados-para-preparar-a-profesionales-de-la-salud-ante-el-fenomeno-el-nino",
-  "titulo": "Minsa y la OPS lanzan cursos virtuales especializados para preparar a profesionales de la salud ante el fenómeno El Niño",
-  "fuente": "ENSAP",
-  "area": "Salud",
-  "tipo": "Noticia",
+  ],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
   "inscripcion": "",
@@ -116,6 +85,9 @@
   "requisitos": "",
   "desde_pdf": [],
   "pdf_revisado": true,
+  "revisado_v": 2,
+  "lleno": false,
+  "permanente": true,
   "puntaje": 13,
   "nivel": "Muy relevante",
   "temas": [
@@ -126,12 +98,17 @@
   "motivos": [
    "gratis",
    "certificado",
-   "virtual"
+   "virtual",
+   "abierto todo el año"
   ],
-  "horas": null,
-  "lleno": false,
-  "permanente": false,
-  "revisado_v": 2,
+  "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/ensap/noticias/1452555-minsa-y-la-ops-lanzan-cursos-virtuales-especializados-para-preparar-a-profesionales-de-la-salud-ante-el-fenomeno-el-nino",
+  "titulo": "Minsa y la OPS lanzan cursos virtuales especializados para preparar a profesionales de la salud ante el fenómeno El Niño",
+  "fuente": "ENSAP",
+  "area": "Salud",
+  "tipo": "Noticia",
   "senales": [
    "capacitación",
    "certificación",
@@ -147,7 +124,30 @@
    "riesgo de desastres",
    "saneamiento",
    "virtual"
-  ]
+  ],
+  "horas_texto": null,
+  "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
+  "revisado_v": 2,
+  "lleno": false,
+  "permanente": false,
+  "puntaje": 13,
+  "nivel": "Muy relevante",
+  "temas": [
+   "Agua y saneamiento",
+   "Gestión del riesgo de desastres y clima",
+   "Salud ambiental y vectores"
+  ],
+  "motivos": [
+   "gratis",
+   "certificado",
+   "virtual"
+  ],
+  "horas": null
  },
  {
   "url": "https://www.gob.pe/institucion/ensap/noticias/1473471-ensap-lanza-curso-virtual-para-fortalecer-la-prevencion-diagnostico-y-manejo-del-sarampion-en-el-pais",
@@ -155,29 +155,6 @@
   "fuente": "ENSAP",
   "area": "Salud",
   "tipo": "Noticia",
-  "horas_texto": 56,
-  "visto_desde": "2026-12-31 07:53",
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "",
-  "desde_pdf": [],
-  "pdf_revisado": true,
-  "puntaje": 10,
-  "nivel": "Muy relevante",
-  "temas": [
-   "Salud ambiental y vectores"
-  ],
-  "motivos": [
-   "gratis",
-   "certificado",
-   "virtual",
-   "56 h",
-   "abierto todo el año"
-  ],
-  "horas": 56,
-  "lleno": false,
-  "permanente": true,
-  "revisado_v": 2,
   "senales": [
    "autoformativ",
    "capacitación",
@@ -191,7 +168,30 @@
    "mooc",
    "vigilancia epidemiológica",
    "virtual"
-  ]
+  ],
+  "horas_texto": 56,
+  "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
+  "revisado_v": 2,
+  "lleno": false,
+  "permanente": true,
+  "puntaje": 10,
+  "nivel": "Muy relevante",
+  "temas": [
+   "Salud ambiental y vectores"
+  ],
+  "motivos": [
+   "gratis",
+   "certificado",
+   "virtual",
+   "56 h",
+   "abierto todo el año"
+  ],
+  "horas": 56
  },
  {
   "url": "https://www.gob.pe/institucion/sunass/noticias/1489195-universitarios-de-san-martin-logran-becas-y-el-primer-puesto-en-iniciativas-nacionales-de-la-sunass",
@@ -239,6 +239,16 @@
   "fuente": "MINCETUR",
   "area": "Ambiental",
   "tipo": "Campaña",
+  "senales": [
+   "aula virtual",
+   "curso",
+   "gestión ambiental",
+   "gratuita",
+   "seminario",
+   "virtual",
+   "webinar",
+   "áreas naturales protegidas"
+  ],
   "horas_texto": null,
   "visto_desde": "2027-01-01 11:24",
   "inscripcion": "",
@@ -246,6 +256,9 @@
   "requisitos": "",
   "desde_pdf": [],
   "pdf_revisado": true,
+  "revisado_v": 2,
+  "lleno": false,
+  "permanente": false,
   "puntaje": 9,
   "nivel": "Muy relevante",
   "temas": [
@@ -256,20 +269,7 @@
    "gratis",
    "virtual"
   ],
-  "horas": null,
-  "lleno": false,
-  "permanente": false,
-  "revisado_v": 2,
-  "senales": [
-   "aula virtual",
-   "curso",
-   "gestión ambiental",
-   "gratuita",
-   "seminario",
-   "virtual",
-   "webinar",
-   "áreas naturales protegidas"
-  ]
+  "horas": null
  },
  {
   "url": "https://www.gob.pe/institucion/ensap/noticias/1489049-ensap-amplia-el-acceso-a-capacitacion-virtual-sobre-cuidado-integral-en-dengue",
@@ -277,27 +277,6 @@
   "fuente": "ENSAP",
   "area": "Salud",
   "tipo": "Noticia",
-  "horas_texto": 24,
-  "visto_desde": "2026-12-31 07:53",
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "dirigido a los profesionales de la salud del Ministerio de Salud y a la sociedad civil en general. Comprende 24 horas académicas, desarrolladas a través de módulos interactivos que permiten a los participantes avanzar de manera autónoma. Su contenido está…",
-  "desde_pdf": [],
-  "pdf_revisado": true,
-  "puntaje": 9,
-  "nivel": "Muy relevante",
-  "temas": [
-   "Salud ambiental y vectores"
-  ],
-  "motivos": [
-   "gratis",
-   "virtual",
-   "24 h"
-  ],
-  "horas": 24,
-  "lleno": false,
-  "permanente": false,
-  "revisado_v": 2,
   "senales": [
    "capacitación",
    "curso",
@@ -308,7 +287,28 @@
    "gratuito",
    "mooc",
    "virtual"
-  ]
+  ],
+  "horas_texto": 24,
+  "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "dirigido a los profesionales de la salud del Ministerio de Salud y a la sociedad civil en general. Comprende 24 horas académicas, desarrolladas a través de módulos interactivos que permiten a los participantes avanzar de manera autónoma. Su contenido está…",
+  "desde_pdf": [],
+  "pdf_revisado": true,
+  "revisado_v": 2,
+  "lleno": false,
+  "permanente": false,
+  "puntaje": 9,
+  "nivel": "Muy relevante",
+  "temas": [
+   "Salud ambiental y vectores"
+  ],
+  "motivos": [
+   "gratis",
+   "virtual",
+   "24 h"
+  ],
+  "horas": 24
  },
  {
   "url": "https://www.gob.pe/institucion/osinergmin/campa%C3%B1as/146162-peu-programa-de-extension-universitaria-de-osinergmin-2027",
@@ -316,27 +316,6 @@
   "fuente": "OSINERGMIN",
   "area": "Ambiental",
   "tipo": "Campaña",
-  "horas_texto": 200,
-  "visto_desde": "2026-12-31 07:53",
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "",
-  "desde_pdf": [],
-  "pdf_revisado": true,
-  "puntaje": 9,
-  "nivel": "Muy relevante",
-  "temas": [],
-  "motivos": [
-   "gratis",
-   "certificado",
-   "virtual",
-   "largo",
-   "200 h"
-  ],
-  "horas": 200,
-  "lleno": false,
-  "permanente": false,
-  "revisado_v": 2,
   "senales": [
    "beca completa",
    "capacitación",
@@ -347,7 +326,28 @@
    "formación",
    "programa de extensión",
    "virtual"
-  ]
+  ],
+  "horas_texto": 200,
+  "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
+  "revisado_v": 2,
+  "lleno": false,
+  "permanente": false,
+  "puntaje": 9,
+  "nivel": "Muy relevante",
+  "temas": [],
+  "motivos": [
+   "gratis",
+   "certificado",
+   "virtual",
+   "largo",
+   "200 h"
+  ],
+  "horas": 200
  },
  {
   "url": "https://www.gob.pe/institucion/vivienda/noticias/1491966-ministerio-de-vivienda-oficializa-el-iv-curso-de-extension-universitaria-en-vivienda-y-urbanismo-para-el-2027",
@@ -392,6 +392,18 @@
   "fuente": "SUNASS",
   "area": "Ambiental",
   "tipo": "Noticia",
+  "senales": [
+   "agua potable",
+   "becas",
+   "capacitación",
+   "extensión universitaria",
+   "formación",
+   "ganan becas",
+   "gratuita",
+   "programa de extensión",
+   "saneamiento",
+   "virtual"
+  ],
   "horas_texto": 150,
   "visto_desde": "2026-12-31 07:53",
   "inscripcion": "",
@@ -399,6 +411,9 @@
   "requisitos": "",
   "desde_pdf": [],
   "pdf_revisado": true,
+  "revisado_v": 2,
+  "lleno": false,
+  "permanente": false,
   "puntaje": 7,
   "nivel": "Muy relevante",
   "temas": [
@@ -411,22 +426,7 @@
    "resultado",
    "150 h"
   ],
-  "horas": 150,
-  "lleno": false,
-  "permanente": false,
-  "revisado_v": 2,
-  "senales": [
-   "agua potable",
-   "becas",
-   "capacitación",
-   "extensión universitaria",
-   "formación",
-   "ganan becas",
-   "gratuita",
-   "programa de extensión",
-   "saneamiento",
-   "virtual"
-  ]
+  "horas": 150
  },
  {
   "url": "https://www.gob.pe/institucion/oefa/campa%C3%B1as/146943-programa-de-extension-universitaria-del-oefa-peu-2027",
@@ -434,6 +434,17 @@
   "fuente": "OEFA",
   "area": "Ambiental",
   "tipo": "Campaña",
+  "senales": [
+   "beca del 100",
+   "egresados del",
+   "estudiantes de los",
+   "extensión universitaria",
+   "fiscalización ambiental",
+   "formación",
+   "gestión ambiental",
+   "programa de extensión",
+   "virtual"
+  ],
   "horas_texto": 160,
   "visto_desde": "2026-12-31 07:53",
   "inscripcion": "Inscripción mediante el registro Web (registro de datos) Del 09 al 22 de noviembre de 2026 Revisión de la ficha de inscripción Del 23 al 24 de noviemb",
@@ -443,6 +454,9 @@
    "inscripción"
   ],
   "pdf_revisado": true,
+  "revisado_v": 2,
+  "lleno": false,
+  "permanente": false,
   "puntaje": 6,
   "nivel": "Relevante",
   "temas": [
@@ -456,21 +470,7 @@
    "160 h",
    "inscripción cerrada"
   ],
-  "horas": 160,
-  "lleno": false,
-  "permanente": false,
-  "revisado_v": 2,
-  "senales": [
-   "beca del 100",
-   "egresados del",
-   "estudiantes de los",
-   "extensión universitaria",
-   "fiscalización ambiental",
-   "formación",
-   "gestión ambiental",
-   "programa de extensión",
-   "virtual"
-  ]
+  "horas": 160
  },
  {
   "url": "https://www.gob.pe/institucion/mincetur/campa%C3%B1as/139995-16-nuevos-videos-entre-webinars-y-seminarios-accesibles-para-ti",
@@ -522,6 +522,14 @@
   "fuente": "CITEforestal Pucallpa",
   "area": "Ambiental",
   "tipo": "Campaña",
+  "senales": [
+   "capacitación",
+   "curso",
+   "cursos",
+   "forestal",
+   "gratuito",
+   "sig"
+  ],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
   "inscripcion": "",
@@ -529,6 +537,9 @@
   "requisitos": "",
   "desde_pdf": [],
   "pdf_revisado": true,
+  "revisado_v": 2,
+  "lleno": false,
+  "permanente": false,
   "puntaje": 5,
   "nivel": "Relevante",
   "temas": [
@@ -538,18 +549,7 @@
   "motivos": [
    "gratis"
   ],
-  "horas": null,
-  "lleno": false,
-  "permanente": false,
-  "revisado_v": 2,
-  "senales": [
-   "capacitación",
-   "curso",
-   "cursos",
-   "forestal",
-   "gratuito",
-   "sig"
-  ]
+  "horas": null
  },
  {
   "url": "https://www.gob.pe/institucion/sernanp/noticias/1459672-peru-fortalece-su-capacidad-de-respuesta-ante-incendios-forestales-con-formacion-de-instructores-y-cooperacion-espanola",
@@ -557,24 +557,6 @@
   "fuente": "SERNANP",
   "area": "Ambiental",
   "tipo": "Noticia",
-  "horas_texto": null,
-  "visto_desde": "2026-12-31 07:53",
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "",
-  "desde_pdf": [],
-  "pdf_revisado": true,
-  "puntaje": 5,
-  "nivel": "Relevante",
-  "temas": [
-   "Gestión del riesgo de desastres y clima",
-   "Bosques, biodiversidad y áreas protegidas"
-  ],
-  "motivos": [],
-  "horas": null,
-  "lleno": false,
-  "permanente": false,
-  "revisado_v": 2,
   "senales": [
    "cambio climático",
    "capacitación",
@@ -584,14 +566,7 @@
    "forestal",
    "formación",
    "áreas naturales protegidas"
-  ]
- },
- {
-  "url": "https://www.gob.pe/institucion/otass/campa%C3%B1as/147127-taller-de-articulacion-para-impulsar-iniciativas-de-economia-circular-en-las-eps",
-  "titulo": "Taller de articulación para impulsar iniciativas de economía circular en las EPS",
-  "fuente": "OTASS",
-  "area": "Ambiental",
-  "tipo": "Campaña",
+  ],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
   "inscripcion": "",
@@ -599,6 +574,40 @@
   "requisitos": "",
   "desde_pdf": [],
   "pdf_revisado": true,
+  "revisado_v": 2,
+  "lleno": false,
+  "permanente": false,
+  "puntaje": 5,
+  "nivel": "Relevante",
+  "temas": [
+   "Gestión del riesgo de desastres y clima",
+   "Bosques, biodiversidad y áreas protegidas"
+  ],
+  "motivos": [],
+  "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/otass/campa%C3%B1as/147127-taller-de-articulacion-para-impulsar-iniciativas-de-economia-circular-en-las-eps",
+  "titulo": "Taller de articulación para impulsar iniciativas de economía circular en las EPS",
+  "fuente": "OTASS",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "senales": [
+   "economía circular",
+   "resultados",
+   "saneamiento",
+   "taller"
+  ],
+  "horas_texto": null,
+  "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
+  "revisado_v": 2,
+  "lleno": false,
+  "permanente": false,
   "puntaje": 5,
   "nivel": "Relevante",
   "temas": [
@@ -606,16 +615,7 @@
    "Agua y saneamiento"
   ],
   "motivos": [],
-  "horas": null,
-  "lleno": false,
-  "permanente": false,
-  "revisado_v": 2,
-  "senales": [
-   "economía circular",
-   "resultados",
-   "saneamiento",
-   "taller"
-  ]
+  "horas": null
  },
  {
   "url": "https://www.gob.pe/institucion/sunass/noticias/1491523-tres-universitarios-de-la-libertad-ganan-becas-para-contribuir-a-mejorar-servicios-de-agua-potable-y-saneamiento",
@@ -623,6 +623,19 @@
   "fuente": "SUNASS",
   "area": "Ambiental",
   "tipo": "Noticia",
+  "senales": [
+   "agua potable",
+   "becas",
+   "capacitación",
+   "estudiantes de los",
+   "extensión universitaria",
+   "formación",
+   "ganan becas",
+   "gratuita",
+   "programa de extensión",
+   "saneamiento",
+   "virtual"
+  ],
   "horas_texto": 150,
   "visto_desde": "2026-12-31 07:53",
   "inscripcion": "",
@@ -630,6 +643,9 @@
   "requisitos": "",
   "desde_pdf": [],
   "pdf_revisado": true,
+  "revisado_v": 2,
+  "lleno": false,
+  "permanente": false,
   "puntaje": 5,
   "nivel": "Relevante",
   "temas": [
@@ -643,23 +659,7 @@
    "resultado",
    "150 h"
   ],
-  "horas": 150,
-  "lleno": false,
-  "permanente": false,
-  "revisado_v": 2,
-  "senales": [
-   "agua potable",
-   "becas",
-   "capacitación",
-   "estudiantes de los",
-   "extensión universitaria",
-   "formación",
-   "ganan becas",
-   "gratuita",
-   "programa de extensión",
-   "saneamiento",
-   "virtual"
-  ]
+  "horas": 150
  },
  {
   "url": "https://www.gob.pe/institucion/sernanp/noticias/1486873-ancash-fortalecen-la-formacion-de-brigadas-para-prevenir-y-combatir-incendios-forestales-en-la-reserva-de-biosfera-huascaran",
@@ -667,24 +667,6 @@
   "fuente": "SERNANP",
   "area": "Ambiental",
   "tipo": "Noticia",
-  "horas_texto": null,
-  "visto_desde": "2026-12-31 07:53",
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "",
-  "desde_pdf": [],
-  "pdf_revisado": true,
-  "puntaje": 5,
-  "nivel": "Relevante",
-  "temas": [
-   "Gestión del riesgo de desastres y clima",
-   "Bosques, biodiversidad y áreas protegidas"
-  ],
-  "motivos": [],
-  "horas": null,
-  "lleno": false,
-  "permanente": false,
-  "revisado_v": 2,
   "senales": [
    "biodiversidad",
    "capacitación",
@@ -695,7 +677,25 @@
    "forestal",
    "formación",
    "áreas naturales protegidas"
-  ]
+  ],
+  "horas_texto": null,
+  "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
+  "revisado_v": 2,
+  "lleno": false,
+  "permanente": false,
+  "puntaje": 5,
+  "nivel": "Relevante",
+  "temas": [
+   "Gestión del riesgo de desastres y clima",
+   "Bosques, biodiversidad y áreas protegidas"
+  ],
+  "motivos": [],
+  "horas": null
  },
  {
   "url": "https://www.gob.pe/institucion/mincetur/campa%C3%B1as/142426-convocatoria-del-curso-planificacion-y-gestion-de-productos-turisticos",
@@ -743,6 +743,13 @@
   "fuente": "OTASS",
   "area": "Ambiental",
   "tipo": "Campaña",
+  "senales": [
+   "agua potable",
+   "aguas residuales",
+   "capacitación",
+   "gratuito",
+   "saneamiento"
+  ],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
   "inscripcion": "",
@@ -750,6 +757,9 @@
   "requisitos": "",
   "desde_pdf": [],
   "pdf_revisado": true,
+  "revisado_v": 2,
+  "lleno": false,
+  "permanente": false,
   "puntaje": 4,
   "nivel": "Relevante",
   "temas": [
@@ -758,17 +768,7 @@
   "motivos": [
    "gratis"
   ],
-  "horas": null,
-  "lleno": false,
-  "permanente": false,
-  "revisado_v": 2,
-  "senales": [
-   "agua potable",
-   "aguas residuales",
-   "capacitación",
-   "gratuito",
-   "saneamiento"
-  ]
+  "horas": null
  },
  {
   "url": "https://www.gob.pe/institucion/ingemmet/noticias/1486625-ingemmet-ofrece-80-becas-integrales-para-jovenes-universitarios-en-geologia-y-mineria",
@@ -776,31 +776,6 @@
   "fuente": "INGEMMET",
   "area": "Ambiental",
   "tipo": "Noticia",
-  "horas_texto": 160,
-  "visto_desde": "2026-12-31 07:53",
-  "inscripcion": "inscripciones son gratuitas y estarán abiertas del 11 al 17 de diciembre de 2026 , a través de la plataforma oficial",
-  "cierre": "2026-12-17",
-  "requisitos": "dirigido a estudiantes de los últimos años y recién egresados de las universidades del país. Ofrecerá formación gratuita y oportunidades de acceso a prácticas en la institución. Fotos: INGEMMET 11 de diciembre de 2026 - 9:30 a. m. El Instituto Geológico,…",
-  "desde_pdf": [],
-  "pdf_revisado": true,
-  "puntaje": 4,
-  "nivel": "Relevante",
-  "temas": [
-   "Herramientas técnicas"
-  ],
-  "motivos": [
-   "gratis",
-   "certificado",
-   "virtual",
-   "largo",
-   "restringido",
-   "160 h",
-   "inscripción cerrada"
-  ],
-  "horas": 160,
-  "lleno": false,
-  "permanente": false,
-  "revisado_v": 2,
   "senales": [
    "análisis de datos",
    "becas",
@@ -815,7 +790,32 @@
    "programa de extensión",
    "taller",
    "virtual"
-  ]
+  ],
+  "horas_texto": 160,
+  "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "inscripciones son gratuitas y estarán abiertas del 11 al 17 de diciembre de 2026 , a través de la plataforma oficial",
+  "cierre": "2026-12-17",
+  "requisitos": "dirigido a estudiantes de los últimos años y recién egresados de las universidades del país. Ofrecerá formación gratuita y oportunidades de acceso a prácticas en la institución. Fotos: INGEMMET 11 de diciembre de 2026 - 9:30 a. m. El Instituto Geológico,…",
+  "desde_pdf": [],
+  "pdf_revisado": true,
+  "revisado_v": 2,
+  "lleno": false,
+  "permanente": false,
+  "puntaje": 4,
+  "nivel": "Relevante",
+  "temas": [
+   "Herramientas técnicas"
+  ],
+  "motivos": [
+   "gratis",
+   "certificado",
+   "virtual",
+   "largo",
+   "restringido",
+   "160 h",
+   "inscripción cerrada"
+  ],
+  "horas": 160
  },
  {
   "url": "https://www.gob.pe/institucion/senace/noticias/1477656-minam-senace-y-senamhi-unen-esfuerzos-para-fortalecer-la-gestion-ambiental-con-informacion-climatica-especializada",
@@ -823,6 +823,16 @@
   "fuente": "SENACE",
   "area": "Ambiental",
   "tipo": "Noticia",
+  "senales": [
+   "capacitación",
+   "certificación",
+   "certificación ambiental",
+   "evaluación ambiental",
+   "gestión ambiental",
+   "instrumentos de gestión ambiental",
+   "recursos hídricos",
+   "resultados"
+  ],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
   "inscripcion": "",
@@ -830,6 +840,9 @@
   "requisitos": "",
   "desde_pdf": [],
   "pdf_revisado": true,
+  "revisado_v": 2,
+  "lleno": false,
+  "permanente": false,
   "puntaje": 4,
   "nivel": "Relevante",
   "temas": [
@@ -841,20 +854,7 @@
    "no parece un curso",
    "certificado"
   ],
-  "horas": null,
-  "lleno": false,
-  "permanente": false,
-  "revisado_v": 2,
-  "senales": [
-   "capacitación",
-   "certificación",
-   "certificación ambiental",
-   "evaluación ambiental",
-   "gestión ambiental",
-   "instrumentos de gestión ambiental",
-   "recursos hídricos",
-   "resultados"
-  ]
+  "horas": null
  },
  {
   "url": "https://www.gob.pe/institucion/sunass/campa%C3%B1as/145212-programa-de-extension-universitaria-2027",
@@ -862,6 +862,18 @@
   "fuente": "SUNASS",
   "area": "Ambiental",
   "tipo": "Campaña",
+  "senales": [
+   "agua potable",
+   "becas",
+   "estudiantes de los",
+   "extensión universitaria",
+   "formación",
+   "gratuita",
+   "inscripciones",
+   "programa de extensión",
+   "saneamiento",
+   "virtual"
+  ],
   "horas_texto": 150,
   "visto_desde": "2026-12-31 07:53",
   "inscripcion": "Inscripciones: del 21 de setiembre al 15 de noviembre de 2026",
@@ -869,6 +881,9 @@
   "requisitos": "¿Quiénes pueden postular? Pueden postular estudiantes de los tres últimos ciclos o egresados/as recientes de: Economía Derecho Ingeniería Sanitaria Además, deberán contar con disponibilidad exclusiva durante las siete semanas del programa y no haber sido…",
   "desde_pdf": [],
   "pdf_revisado": true,
+  "revisado_v": 2,
+  "lleno": false,
+  "permanente": false,
   "puntaje": 4,
   "nivel": "Relevante",
   "temas": [
@@ -882,22 +897,7 @@
    "150 h",
    "inscripción cerrada"
   ],
-  "horas": 150,
-  "lleno": false,
-  "permanente": false,
-  "revisado_v": 2,
-  "senales": [
-   "agua potable",
-   "becas",
-   "estudiantes de los",
-   "extensión universitaria",
-   "formación",
-   "gratuita",
-   "inscripciones",
-   "programa de extensión",
-   "saneamiento",
-   "virtual"
-  ]
+  "horas": 150
  },
  {
   "url": "https://www.gob.pe/institucion/mincetur/campa%C3%B1as/140762-programacion-de-seminarios-especializados-2026",
@@ -980,6 +980,11 @@
   "fuente": "CENEPRED",
   "area": "Gestión del riesgo",
   "tipo": "Campaña",
+  "senales": [
+   "aula virtual",
+   "riesgo de desastres",
+   "virtual"
+  ],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
   "inscripcion": "",
@@ -987,6 +992,9 @@
   "requisitos": "",
   "desde_pdf": [],
   "pdf_revisado": true,
+  "revisado_v": 2,
+  "lleno": false,
+  "permanente": false,
   "puntaje": 4,
   "nivel": "Relevante",
   "temas": [
@@ -995,15 +1003,7 @@
   "motivos": [
    "virtual"
   ],
-  "horas": null,
-  "lleno": false,
-  "permanente": false,
-  "revisado_v": 2,
-  "senales": [
-   "aula virtual",
-   "riesgo de desastres",
-   "virtual"
-  ]
+  "horas": null
  },
  {
   "url": "https://www.gob.pe/institucion/sunafil/campa%C3%B1as/123566-curso-virtual-gratuito-la-inspeccion-del-trabajo-en-el-sector-construccion",
@@ -1957,6 +1957,15 @@
   "fuente": "OEFA",
   "area": "Ambiental",
   "tipo": "Campaña",
+  "senales": [
+   "asincrónic",
+   "asíncron",
+   "curso",
+   "evaluación ambiental",
+   "extensión universitaria",
+   "fiscalización ambiental",
+   "virtual"
+  ],
   "horas_texto": 160,
   "visto_desde": "2026-12-31 07:53",
   "inscripcion": "Inscripción mediante el registro Web (registro de datos) Del 21 de octubre al 11 de noviembre del 2024",
@@ -1967,6 +1976,9 @@
    "requisitos"
   ],
   "pdf_revisado": true,
+  "revisado_v": 2,
+  "lleno": false,
+  "permanente": false,
   "puntaje": 1,
   "nivel": "Otros",
   "temas": [
@@ -1979,19 +1991,7 @@
    "160 h",
    "inscripción cerrada"
   ],
-  "horas": 160,
-  "lleno": false,
-  "permanente": false,
-  "revisado_v": 2,
-  "senales": [
-   "asincrónic",
-   "asíncron",
-   "curso",
-   "evaluación ambiental",
-   "extensión universitaria",
-   "fiscalización ambiental",
-   "virtual"
-  ]
+  "horas": 160
  },
  {
   "url": "https://www.gob.pe/institucion/devida/noticias/1489356-devida-culmina-semana-de-la-integridad-con-jornadas-de-capacitacion-para-prevenir-la-corrupcion",
@@ -2139,6 +2139,16 @@
   "fuente": "OEFA",
   "area": "Ambiental",
   "tipo": "Campaña",
+  "senales": [
+   "curso",
+   "extensión universitaria",
+   "fiscalización ambiental",
+   "formación",
+   "monitoreo ambiental",
+   "programa de extensión",
+   "taller",
+   "virtual"
+  ],
   "horas_texto": 160,
   "visto_desde": "2026-12-31 07:53",
   "inscripcion": "Inscripción mediante el registro Web (registro de datos) Del 03 al 14 de noviembre de 2025 Revisión de la ficha de inscripción Del 15 al 17 de noviemb",
@@ -2148,6 +2158,9 @@
    "inscripción"
   ],
   "pdf_revisado": true,
+  "revisado_v": 2,
+  "lleno": false,
+  "permanente": false,
   "puntaje": 1,
   "nivel": "Otros",
   "temas": [
@@ -2160,20 +2173,7 @@
    "160 h",
    "inscripción cerrada"
   ],
-  "horas": 160,
-  "lleno": false,
-  "permanente": false,
-  "revisado_v": 2,
-  "senales": [
-   "curso",
-   "extensión universitaria",
-   "fiscalización ambiental",
-   "formación",
-   "monitoreo ambiental",
-   "programa de extensión",
-   "taller",
-   "virtual"
-  ]
+  "horas": 160
  },
  {
   "url": "https://www.gob.pe/institucion/sunafil/campa%C3%B1as/147097-seminario-aliada-contra-la-violencia-decisiones-que-protegen",
@@ -2427,6 +2427,15 @@
   "fuente": "INACAL",
   "area": "Ciencia e innovación",
   "tipo": "Campaña",
+  "senales": [
+   "asíncron",
+   "autoaprendizaje",
+   "curso",
+   "economía circular",
+   "inscripciones",
+   "mooc",
+   "residuos"
+  ],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
   "inscripcion": "",
@@ -2434,6 +2443,9 @@
   "requisitos": "",
   "desde_pdf": [],
   "pdf_revisado": true,
+  "revisado_v": 2,
+  "lleno": true,
+  "permanente": true,
   "puntaje": 0,
   "nivel": "Otros",
   "temas": [
@@ -2443,19 +2455,7 @@
    "virtual",
    "cupo lleno"
   ],
-  "horas": null,
-  "lleno": true,
-  "permanente": true,
-  "revisado_v": 2,
-  "senales": [
-   "asíncron",
-   "autoaprendizaje",
-   "curso",
-   "economía circular",
-   "inscripciones",
-   "mooc",
-   "residuos"
-  ]
+  "horas": null
  },
  {
   "url": "https://www.gob.pe/institucion/inacal/campa%C3%B1as/145573-curso-mooc-economia-circular-e-infraestructura-de-la-calidad-sector-manufactura",
@@ -2499,26 +2499,6 @@
   "fuente": "INACAL",
   "area": "Ciencia e innovación",
   "tipo": "Campaña",
-  "horas_texto": null,
-  "visto_desde": "2026-12-31 07:53",
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "Dirigido a: Micro, pequeñas y medianas empresas (MIPYME) del sector turismo: hoteles, restaurantes, agencias de viaje, operadores turísticos y gestores de destinos. Inscríbete aquí: [ultimo cambio 2026]",
-  "desde_pdf": [],
-  "pdf_revisado": true,
-  "puntaje": 0,
-  "nivel": "Otros",
-  "temas": [
-   "Residuos sólidos y economía circular"
-  ],
-  "motivos": [
-   "virtual",
-   "cupo lleno"
-  ],
-  "horas": null,
-  "lleno": true,
-  "permanente": true,
-  "revisado_v": 2,
   "senales": [
    "asíncron",
    "autoaprendizaje",
@@ -2526,21 +2506,17 @@
    "economía circular",
    "inscripciones",
    "mooc"
-  ]
- },
- {
-  "url": "https://www.gob.pe/institucion/inacal/campa%C3%B1as/145575-curso-mooc-economia-circular-para-empresas-del-sector-turismo-octubre",
-  "titulo": "Curso MOOC: Economía Circular para empresas del sector Turismo | OCTUBRE",
-  "fuente": "INACAL",
-  "area": "Ciencia e innovación",
-  "tipo": "Campaña",
+  ],
   "horas_texto": null,
-  "visto_desde": "2027-01-01 11:24",
+  "visto_desde": "2026-12-31 07:53",
   "inscripcion": "",
   "cierre": "",
   "requisitos": "Dirigido a: Micro, pequeñas y medianas empresas (MIPYME) del sector turismo: hoteles, restaurantes, agencias de viaje, operadores turísticos y gestores de destinos. Inscríbete aquí: [ultimo cambio 2026]",
   "desde_pdf": [],
   "pdf_revisado": true,
+  "revisado_v": 2,
+  "lleno": true,
+  "permanente": true,
   "puntaje": 0,
   "nivel": "Otros",
   "temas": [
@@ -2550,17 +2526,41 @@
    "virtual",
    "cupo lleno"
   ],
-  "horas": null,
-  "lleno": true,
-  "permanente": true,
-  "revisado_v": 2,
+  "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/inacal/campa%C3%B1as/145575-curso-mooc-economia-circular-para-empresas-del-sector-turismo-octubre",
+  "titulo": "Curso MOOC: Economía Circular para empresas del sector Turismo | OCTUBRE",
+  "fuente": "INACAL",
+  "area": "Ciencia e innovación",
+  "tipo": "Campaña",
   "senales": [
    "asíncron",
    "autoaprendizaje",
    "curso",
    "economía circular",
    "mooc"
-  ]
+  ],
+  "horas_texto": null,
+  "visto_desde": "2027-01-01 11:24",
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "Dirigido a: Micro, pequeñas y medianas empresas (MIPYME) del sector turismo: hoteles, restaurantes, agencias de viaje, operadores turísticos y gestores de destinos. Inscríbete aquí: [ultimo cambio 2026]",
+  "desde_pdf": [],
+  "pdf_revisado": true,
+  "revisado_v": 2,
+  "lleno": true,
+  "permanente": true,
+  "puntaje": 0,
+  "nivel": "Otros",
+  "temas": [
+   "Residuos sólidos y economía circular"
+  ],
+  "motivos": [
+   "virtual",
+   "cupo lleno"
+  ],
+  "horas": null
  },
  {
   "url": "https://www.gob.pe/institucion/enap/campa%C3%B1as/140585-curso-mooc-gestion-por-procesos-en-la-administracion-publica",
@@ -5436,6 +5436,23 @@
   "senales": [],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "puntaje": -3,
+  "nivel": "Otros",
+  "temas": [
+   "Gestión del riesgo de desastres y clima"
+  ],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/midagri/campa%C3%B1as/34422-comision-de-cambio-climatico",
+  "titulo": "Comisión de Cambio Climático",
+  "fuente": "MIDAGRI",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "visto_desde": "2027-01-01 14:37",
   "puntaje": -3,
   "nivel": "Otros",
   "temas": [
@@ -9847,6 +9864,22 @@
   "horas": null
  },
  {
+  "url": "https://www.gob.pe/institucion/midagri/campa%C3%B1as/6948-marca-de-certificacion-agricultura-familiar-del-peru",
+  "titulo": "Marca de certificación - Agricultura Familiar del Perú",
+  "fuente": "MIDAGRI",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "visto_desde": "2027-01-01 14:37",
+  "puntaje": -5,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso",
+   "certificado"
+  ],
+  "horas": null
+ },
+ {
   "url": "https://www.gob.pe/institucion/senasa/campa%C3%B1as/147096-medidas-fitosanitarias-para-la-certificacion-de-plantas-de-viveros",
   "titulo": "Medidas fitosanitarias para la certificación de plantas de viveros",
   "fuente": "SENASA",
@@ -10130,6 +10163,21 @@
   "senales": [],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/midagri/campa%C3%B1as/30788-raymi-pacha-la-fiesta-de-la-tierra",
+  "titulo": "\"Raymi Pacha\" (La fiesta de la tierra)",
+  "fuente": "MIDAGRI",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "visto_desde": "2027-01-01 14:37",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
@@ -11849,7 +11897,7 @@
   "horas": null
  },
  {
-  "url": "https://www.gob.pe/institucion/concytec/campa%C3%B1as/35770-boletines-semanales-de-vigilancia-tecnologica",
+  "url": "https://www.gob.pe/institucion/concytec/campa%C3%B1as/35772-boletines-semanales-de-vigilancia-tecnologica",
   "titulo": "Boletines semanales de Vigilancia Tecnológica",
   "fuente": "CONCYTEC",
   "area": "Ciencia e innovación",
@@ -11866,7 +11914,7 @@
   "horas": null
  },
  {
-  "url": "https://www.gob.pe/institucion/concytec/campa%C3%B1as/35772-boletines-semanales-de-vigilancia-tecnologica",
+  "url": "https://www.gob.pe/institucion/concytec/campa%C3%B1as/35770-boletines-semanales-de-vigilancia-tecnologica",
   "titulo": "Boletines semanales de Vigilancia Tecnológica",
   "fuente": "CONCYTEC",
   "area": "Ciencia e innovación",
@@ -13654,6 +13702,21 @@
   "senales": [],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/midagri/campa%C3%B1as/33376-con-punche-peru",
+  "titulo": "Con Punche Perú",
+  "fuente": "MIDAGRI",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "visto_desde": "2027-01-01 14:37",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
@@ -15691,6 +15754,21 @@
   "horas": null
  },
  {
+  "url": "https://www.gob.pe/institucion/midagri/campa%C3%B1as/4265-dia-nacional-de-la-papa-papa-pa-ti-lo-bueno-se-comparte",
+  "titulo": "Día Nacional de la Papa \"PAPA pa' ti\", lo bueno se comparte",
+  "fuente": "MIDAGRI",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "visto_desde": "2027-01-01 14:37",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
   "url": "https://www.gob.pe/institucion/essalud/campa%C3%B1as/143968-dia-nacional-de-la-salud-y-el-buen-trato-al-paciente",
   "titulo": "Día Nacional de la Salud y el Buen Trato al Paciente",
   "fuente": "EsSalud",
@@ -15699,6 +15777,21 @@
   "senales": [],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/midagri/campa%C3%B1as/26588-dia-nacional-del-maiz-morado-maiz-choclo-y-maices-para-cancha",
+  "titulo": "Día Nacional del Maíz Morado, Maíz Choclo y maíces para cancha",
+  "fuente": "MIDAGRI",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "visto_desde": "2027-01-01 14:37",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
@@ -16841,6 +16934,36 @@
   "senales": [],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/midagri/campa%C3%B1as/13032-fertiabono",
+  "titulo": "FertiAbono",
+  "fuente": "MIDAGRI",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "visto_desde": "2027-01-01 14:37",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/midagri/campa%C3%B1as/22172-fertiabono-2",
+  "titulo": "FertiAbono 2",
+  "fuente": "MIDAGRI",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "visto_desde": "2027-01-01 14:37",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
@@ -21105,6 +21228,21 @@
   "horas": null
  },
  {
+  "url": "https://www.gob.pe/institucion/minam/noticias/1493779-minam-oefa-supervisa-depositos-de-relaves-numero-1-y-2-y-triana-en-la-cuenca-del-rio-rimac-ante-el-riesgo-de-lluvias-intensas-por-el-fen",
+  "titulo": "MINAM: OEFA supervisa depósitos de relaves número 1 y 2 y Triana en la cuenca del río Rímac ante el riesgo de lluvias intensas por el FEN",
+  "fuente": "MINAM",
+  "area": "Ambiental",
+  "tipo": "Noticia",
+  "visto_desde": "2027-01-01 14:37",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
   "url": "https://www.gob.pe/institucion/senamhi/noticias/1492168-minam-senamhi-advierte-que-uso-de-productos-pirotecnicos-deterioro-la-calidad-del-aire-en-lima-durante-la-navidad",
   "titulo": "MINAM: SENAMHI advierte que uso de productos pirotécnicos deterioró la calidad del aire en Lima durante la Navidad",
   "fuente": "SENAMHI",
@@ -21147,6 +21285,21 @@
   "senales": [],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/senamhi/noticias/1493912-minam-senamhi-informa-que-uso-de-pirotecnicos-quemas-e-incendios-urbanos-incrementaron-la-contaminacion-del-aire-en-lima-durante-ano-nuevo",
+  "titulo": "MINAM: SENAMHI informa que uso de pirotécnicos, quemas e incendios urbanos incrementaron la contaminación del aire en Lima durante Año Nuevo",
+  "fuente": "SENAMHI",
+  "area": "Ambiental",
+  "tipo": "Noticia",
+  "visto_desde": "2027-01-01 14:37",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
@@ -24262,6 +24415,21 @@
   "horas": null
  },
  {
+  "url": "https://www.gob.pe/institucion/midagri/campa%C3%B1as/12527-pallarchay",
+  "titulo": "Pallarchay",
+  "fuente": "MIDAGRI",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "visto_desde": "2027-01-01 14:37",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
   "url": "https://www.gob.pe/institucion/servir/campa%C3%B1as/13534-participa-en-las-conferencias-del-aula-macrorregional-centro",
   "titulo": "Participa en las conferencias del Aula Macrorregional Centro",
   "fuente": "SERVIR",
@@ -25080,6 +25248,21 @@
   "senales": [],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/midagri/campa%C3%B1as/6058-por-un-peru-que-florece",
+  "titulo": "Por un Perú que florece",
+  "fuente": "MIDAGRI",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "visto_desde": "2027-01-01 14:37",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
@@ -26010,6 +26193,21 @@
   "horas": null
  },
  {
+  "url": "https://www.gob.pe/institucion/midagri/campa%C3%B1as/19775-recuperate-ya",
+  "titulo": "Recupérate YA",
+  "fuente": "MIDAGRI",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "visto_desde": "2027-01-01 14:37",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
   "url": "https://www.gob.pe/institucion/itp/noticias/1492349-red-cite-brindo-mas-de-78-mil-servicios-tecnologicos-a-la-cadena-textil-camelidos-y-confecciones-en-el-pais",
   "titulo": "Red CITE brindó más de 78 mil servicios tecnológicos a la cadena textil, camélidos y confecciones en el país",
   "fuente": "ITP red CITE",
@@ -26052,6 +26250,21 @@
   "senales": [],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/midagri/campa%C3%B1as/21100-registro-nacional-de-cooperativas-agrarias-rnca",
+  "titulo": "Registro Nacional de Cooperativas Agrarias - RNCA",
+  "fuente": "MIDAGRI",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "visto_desde": "2027-01-01 14:37",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
@@ -26407,6 +26620,21 @@
   "senales": [],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/midagri/campa%C3%B1as/7038-sefeagro-subvencion-economica-por-fertilizantes",
+  "titulo": "SEFEagro - Subvención Económica por Fertilizantes",
+  "fuente": "MIDAGRI",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "visto_desde": "2027-01-01 14:37",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
@@ -27243,6 +27471,21 @@
   "horas": null
  },
  {
+  "url": "https://www.gob.pe/institucion/midagri/campa%C3%B1as/6052-segunda-reforma-agraria",
+  "titulo": "Segunda Reforma Agraria",
+  "fuente": "MIDAGRI",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "visto_desde": "2027-01-01 14:37",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
   "url": "https://www.gob.pe/institucion/servir/campa%C3%B1as/139706-segundo-encuentro-anual-de-directivos-publicos",
   "titulo": "Segundo Encuentro Anual de Directivos Públicos",
   "fuente": "SERVIR",
@@ -27268,6 +27511,21 @@
   "senales": [],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/midagri/campa%C3%B1as/19256-seguro-agricola-catastrofico-sac",
+  "titulo": "Seguro Agrícola Catastrófico (SAC)",
+  "fuente": "MIDAGRI",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "visto_desde": "2027-01-01 14:37",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
@@ -27770,6 +28028,21 @@
   "horas": null
  },
  {
+  "url": "https://www.gob.pe/institucion/midagri/campa%C3%B1as/15357-siembra-mas",
+  "titulo": "Siembra Más",
+  "fuente": "MIDAGRI",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "visto_desde": "2027-01-01 14:37",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
   "url": "https://www.gob.pe/institucion/contraloria/noticias/1492831-siete-funcionarios-tendrian-responsabilidad-por-irregularidades-en-obra-vial",
   "titulo": "Siete funcionarios tendrían responsabilidad por irregularidades en obra vial",
   "fuente": "Contraloría",
@@ -28014,6 +28287,21 @@
   "senales": [],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/midagri/campa%C3%B1as/4421-sistema-de-gestion-antisoborno-sgas",
+  "titulo": "Sistema de Gestión Antisoborno (SGAS)",
+  "fuente": "MIDAGRI",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "visto_desde": "2027-01-01 14:37",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
@@ -29336,6 +29624,21 @@
   "horas": null
  },
  {
+  "url": "https://www.gob.pe/institucion/midagri/campa%C3%B1as/7240-wanuchay-peru",
+  "titulo": "WANUCHAY Perú",
+  "fuente": "MIDAGRI",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "visto_desde": "2027-01-01 14:37",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
   "url": "https://www.gob.pe/institucion/senace/campa%C3%B1as/12307-webinar-eia-d-del-subsector-transportes",
   "titulo": "Webinar: EIA-d del subsector Transportes",
   "fuente": "SENACE",
@@ -29560,6 +29863,21 @@
   "horas": null
  },
  {
+  "url": "https://www.gob.pe/institucion/essalud/noticias/1493916-bienvenido-2027-essalud-recibe-el-ano-nuevo-con-el-nacimiento-de-sus-primeros-bebes-en-hospitales-del-pais",
+  "titulo": "¡Bienvenido, 2027! EsSalud recibe el Año Nuevo con el nacimiento de sus primeros bebés en hospitales del país",
+  "fuente": "EsSalud",
+  "area": "Salud",
+  "tipo": "Noticia",
+  "visto_desde": "2027-01-01 14:37",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
   "url": "https://www.gob.pe/institucion/sunass/campa%C3%B1as/77294-cloro-que-si",
   "titulo": "¡Cloro que sí!",
   "fuente": "SUNASS",
@@ -29568,6 +29886,21 @@
   "senales": [],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/midagri/campa%C3%B1as/6245-con-las-compras-estatales-ganamos-todos",
+  "titulo": "¡Con las compras estatales ganamos todos!",
+  "fuente": "MIDAGRI",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "visto_desde": "2027-01-01 14:37",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
@@ -29687,6 +30020,21 @@
   "senales": [],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/midagri/campa%C3%B1as/1003-para-estar-fuertes-hay-que-papear",
+  "titulo": "¡Para estar fuertes hay que papear!",
+  "fuente": "MIDAGRI",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "visto_desde": "2027-01-01 14:37",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
@@ -29889,6 +30237,21 @@
   "senales": [],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/essalud/noticias/1493917-urgencia-o-emergencia-essalud-explica-cuando-acudir-de-inmediato-a-un-hospital",
+  "titulo": "¿Urgencia o emergencia? EsSalud explica cuándo acudir de inmediato a un hospital",
+  "fuente": "EsSalud",
+  "area": "Salud",
+  "tipo": "Noticia",
+  "visto_desde": "2027-01-01 14:37",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
@@ -30140,6 +30503,21 @@
   "senales": [],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/midagri/campa%C3%B1as/4059-las-frutas-y-verduras-elementos-esenciales-de-tu-dieta",
+  "titulo": "“Las frutas y verduras, elementos esenciales de tu dieta”",
+  "fuente": "MIDAGRI",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "visto_desde": "2027-01-01 14:37",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
@@ -34665,6 +35043,54 @@
   "horas": null
  },
  {
+  "url": "https://www.gob.pe/institucion/midagri/campa%C3%B1as/33172-por-un-peru-que-florece-2023",
+  "titulo": "Por un Perú que Florece 2023",
+  "fuente": "MIDAGRI",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "visto_desde": "2027-01-01 14:37",
+  "puntaje": -11,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso",
+   "edición pasada"
+  ],
+  "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/midagri/campa%C3%B1as/12687-por-un-peru-que-florece-2022",
+  "titulo": "Por un Perú que florece 2022",
+  "fuente": "MIDAGRI",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "visto_desde": "2027-01-01 14:37",
+  "puntaje": -11,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso",
+   "edición pasada"
+  ],
+  "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/midagri/campa%C3%B1as/4259-premio-medalla-midagri-2021",
+  "titulo": "Premio \"Medalla MIDAGRI 2021\"",
+  "fuente": "MIDAGRI",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "visto_desde": "2027-01-01 14:37",
+  "puntaje": -11,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso",
+   "edición pasada"
+  ],
+  "horas": null
+ },
+ {
   "url": "https://www.gob.pe/institucion/mincetur/campa%C3%B1as/141549-premio-nacional-amautas-de-la-artesania-peruana-2026",
   "titulo": "Premio Nacional Amautas de la Artesanía Peruana 2026",
   "fuente": "MINCETUR",
@@ -35353,6 +35779,22 @@
   "horas": null
  },
  {
+  "url": "https://www.gob.pe/institucion/midagri/campa%C3%B1as/3432-precios-de-productos-a-tu-alcance",
+  "titulo": "¡Precios de productos a tu alcance!",
+  "fuente": "MIDAGRI",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "visto_desde": "2027-01-01 14:37",
+  "puntaje": -11,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso",
+   "pago"
+  ],
+  "horas": null
+ },
+ {
   "url": "https://www.gob.pe/institucion/serfor/campa%C3%B1as/132315-resultados-del-october-big-day-2025-en-ecosistemas-fragiles-de-peru",
   "titulo": "Resultados del October Big Day 2025 en Ecosistemas Frágiles de Perú",
   "fuente": "SERFOR",
@@ -35510,6 +35952,23 @@
    "no parece un curso",
    "edición pasada",
    "resultado"
+  ],
+  "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/produce/noticias/1493913-produce-comercio-minorista-cierra-el-2026-con-ventas-superiores-a-s-58-300-millones-y-un-crecimiento-de-10-5",
+  "titulo": "PRODUCE: Comercio minorista cierra el 2026 con ventas superiores a S/ 58 300 millones y un crecimiento de 10,5 %",
+  "fuente": "PRODUCE",
+  "area": "Ciencia e innovación",
+  "tipo": "Noticia",
+  "visto_desde": "2027-01-01 14:37",
+  "puntaje": -16,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso",
+   "edición pasada",
+   "pago"
   ],
   "horas": null
  },
