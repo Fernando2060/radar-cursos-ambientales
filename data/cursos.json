@@ -7,6 +7,9 @@
   "tipo": "Campaña",
   "horas_texto": 130,
   "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "postulación: 13 y 14 de mayo",
+  "cierre": "2026-05-14",
+  "requisitos": "Requisitos: Bachiller o titulado de universidades públicas y/o privadas a nivel nacional. Obtener nota aprobatoria igual o mayor a trece (13) en la evaluación de selección. Contar con un (01) año de experiencia relacionado a temas ambientales. DJ de no contar…",
   "puntaje": 18,
   "nivel": "Muy relevante",
   "temas": [
@@ -24,9 +27,8 @@
    "inscripción cerrada"
   ],
   "horas": 130,
-  "inscripcion": "postulación: 13 y 14 de mayo",
-  "cierre": "2026-05-14",
-  "requisitos": "Requisitos: Bachiller o titulado de universidades públicas y/o privadas a nivel nacional. Obtener nota aprobatoria igual o mayor a trece (13) en la evaluación de selección. Contar con un (01) año de experiencia relacionado a temas ambientales. DJ de no contar…",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "senales": [
    "asincrónic",
    "asíncron",
@@ -57,6 +59,9 @@
   "tipo": "Noticia",
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
   "puntaje": 13,
   "nivel": "Muy relevante",
   "temas": [
@@ -70,9 +75,8 @@
    "virtual"
   ],
   "horas": null,
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "senales": [
    "autoaprendizaje",
    "capacitación",
@@ -100,6 +104,9 @@
   "tipo": "Noticia",
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
   "puntaje": 13,
   "nivel": "Muy relevante",
   "temas": [
@@ -113,9 +120,8 @@
    "virtual"
   ],
   "horas": null,
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "senales": [
    "capacitación",
    "certificación",
@@ -141,6 +147,9 @@
   "tipo": "Noticia",
   "horas_texto": 56,
   "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
   "puntaje": 10,
   "nivel": "Muy relevante",
   "temas": [
@@ -153,9 +162,8 @@
    "56 h"
   ],
   "horas": 56,
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "senales": [
    "autoformativ",
    "capacitación",
@@ -179,6 +187,9 @@
   "tipo": "Campaña",
   "horas_texto": 160,
   "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "dirigido a estudiantes de los dos últimos años de carrera y egresados del 2026 que cumplan los requisitos de la convocatoria, de las especialidades de Ciencias, Derecho y Economía . El PEU 2027 se desarrollará de manera virtual durante seis semanas, del 18 de…",
   "puntaje": 10,
   "nivel": "Muy relevante",
   "temas": [
@@ -192,9 +203,8 @@
    "160 h"
   ],
   "horas": 160,
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "dirigido a estudiantes de los dos últimos años de carrera y egresados del 2026 que cumplan los requisitos de la convocatoria, de las especialidades de Ciencias, Derecho y Economía . El PEU 2027 se desarrollará de manera virtual durante seis semanas, del 18 de…",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "senales": [
    "beca del 100",
    "egresados del",
@@ -230,6 +240,8 @@
   "inscripcion": "",
   "cierre": "",
   "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "senales": [
    "becas",
    "extensión universitaria",
@@ -250,6 +262,9 @@
   "tipo": "Campaña",
   "horas_texto": null,
   "visto_desde": "2027-01-01 11:24",
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
   "puntaje": 9,
   "nivel": "Muy relevante",
   "temas": [
@@ -261,9 +276,8 @@
    "virtual"
   ],
   "horas": null,
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "senales": [
    "aula virtual",
    "curso",
@@ -283,6 +297,9 @@
   "tipo": "Noticia",
   "horas_texto": 24,
   "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "dirigido a los profesionales de la salud del Ministerio de Salud y a la sociedad civil en general. Comprende 24 horas académicas, desarrolladas a través de módulos interactivos que permiten a los participantes avanzar de manera autónoma. Su contenido está…",
   "puntaje": 9,
   "nivel": "Muy relevante",
   "temas": [
@@ -294,9 +311,8 @@
    "24 h"
   ],
   "horas": 24,
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "dirigido a los profesionales de la salud del Ministerio de Salud y a la sociedad civil en general. Comprende 24 horas académicas, desarrolladas a través de módulos interactivos que permiten a los participantes avanzar de manera autónoma. Su contenido está…",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "senales": [
    "capacitación",
    "curso",
@@ -317,6 +333,9 @@
   "tipo": "Campaña",
   "horas_texto": 200,
   "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
   "puntaje": 9,
   "nivel": "Muy relevante",
   "temas": [],
@@ -328,9 +347,8 @@
    "200 h"
   ],
   "horas": 200,
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "senales": [
    "beca completa",
    "capacitación",
@@ -366,6 +384,8 @@
   "inscripcion": "inscripciones iniciaron el 23 de diciembre del 2026 y culminarán el 17 de enero del 2027. Las bases del proceso de selección, la malla curricular, el",
   "cierre": "2027-01-17",
   "requisitos": "dirigido a estudiantes que, durante el 2026, hayan cursado el último año académico o su equivalente en ciclos, así como a egresados de los años 2025 y 2026 que no cuenten con título profesional al momento de la inscripción. Además, podrán postular estudiantes…",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "senales": [
    "curso",
    "extensión universitaria",
@@ -383,6 +403,9 @@
   "tipo": "Noticia",
   "horas_texto": 150,
   "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
   "puntaje": 7,
   "nivel": "Muy relevante",
   "temas": [
@@ -396,9 +419,8 @@
    "150 h"
   ],
   "horas": 150,
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "senales": [
    "agua potable",
    "becas",
@@ -407,45 +429,6 @@
    "formación",
    "ganan becas",
    "gratuita",
-   "programa de extensión",
-   "saneamiento",
-   "virtual"
-  ]
- },
- {
-  "url": "https://www.gob.pe/institucion/sunass/campa%C3%B1as/114697-programa-de-extension-universitaria-2026",
-  "titulo": "Programa de Extensión Universitaria 2026",
-  "fuente": "SUNASS",
-  "area": "Ambiental",
-  "tipo": "Campaña",
-  "horas_texto": 150,
-  "visto_desde": "2026-12-31 07:53",
-  "puntaje": 6,
-  "nivel": "Relevante",
-  "temas": [
-   "Agua y saneamiento"
-  ],
-  "motivos": [
-   "edición pasada",
-   "gratis",
-   "certificado",
-   "virtual",
-   "largo",
-   "150 h"
-  ],
-  "horas": 150,
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "",
-  "senales": [
-   "agua potable",
-   "certificación",
-   "diplomado",
-   "especialización",
-   "extensión universitaria",
-   "formación",
-   "gratuita",
-   "programa de especialización",
    "programa de extensión",
    "saneamiento",
    "virtual"
@@ -476,6 +459,8 @@
   "inscripcion": "",
   "cierre": "",
   "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "senales": [
    "aula virtual",
    "cambio climático",
@@ -498,6 +483,9 @@
   "tipo": "Campaña",
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
   "puntaje": 5,
   "nivel": "Relevante",
   "temas": [
@@ -508,9 +496,8 @@
    "gratis"
   ],
   "horas": null,
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "senales": [
    "capacitación",
    "curso",
@@ -528,6 +515,9 @@
   "tipo": "Campaña",
   "horas_texto": 160,
   "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
   "puntaje": 5,
   "nivel": "Relevante",
   "temas": [
@@ -540,9 +530,8 @@
    "160 h"
   ],
   "horas": 160,
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "senales": [
    "asincrónic",
    "asíncron",
@@ -561,6 +550,9 @@
   "tipo": "Noticia",
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
   "puntaje": 5,
   "nivel": "Relevante",
   "temas": [
@@ -569,9 +561,8 @@
   ],
   "motivos": [],
   "horas": null,
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "senales": [
    "cambio climático",
    "capacitación",
@@ -584,43 +575,6 @@
   ]
  },
  {
-  "url": "https://www.gob.pe/institucion/sunass/campa%C3%B1as/71142-programa-de-extension-universitaria-2025",
-  "titulo": "Programa de Extensión Universitaria 2025",
-  "fuente": "SUNASS",
-  "area": "Ambiental",
-  "tipo": "Campaña",
-  "horas_texto": 150,
-  "visto_desde": "2026-12-31 07:53",
-  "puntaje": 5,
-  "nivel": "Relevante",
-  "temas": [
-   "Agua y saneamiento"
-  ],
-  "motivos": [
-   "edición pasada",
-   "gratis",
-   "certificado",
-   "largo",
-   "150 h"
-  ],
-  "horas": 150,
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "",
-  "senales": [
-   "certificación",
-   "diplomado",
-   "especialización",
-   "extensión universitaria",
-   "formación",
-   "gratuita",
-   "programa de especialización",
-   "programa de extensión",
-   "resultados",
-   "saneamiento"
-  ]
- },
- {
   "url": "https://www.gob.pe/institucion/oefa/campa%C3%B1as/126610-programa-de-extension-universitaria-del-oefa-peu-2026",
   "titulo": "Programa de Extensión Universitaria del OEFA - PEU 2026",
   "fuente": "OEFA",
@@ -628,6 +582,9 @@
   "tipo": "Campaña",
   "horas_texto": 160,
   "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "dirigido a estudiantes y egresados recientes de ciencias, derecho, economía y ciencias sociales. El PEU 2026 se desarrollará de forma virtual durante seis semanas, del 19 de enero al 27 de febrero de 2026, con 160 horas cronológicas que combinan clases en…",
   "puntaje": 5,
   "nivel": "Relevante",
   "temas": [
@@ -640,9 +597,8 @@
    "160 h"
   ],
   "horas": 160,
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "dirigido a estudiantes y egresados recientes de ciencias, derecho, economía y ciencias sociales. El PEU 2026 se desarrollará de forma virtual durante seis semanas, del 19 de enero al 27 de febrero de 2026, con 160 horas cronológicas que combinan clases en…",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "senales": [
    "curso",
    "extensión universitaria",
@@ -662,6 +618,9 @@
   "tipo": "Campaña",
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
   "puntaje": 5,
   "nivel": "Relevante",
   "temas": [
@@ -670,9 +629,8 @@
   ],
   "motivos": [],
   "horas": null,
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "senales": [
    "economía circular",
    "resultados",
@@ -688,6 +646,9 @@
   "tipo": "Noticia",
   "horas_texto": 150,
   "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
   "puntaje": 5,
   "nivel": "Relevante",
   "temas": [
@@ -702,9 +663,8 @@
    "150 h"
   ],
   "horas": 150,
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "senales": [
    "agua potable",
    "becas",
@@ -727,6 +687,9 @@
   "tipo": "Noticia",
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
   "puntaje": 5,
   "nivel": "Relevante",
   "temas": [
@@ -735,9 +698,8 @@
   ],
   "motivos": [],
   "horas": null,
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "senales": [
    "biodiversidad",
    "capacitación",
@@ -774,6 +736,8 @@
   "inscripcion": "Inscripción y convocatoria hasta el 19 de junio o agotar",
   "cierre": "2026-06-19",
   "requisitos": "Requisitos y mayor información AQUÍ",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "senales": [
    "aula virtual",
    "capacitación",
@@ -793,6 +757,9 @@
   "tipo": "Campaña",
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
   "puntaje": 4,
   "nivel": "Relevante",
   "temas": [
@@ -802,9 +769,8 @@
    "virtual"
   ],
   "horas": null,
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "senales": [
    "asíncron",
    "autoaprendizaje",
@@ -835,6 +801,8 @@
   "inscripcion": "",
   "cierre": "",
   "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "senales": [
    "asíncron",
    "autoaprendizaje",
@@ -853,6 +821,9 @@
   "tipo": "Campaña",
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "Dirigido a: Micro, pequeñas y medianas empresas (MIPYME) del sector turismo: hoteles, restaurantes, agencias de viaje, operadores turísticos y gestores de destinos. Inscríbete aquí: [ultimo cambio 2026]",
   "puntaje": 4,
   "nivel": "Relevante",
   "temas": [
@@ -862,9 +833,8 @@
    "virtual"
   ],
   "horas": null,
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "Dirigido a: Micro, pequeñas y medianas empresas (MIPYME) del sector turismo: hoteles, restaurantes, agencias de viaje, operadores turísticos y gestores de destinos. Inscríbete aquí: [ultimo cambio 2026]",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "senales": [
    "asíncron",
    "autoaprendizaje",
@@ -882,6 +852,9 @@
   "tipo": "Campaña",
   "horas_texto": null,
   "visto_desde": "2027-01-01 11:24",
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "Dirigido a: Micro, pequeñas y medianas empresas (MIPYME) del sector turismo: hoteles, restaurantes, agencias de viaje, operadores turísticos y gestores de destinos. Inscríbete aquí: [ultimo cambio 2026]",
   "puntaje": 4,
   "nivel": "Relevante",
   "temas": [
@@ -891,50 +864,14 @@
    "virtual"
   ],
   "horas": null,
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "Dirigido a: Micro, pequeñas y medianas empresas (MIPYME) del sector turismo: hoteles, restaurantes, agencias de viaje, operadores turísticos y gestores de destinos. Inscríbete aquí: [ultimo cambio 2026]",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "senales": [
    "asíncron",
    "autoaprendizaje",
    "curso",
    "economía circular",
    "mooc"
-  ]
- },
- {
-  "url": "https://www.gob.pe/institucion/enap/campa%C3%B1as/66957-curso-mooc-prevencion-y-atencion-del-hsl-en-las-entidades-publicas",
-  "titulo": "Curso MOOC: Prevención y atención del HSL en las entidades públicas",
-  "fuente": "ENAP",
-  "area": "Gestión pública",
-  "tipo": "Campaña",
-  "horas_texto": 16,
-  "visto_desde": "2027-01-01 11:24",
-  "puntaje": 4,
-  "nivel": "Relevante",
-  "temas": [],
-  "motivos": [
-   "gratis",
-   "certificado",
-   "virtual",
-   "16 h"
-  ],
-  "horas": 16,
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "Dirigido a: Servidoras y servidores civiles de entidades públicas del país. Duración: 16 horas académicas Contenidos: Módulo 1: Prevención del hostigamiento sexual laboral en las entidades públicas. Módulo 2: Atención de la víctima e investigación y sanción…",
-  "senales": [
-   "aula virtual",
-   "autoaprendizaje",
-   "certificación",
-   "certificado",
-   "curso",
-   "cursos",
-   "escuela",
-   "gratuita",
-   "gratuito",
-   "mooc",
-   "virtual"
   ]
  },
  {
@@ -945,6 +882,9 @@
   "tipo": "Campaña",
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
   "puntaje": 4,
   "nivel": "Relevante",
   "temas": [
@@ -954,9 +894,8 @@
    "gratis"
   ],
   "horas": null,
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "senales": [
    "agua potable",
    "aguas residuales",
@@ -973,6 +912,9 @@
   "tipo": "Noticia",
   "horas_texto": 160,
   "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "inscripciones son gratuitas y estarán abiertas del 11 al 17 de diciembre de 2026 , a través de la plataforma oficial",
+  "cierre": "2026-12-17",
+  "requisitos": "dirigido a estudiantes de los últimos años y recién egresados de las universidades del país. Ofrecerá formación gratuita y oportunidades de acceso a prácticas en la institución. Fotos: INGEMMET 11 de diciembre de 2026 - 9:30 a. m. El Instituto Geológico,…",
   "puntaje": 4,
   "nivel": "Relevante",
   "temas": [
@@ -988,9 +930,8 @@
    "inscripción cerrada"
   ],
   "horas": 160,
-  "inscripcion": "inscripciones son gratuitas y estarán abiertas del 11 al 17 de diciembre de 2026 , a través de la plataforma oficial",
-  "cierre": "2026-12-17",
-  "requisitos": "dirigido a estudiantes de los últimos años y recién egresados de las universidades del país. Ofrecerá formación gratuita y oportunidades de acceso a prácticas en la institución. Fotos: INGEMMET 11 de diciembre de 2026 - 9:30 a. m. El Instituto Geológico,…",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "senales": [
    "análisis de datos",
    "becas",
@@ -1015,6 +956,9 @@
   "tipo": "Noticia",
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
   "puntaje": 4,
   "nivel": "Relevante",
   "temas": [
@@ -1027,9 +971,8 @@
    "certificado"
   ],
   "horas": null,
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "senales": [
    "capacitación",
    "certificación",
@@ -1049,6 +992,9 @@
   "tipo": "Campaña",
   "horas_texto": 150,
   "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "Inscripciones: del 21 de setiembre al 15 de noviembre de 2026",
+  "cierre": "2026-11-15",
+  "requisitos": "¿Quiénes pueden postular? Pueden postular estudiantes de los tres últimos ciclos o egresados/as recientes de: Economía Derecho Ingeniería Sanitaria Además, deberán contar con disponibilidad exclusiva durante las siete semanas del programa y no haber sido…",
   "puntaje": 4,
   "nivel": "Relevante",
   "temas": [
@@ -1063,9 +1009,8 @@
    "inscripción cerrada"
   ],
   "horas": 150,
-  "inscripcion": "Inscripciones: del 21 de setiembre al 15 de noviembre de 2026",
-  "cierre": "2026-11-15",
-  "requisitos": "¿Quiénes pueden postular? Pueden postular estudiantes de los tres últimos ciclos o egresados/as recientes de: Economía Derecho Ingeniería Sanitaria Además, deberán contar con disponibilidad exclusiva durante las siete semanas del programa y no haber sido…",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "senales": [
    "agua potable",
    "becas",
@@ -1102,6 +1047,8 @@
   "inscripcion": "",
   "cierre": "",
   "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "senales": [
    "aula virtual",
    "curso",
@@ -1134,6 +1081,8 @@
   "inscripcion": "",
   "cierre": "",
   "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "senales": [
    "curso",
    "gestión ambiental",
@@ -1152,6 +1101,9 @@
   "tipo": "Campaña",
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
   "puntaje": 4,
   "nivel": "Relevante",
   "temas": [
@@ -1161,9 +1113,8 @@
    "virtual"
   ],
   "horas": null,
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "",
+  "desde_pdf": [],
+  "pdf_revisado": true,
   "senales": [
    "aula virtual",
    "riesgo de desastres",
@@ -1446,23 +1397,6 @@
   "fuente": "SERFOR",
   "area": "Ambiental",
   "tipo": "Campaña",
-  "horas_texto": null,
-  "visto_desde": "2026-12-31 07:53",
-  "puntaje": 2,
-  "nivel": "Otros",
-  "temas": [
-   "Bosques, biodiversidad y áreas protegidas"
-  ],
-  "motivos": [
-   "certificado",
-   "virtual",
-   "largo",
-   "inscripción cerrada"
-  ],
-  "horas": null,
-  "inscripcion": "recepción de expedientes | del 17 de abril al 3 de mayo, 2026",
-  "cierre": "2026-05-03",
-  "requisitos": "REQUISITOS Título profesional vinculado a la regencia forestal. Copia del documento que acredite la especialización (cursos, diplomados, maestrías o doctorado) afines al ejercicio de la regencia forestal. Copia de constancia de habilitación vigente expedida…",
   "senales": [
    "constancia",
    "curso",
@@ -1477,7 +1411,24 @@
    "regencia",
    "resultados",
    "virtual"
-  ]
+  ],
+  "horas_texto": null,
+  "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "recepción de expedientes | del 17 de abril al 3 de mayo, 2026",
+  "cierre": "2026-05-03",
+  "requisitos": "REQUISITOS Título profesional vinculado a la regencia forestal. Copia del documento que acredite la especialización (cursos, diplomados, maestrías o doctorado) afines al ejercicio de la regencia forestal. Copia de constancia de habilitación vigente expedida…",
+  "puntaje": 2,
+  "nivel": "Otros",
+  "temas": [
+   "Bosques, biodiversidad y áreas protegidas"
+  ],
+  "motivos": [
+   "certificado",
+   "virtual",
+   "largo",
+   "inscripción cerrada"
+  ],
+  "horas": null
  },
  {
   "url": "https://www.gob.pe/institucion/mincetur/campa%C3%B1as/143520-convocatoria-curso-formulacion-eva-y-gestion-de-proy-de-inversion-en-turismo",
@@ -1572,23 +1523,6 @@
   "fuente": "SERFOR",
   "area": "Ambiental",
   "tipo": "Campaña",
-  "horas_texto": null,
-  "visto_desde": "2026-12-31 07:53",
-  "puntaje": 2,
-  "nivel": "Otros",
-  "temas": [
-   "Bosques, biodiversidad y áreas protegidas"
-  ],
-  "motivos": [
-   "certificado",
-   "virtual",
-   "largo",
-   "inscripción cerrada"
-  ],
-  "horas": null,
-  "inscripcion": "recepción de expedientes: del 30 de junio al 12 de julio de 2026",
-  "cierre": "2026-07-12",
-  "requisitos": "REQUISITOS Título profesional vinculado a la regencia forestal. Copia del documento que acredite la especialización (cursos, diplomados, maestrías o doctorado) afines al ejercicio de la regencia forestal. Copia de constancia de habilitación vigente expedida…",
   "senales": [
    "constancia",
    "curso",
@@ -1603,7 +1537,24 @@
    "regencia",
    "resultados",
    "virtual"
-  ]
+  ],
+  "horas_texto": null,
+  "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "recepción de expedientes: del 30 de junio al 12 de julio de 2026",
+  "cierre": "2026-07-12",
+  "requisitos": "REQUISITOS Título profesional vinculado a la regencia forestal. Copia del documento que acredite la especialización (cursos, diplomados, maestrías o doctorado) afines al ejercicio de la regencia forestal. Copia de constancia de habilitación vigente expedida…",
+  "puntaje": 2,
+  "nivel": "Otros",
+  "temas": [
+   "Bosques, biodiversidad y áreas protegidas"
+  ],
+  "motivos": [
+   "certificado",
+   "virtual",
+   "largo",
+   "inscripción cerrada"
+  ],
+  "horas": null
  },
  {
   "url": "https://www.gob.pe/institucion/serfor/campa%C3%B1as/146275-curso-de-especializacion-en-regencia-de-fauna-silvestre",
@@ -1611,23 +1562,6 @@
   "fuente": "SERFOR",
   "area": "Ambiental",
   "tipo": "Campaña",
-  "horas_texto": null,
-  "visto_desde": "2026-12-31 07:53",
-  "puntaje": 2,
-  "nivel": "Otros",
-  "temas": [
-   "Bosques, biodiversidad y áreas protegidas"
-  ],
-  "motivos": [
-   "certificado",
-   "virtual",
-   "largo",
-   "inscripción cerrada"
-  ],
-  "horas": null,
-  "inscripcion": "recepción de expedientes | Del 23 al 30 de octubre, 2026",
-  "cierre": "2026-10-30",
-  "requisitos": "REQUISITOS Título profesional vinculado a la regencia de fauna silvestre (Biólogo, Médico Veterinario o carreras a fines) Copia del documento que acredite la especialización (cursos, diplomados, maestrías o doctorado) afines al ejercicio de la regencia en…",
   "senales": [
    "constancia",
    "curso",
@@ -1642,7 +1576,24 @@
    "regencia",
    "resultados",
    "virtual"
-  ]
+  ],
+  "horas_texto": null,
+  "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "recepción de expedientes | Del 23 al 30 de octubre, 2026",
+  "cierre": "2026-10-30",
+  "requisitos": "REQUISITOS Título profesional vinculado a la regencia de fauna silvestre (Biólogo, Médico Veterinario o carreras a fines) Copia del documento que acredite la especialización (cursos, diplomados, maestrías o doctorado) afines al ejercicio de la regencia en…",
+  "puntaje": 2,
+  "nivel": "Otros",
+  "temas": [
+   "Bosques, biodiversidad y áreas protegidas"
+  ],
+  "motivos": [
+   "certificado",
+   "virtual",
+   "largo",
+   "inscripción cerrada"
+  ],
+  "horas": null
  },
  {
   "url": "https://www.gob.pe/institucion/sunafil/campa%C3%B1as/115419-curso-virtual-gratuito-de-la-sunafil-agosto-2025",
@@ -1680,8 +1631,20 @@
   "fuente": "SUNAFIL",
   "area": "SST",
   "tipo": "Campaña",
+  "senales": [
+   "curso",
+   "gratuito",
+   "inscripciones",
+   "riesgos laborales",
+   "seguridad y salud en el trabajo",
+   "sst",
+   "virtual"
+  ],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "INSCRIPCIONES AQUÍ Nombre del curso: \"La inspección del trabajo en el sector construcción\" Fecha: Del 20 al 29 de octubre de 2025 Contenido: Nociones",
+  "cierre": "2025-10-29",
+  "requisitos": "Dirigido a: Empleadores, supervisores de obras, supervisores de seguridad y salud en el trabajo, miembros de comité de seguridad y salud en el trabajo, funcionarios y servidores de gobiernos locales y regionales y a los trabajadores del régimen de…",
   "puntaje": 2,
   "nivel": "Otros",
   "temas": [
@@ -1692,19 +1655,7 @@
    "virtual",
    "inscripción cerrada"
   ],
-  "horas": null,
-  "inscripcion": "INSCRIPCIONES AQUÍ Nombre del curso: \"La inspección del trabajo en el sector construcción\" Fecha: Del 20 al 29 de octubre de 2025 Contenido: Nociones",
-  "cierre": "2025-10-29",
-  "requisitos": "Dirigido a: Empleadores, supervisores de obras, supervisores de seguridad y salud en el trabajo, miembros de comité de seguridad y salud en el trabajo, funcionarios y servidores de gobiernos locales y regionales y a los trabajadores del régimen de…",
-  "senales": [
-   "curso",
-   "gratuito",
-   "inscripciones",
-   "riesgos laborales",
-   "seguridad y salud en el trabajo",
-   "sst",
-   "virtual"
-  ]
+  "horas": null
  },
  {
   "url": "https://www.gob.pe/institucion/ensap/noticias/1472261-ensap-pone-en-marcha-programa-de-formacion-para-fortalecer-la-prevencion-y-control-del-cancer-de-mama",
@@ -1712,22 +1663,6 @@
   "fuente": "ENSAP",
   "area": "Salud",
   "tipo": "Noticia",
-  "horas_texto": 35,
-  "visto_desde": "2026-12-31 07:53",
-  "puntaje": 2,
-  "nivel": "Otros",
-  "temas": [],
-  "motivos": [
-   "gratis",
-   "certificado",
-   "virtual",
-   "35 h",
-   "inscripción cerrada"
-  ],
-  "horas": 35,
-  "inscripcion": "INSCRIPCIONES ABIERTAS El curso estará disponible del 9 de noviembre al 10 de diciembre de 2026 . Las personas interesadas pueden inscribirse gratuita",
-  "cierre": "2026-12-10",
-  "requisitos": "",
   "senales": [
    "autoformativ",
    "capacitación",
@@ -1739,7 +1674,23 @@
    "inscripciones",
    "mooc",
    "virtual"
-  ]
+  ],
+  "horas_texto": 35,
+  "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "INSCRIPCIONES ABIERTAS El curso estará disponible del 9 de noviembre al 10 de diciembre de 2026 . Las personas interesadas pueden inscribirse gratuita",
+  "cierre": "2026-12-10",
+  "requisitos": "",
+  "puntaje": 2,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "gratis",
+   "certificado",
+   "virtual",
+   "35 h",
+   "inscripción cerrada"
+  ],
+  "horas": 35
  },
  {
   "url": "https://www.gob.pe/institucion/mtpe/noticias/1491927-empieza-el-2027-mejor-preparado-para-el-trabajo-con-los-204-cursos-gratuitos-de-capacita-t-2-0-del-mtpe",
@@ -1806,25 +1757,6 @@
   "fuente": "MVCS",
   "area": "Ambiental",
   "tipo": "Campaña",
-  "horas_texto": null,
-  "visto_desde": "2026-12-31 07:53",
-  "puntaje": 2,
-  "nivel": "Otros",
-  "temas": [
-   "Agua y saneamiento"
-  ],
-  "motivos": [
-   "gratis",
-   "certificado",
-   "virtual",
-   "largo",
-   "restringido",
-   "inscripción cerrada"
-  ],
-  "horas": null,
-  "inscripcion": "inscripción: Del 01/12/2025 al 14/12/2025",
-  "cierre": "2025-12-14",
-  "requisitos": "¿A quiénes está dirigido? Estudiantes de universidades licenciadas de las carreras de arquitectura, derecho, economía, ingeniería económica, geografía e ingeniería geográfica que cursan el último año académico o su equivalente en ciclos en el 2025. También a…",
   "senales": [
    "certificación",
    "curso",
@@ -1838,7 +1770,26 @@
    "seminario",
    "taller",
    "virtual"
-  ]
+  ],
+  "horas_texto": null,
+  "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "inscripción: Del 01/12/2025 al 14/12/2025",
+  "cierre": "2025-12-14",
+  "requisitos": "¿A quiénes está dirigido? Estudiantes de universidades licenciadas de las carreras de arquitectura, derecho, economía, ingeniería económica, geografía e ingeniería geográfica que cursan el último año académico o su equivalente en ciclos en el 2025. También a…",
+  "puntaje": 2,
+  "nivel": "Otros",
+  "temas": [
+   "Agua y saneamiento"
+  ],
+  "motivos": [
+   "gratis",
+   "certificado",
+   "virtual",
+   "largo",
+   "restringido",
+   "inscripción cerrada"
+  ],
+  "horas": null
  },
  {
   "url": "https://www.gob.pe/institucion/ingemmet/noticias/1480509-ingemmet-brinda-capacitacion-sobre-catastro-y-concesiones-mineras-en-el-distrito-de-yanatile-cusco",
@@ -1889,6 +1840,51 @@
   "horas": null
  },
  {
+  "url": "https://www.gob.pe/institucion/sunass/campa%C3%B1as/114697-programa-de-extension-universitaria-2026",
+  "titulo": "Programa de Extensión Universitaria 2026",
+  "fuente": "SUNASS",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "horas_texto": 150,
+  "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "Inscripciones Publicación de becarios/as 22 de septiembre al 09 de noviembre del 2025 05 de diciembre de 2025 Hasta el 10 de diciembre de 2025 Hasta e",
+  "cierre": "2025-12-10",
+  "requisitos": "Requisitos para postular • Estudiantes de los tres últimos ciclos o egresados/as a partir de febrero de 2025 en las carreras de Derecho, Economía (o Ingeniería Económica), Ingeniería Ambiental o Sanitaria. • Pertenecer a una universidad licenciada por la…",
+  "puntaje": 2,
+  "nivel": "Otros",
+  "temas": [
+   "Agua y saneamiento"
+  ],
+  "motivos": [
+   "edición pasada",
+   "gratis",
+   "certificado",
+   "virtual",
+   "largo",
+   "150 h",
+   "inscripción cerrada"
+  ],
+  "horas": 150,
+  "desde_pdf": [
+   "inscripción",
+   "requisitos"
+  ],
+  "pdf_revisado": true,
+  "senales": [
+   "agua potable",
+   "certificación",
+   "diplomado",
+   "especialización",
+   "extensión universitaria",
+   "formación",
+   "gratuita",
+   "programa de especialización",
+   "programa de extensión",
+   "saneamiento",
+   "virtual"
+  ]
+ },
+ {
   "url": "https://www.gob.pe/institucion/sunafil/campa%C3%B1as/112293-seminario-presencial-gratuito",
   "titulo": "Seminario presencial gratuito",
   "fuente": "SUNAFIL",
@@ -1932,22 +1928,6 @@
   "fuente": "MINCETUR",
   "area": "Ambiental",
   "tipo": "Campaña",
-  "horas_texto": null,
-  "visto_desde": "2027-01-01 11:24",
-  "puntaje": 2,
-  "nivel": "Otros",
-  "temas": [],
-  "motivos": [
-   "gratis",
-   "certificado",
-   "virtual",
-   "largo",
-   "inscripción cerrada"
-  ],
-  "horas": null,
-  "inscripcion": "inscripción en línea puesta a disposición para los interesados en la Sede Digital del MINCETUR (www.gob.pe/mincetur), entre el 1 y el 31 de octubre de",
-  "cierre": "2026-10-31",
-  "requisitos": "Requisitos de postulación Los estudiantes y egresados interesados en postular al programa deben cumplir con los siguientes requisitos: Pertenecer o haber pertenecido a una universidad peruana, pública o privada. Ser estudiante, de nacionalidad peruana,…",
   "senales": [
    "becas",
    "certificado",
@@ -1960,7 +1940,23 @@
    "gratuita",
    "gratuito",
    "programa de especialización"
-  ]
+  ],
+  "horas_texto": null,
+  "visto_desde": "2027-01-01 11:24",
+  "inscripcion": "inscripción en línea puesta a disposición para los interesados en la Sede Digital del MINCETUR (www.gob.pe/mincetur), entre el 1 y el 31 de octubre de",
+  "cierre": "2026-10-31",
+  "requisitos": "Requisitos de postulación Los estudiantes y egresados interesados en postular al programa deben cumplir con los siguientes requisitos: Pertenecer o haber pertenecido a una universidad peruana, pública o privada. Ser estudiante, de nacionalidad peruana,…",
+  "puntaje": 2,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "gratis",
+   "certificado",
+   "virtual",
+   "largo",
+   "inscripción cerrada"
+  ],
+  "horas": null
  },
  {
   "url": "https://www.gob.pe/institucion/mincetur/campa%C3%B1as/145637-02-nuevos-contenidos-academicos-de-seminarios-especializados-accesibles",
@@ -2165,6 +2161,49 @@
    "cerrado"
   ],
   "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/sunass/campa%C3%B1as/71142-programa-de-extension-universitaria-2025",
+  "titulo": "Programa de Extensión Universitaria 2025",
+  "fuente": "SUNASS",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "horas_texto": 150,
+  "visto_desde": "2026-12-31 07:53",
+  "inscripcion": "Inscripciones Publicación de becarios y becarias 1 de octubre al 17 de noviembre del 2024 4 de diciembre de 2024 Hasta el 07 de diciembre de 2024 Hast",
+  "cierre": "2024-12-07",
+  "requisitos": "Requisitos SUNASS PEU 2025 4 Razonamiento Matemático Razonamiento Verbal Conocimientos sobre la especialidad* Total de preguntas 80 20 20 40 Economía Derecho Ingeniería ESPECIALIDAD Total de vacantes 19 36 5 60 13 20 20 20 13 10 - - 5 7 LIMA VACANTES…",
+  "puntaje": 1,
+  "nivel": "Otros",
+  "temas": [
+   "Agua y saneamiento"
+  ],
+  "motivos": [
+   "edición pasada",
+   "gratis",
+   "certificado",
+   "largo",
+   "150 h",
+   "inscripción cerrada"
+  ],
+  "horas": 150,
+  "desde_pdf": [
+   "inscripción",
+   "requisitos"
+  ],
+  "pdf_revisado": true,
+  "senales": [
+   "certificación",
+   "diplomado",
+   "especialización",
+   "extensión universitaria",
+   "formación",
+   "gratuita",
+   "programa de especialización",
+   "programa de extensión",
+   "resultados",
+   "saneamiento"
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/sunafil/campa%C3%B1as/147097-seminario-aliada-contra-la-violencia-decisiones-que-protegen",
@@ -2456,6 +2495,46 @@
   "temas": [],
   "motivos": [],
   "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/enap/campa%C3%B1as/66957-curso-mooc-prevencion-y-atencion-del-hsl-en-las-entidades-publicas",
+  "titulo": "Curso MOOC: Prevención y atención del HSL en las entidades públicas",
+  "fuente": "ENAP",
+  "area": "Gestión pública",
+  "tipo": "Campaña",
+  "horas_texto": 16,
+  "visto_desde": "2027-01-01 11:24",
+  "inscripcion": "Inscripciones y estudio: A través del aula virtual ENAP Desde el 02 de septiembre hasta el 23 de noviembre de 2025 2 EN",
+  "cierre": "2025-11-23",
+  "requisitos": "Dirigido a: Servidoras y servidores civiles de entidades públicas del país. Duración: 16 horas académicas Contenidos: Módulo 1: Prevención del hostigamiento sexual laboral en las entidades públicas. Módulo 2: Atención de la víctima e investigación y sanción…",
+  "puntaje": 0,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "gratis",
+   "certificado",
+   "virtual",
+   "16 h",
+   "inscripción cerrada"
+  ],
+  "horas": 16,
+  "desde_pdf": [
+   "inscripción"
+  ],
+  "pdf_revisado": true,
+  "senales": [
+   "aula virtual",
+   "autoaprendizaje",
+   "certificación",
+   "certificado",
+   "curso",
+   "cursos",
+   "escuela",
+   "gratuita",
+   "gratuito",
+   "mooc",
+   "virtual"
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/enap/campa%C3%B1as/58138-curso-mooc-seguimiento-y-evaluacion-de-politicas-y-planes",
@@ -2864,21 +2943,6 @@
   "fuente": "OIT Centro de Turín - SST",
   "area": "SST",
   "tipo": "Catálogo",
-  "visto_desde": "2026-12-31 08:46",
-  "puntaje": 0,
-  "nivel": "Otros",
-  "temas": [
-   "Seguridad y salud en el trabajo"
-  ],
-  "motivos": [
-   "certificado",
-   "virtual",
-   "pago"
-  ],
-  "horas": null,
-  "inscripcion": "",
-  "cierre": "",
-  "requisitos": "dirigido a organizaciones gubernamentales, de empleadores y de trabajadores que participan en la promoción de la SST en las empresas. El programa también puede ser de interés para otras personas de organismos profesionales o industriales, instituciones de…",
   "senales": [
    "certificación",
    "curso",
@@ -2891,7 +2955,22 @@
    "sst",
    "virtual"
   ],
-  "horas_texto": null
+  "horas_texto": null,
+  "visto_desde": "2026-12-31 08:46",
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "dirigido a organizaciones gubernamentales, de empleadores y de trabajadores que participan en la promoción de la SST en las empresas. El programa también puede ser de interés para otras personas de organismos profesionales o industriales, instituciones de…",
+  "puntaje": 0,
+  "nivel": "Otros",
+  "temas": [
+   "Seguridad y salud en el trabajo"
+  ],
+  "motivos": [
+   "certificado",
+   "virtual",
+   "pago"
+  ],
+  "horas": null
  },
  {
   "url": "https://www.gob.pe/institucion/iiap/campa%C3%B1as/6844-seminario-conocimiento-de-palmeras",
