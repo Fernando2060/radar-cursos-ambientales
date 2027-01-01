@@ -46,4 +46,5 @@ La búsqueda diaria corre sola con GitHub Actions (`.github/workflows/diario.yml
   en `data/cursos.json` desde la primera búsqueda.
 - El puntaje se basa en palabras: puede subir alguna noticia que no es un curso o dejar
   abajo uno bueno con título poco claro.
+- Vigencia de inscripción y requisitos se toman del texto del anuncio; si no están escritos ahí (por ejemplo, solo en las bases en PDF), la tabla lo indica.
 - Las aulas virtuales (OEFA, CENEPRED, Serfor Educa, ENAP) no se revisan por dentro.

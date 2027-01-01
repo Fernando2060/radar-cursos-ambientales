@@ -111,7 +111,10 @@ def detalle_gobpe(url):
     i = t.find("Campañas y eventos")
     if i < 0:
         i = t.find("Noticias")
-    return recortar(t[max(i, 0):])
+    cuerpo = recortar(t[max(i, 0):])
+    # año de la última actualización de la página, para fechas escritas sin año
+    m = re.search(r"Último cambio \d{1,2} \w+ (20\d\d)", t)
+    return cuerpo + (f" [ultimo cambio {m.group(1)}]" if m else "")
 
 
 def recortar(t):
@@ -122,6 +125,108 @@ def recortar(t):
             t = t[:j]
             break
     return t[:6000]
+
+
+# ---------- vigencia de inscripción y requisitos ----------
+
+MESES = {m: i + 1 for i, m in enumerate(
+    ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
+     "setiembre", "octubre", "noviembre", "diciembre"])}
+MESES["septiembre"] = 9
+RE_FECHA = re.compile(r"(\d{1,2})\s+de\s+(enero|febrero|marzo|abril|mayo|junio|julio|agosto|"
+                      r"setiembre|septiembre|octubre|noviembre|diciembre)(?:\s+(?:de|del)\s+(\d{4}))?", re.I)
+RE_FECHA_NUM = re.compile(r"\b(\d{1,2})/(\d{1,2})/(20\d\d)\b")
+
+
+def limpiar_fragmento(t, n):
+    """Quita correos, teléfonos y enlaces, y corta el texto a n caracteres."""
+    t = re.sub(r"\S+@\S+", "", t)
+    t = re.sub(r"https?://\S+|\bforms\.\S+", "", t)
+    t = re.sub(r"(\+?51)?\s?\b9\d{2}[\s-]?\d{3}[\s-]?\d{3}\b|\(\d{2,3}\)\s?\d{3}[\s-]?\d{4}", "", t)
+    t = re.sub(r"\s+", " ", t).strip(" .;:-")
+    return t if len(t) <= n else t[:n].rsplit(" ", 1)[0] + "…"
+
+
+def anio_base(texto, anio_hoy):
+    """Año de referencia del anuncio: el más reciente que aparece escrito (sin pasar del próximo año)."""
+    m = re.search(r"\[ultimo cambio (20\d\d)\]", texto)
+    if m:
+        return int(m.group(1))
+    ys = [int(y) for y in re.findall(r"\b(20\d\d)\b", texto) if int(y) <= anio_hoy + 1]
+    return max(ys) if ys else anio_hoy
+
+
+def fechas_en(fragmento, anio_ref):
+    """Fechas de un fragmento. Una fecha sin año toma el siguiente año escrito en el fragmento
+    ("del 21 de setiembre al 15 de noviembre de 2026") o, si no hay, el año del anuncio."""
+    out = []
+    ms = list(RE_FECHA.finditer(fragmento))
+    for i, m in enumerate(ms):
+        d, mes, y = m.group(1), m.group(2), m.group(3)
+        if not y:
+            sig = next((x.group(3) for x in ms[i + 1:] if x.group(3)), None)
+            y = sig or anio_ref
+        try:
+            out.append(dt.date(int(y), MESES[mes.lower()], int(d)))
+        except ValueError:
+            pass
+    for d, mes, y in RE_FECHA_NUM.findall(fragmento):
+        try:
+            out.append(dt.date(int(y), int(mes), int(d)))
+        except ValueError:
+            pass
+    return out
+
+
+# Palabras que abren la parte de inscripción, en orden de preferencia.
+CLAVES_INSCRIPCION = ["inscripciones", "inscripción", "inscripcion", "postulación", "postulacion",
+                      "recepción de expedientes", "convocatoria", "registro", "matrícula", "plazo"]
+# Palabras que suelen abrir la parte siguiente del cronograma (clases, examen, resultados).
+FIN_INSCRIPCION = re.compile(r"(examen|evaluación|evaluacion|publicación|publicacion|resultados|inicio de|"
+                             r"desarrollo|clases|duración|duracion|modalidad|vacantes|confirmación|envío)", re.I)
+
+
+def extraer_inscripcion(texto, anio_hoy):
+    """Busca el tramo del anuncio que dice hasta cuándo hay inscripción y su fecha de cierre."""
+    anio_ref = anio_base(texto, anio_hoy)
+    tl = texto.lower()
+    for clave in CLAVES_INSCRIPCION:
+        for m in re.finditer(re.escape(clave), tl):
+            tramo = texto[m.start():m.start() + 150]
+            f = FIN_INSCRIPCION.search(tramo, len(clave) + 3)
+            if f:
+                tramo = tramo[:f.start()]
+            fs = fechas_en(tramo, anio_ref)
+            if fs:
+                return {"texto": limpiar_fragmento(tramo, 160), "cierre": max(fs).isoformat()}
+    return None
+
+
+def extraer_requisitos(texto):
+    """Toma el tramo de requisitos o de público al que se dirige el curso."""
+    patrones = [r"\bREQUISITOS\b", r"Requisitos\s*(?:de postulación|para postular|generales)?\s*:?",
+                r"¿Quiénes pueden (?:postular|participar)\??", r"¿A quiénes? (?:está|va) dirigido\??",
+                r"\bDirigido a\b", r"\bdirigido a\b", r"Perfil del postulante", r"\bPARTICIPANTES\b"]
+    for pat in patrones:
+        m = re.search(pat, texto)
+        if not m:
+            continue
+        frag = texto[m.start():m.start() + 420]
+        for fin in ("CRONOGRAMA", "Cronograma", "Beneficios", "¿Cómo", "¿Qué aprenderás", "Vacantes",
+                    "PROCEDIMIENTO", "Inscripciones:", "Imprimir", "Metodología", "Objetivo"):
+            j = frag.find(fin, 25)
+            if j > 0:
+                frag = frag[:j]
+        return limpiar_fragmento(frag, 260)
+    return None
+
+
+def analizar_detalle(item, texto, hoy):
+    t = recortar(texto)
+    insc = extraer_inscripcion(t, hoy.year)
+    item["inscripcion"] = insc["texto"] if insc else ""
+    item["cierre"] = insc["cierre"] if insc else ""
+    item["requisitos"] = extraer_requisitos(t) or ""
 
 
 # ---------- puntaje ----------
@@ -183,6 +288,11 @@ def puntuar(item, crit, anio):
             pts -= 3; motivos.append(f"solo {h} h")
         else:
             motivos.append(f"{h} h")
+    if item.get("cierre"):
+        if item["cierre"] < dt.date.today().isoformat():
+            pts -= 4; motivos.append("inscripción cerrada")
+        else:
+            motivos.append("inscripción abierta")
     nivel = ("Muy relevante" if pts >= u["muy_relevante"] else
              "Relevante" if pts >= u["relevante"] else "Otros")
     item.update(puntaje=pts, nivel=nivel, temas=temas, motivos=motivos, horas=h)
@@ -191,6 +301,19 @@ def puntuar(item, crit, anio):
 
 # ---------- salida ----------
 
+def celda_inscripcion(it):
+    c = it.get("cierre")
+    frase = html.escape(it.get("inscripcion") or "")
+    if c:
+        fecha = dt.date.fromisoformat(c).strftime("%d/%m/%Y")
+        if c >= dt.date.today().isoformat():
+            return f"<span class='ab'>Abierta hasta {fecha}</span><div class='f'>{frase}</div>"
+        return f"<span class='ce'>Cerrada el {fecha}</span><div class='f'>{frase}</div>"
+    if "requisitos" not in it:
+        return "<span class='nd'>Aún no revisado</span>"
+    return "<span class='nd'>Fechas no indicadas en el anuncio; revisa la página</span>"
+
+
 def pagina_html(items, generado):
     filas = []
     for it in items:
@@ -198,7 +321,8 @@ def pagina_html(items, generado):
             continue
         filas.append(
             "<tr class='{c}'><td>{p}</td><td><a href='{u}'>{t}</a><div class='m'>{m}</div></td>"
-            "<td>{f}</td><td>{te}</td><td>{d}</td></tr>".format(
+            "<td>{ins}</td><td class='rq'>{rq}</td><td>{f}</td><td>{te}</td><td>{d}</td></tr>".format(
+                ins=celda_inscripcion(it), rq=html.escape(it.get("requisitos") or "No indicados en el anuncio; revisa la página"),
                 c="muy" if it["nivel"] == "Muy relevante" else "rel", p=it["puntaje"],
                 u=html.escape(it["url"]), t=html.escape(it["titulo"]),
                 m=html.escape(", ".join(it["motivos"])), f=html.escape(it["fuente"]),
@@ -208,11 +332,12 @@ def pagina_html(items, generado):
 <title>Radar de cursos ambientales</title>
 <style>body{{font-family:system-ui,sans-serif;margin:1.5rem;max-width:1100px}}
 table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #ddd;padding:.45rem;vertical-align:top;text-align:left}}
-tr.muy td:first-child{{font-weight:700;color:#0a6}} .m{{color:#666;font-size:.85em}}</style></head><body>
+tr.muy td:first-child{{font-weight:700;color:#0a6}} .m,.rq,.f{{color:#555;font-size:.85em}}
+.ab{{color:#0a6;font-weight:600}} .ce{{color:#b33;font-weight:600}} .nd{{color:#888}}</style></head><body>
 <h1>Radar de cursos ambientales gratuitos y especializados</h1>
 <p>Actualizado: {generado}. Solo se leen páginas públicas; la inscripción se hace en la página de cada entidad.
 Criterios y fuentes: <code>config/</code>.</p>
-<table><tr><th>Puntaje</th><th>Curso o convocatoria</th><th>Fuente</th><th>Temas</th><th>Visto desde</th></tr>
+<table><tr><th>Puntaje</th><th>Curso o convocatoria</th><th>Inscripción</th><th>Requisitos</th><th>Fuente</th><th>Temas</th><th>Visto desde</th></tr>
 {''.join(filas)}</table></body></html>"""
 
 
@@ -250,7 +375,7 @@ def main():
             continue
         prev = previos.get(it["url"])
         if prev:
-            for k in ("senales", "horas_texto", "visto_desde"):
+            for k in ("senales", "horas_texto", "visto_desde", "inscripcion", "cierre", "requisitos"):
                 if k in prev:
                     it[k] = prev[k]
         else:
@@ -259,6 +384,7 @@ def main():
             # solo se abre el detalle de los anuncios que parecen formativos
             if it["tipo"] != "Catálogo" and leidos < a.max_detalles and any(contiene(tn, p) for p in formativo):
                 it["texto"] = detalle_gobpe(it["url"]); leidos += 1
+                analizar_detalle(it, it["texto"], hoy)
                 time.sleep(0.5)
             nuevos.append(it)
         actuales[it["url"]] = puntuar(it, crit, anio)
@@ -267,6 +393,23 @@ def main():
     for url, prev in previos.items():
         if url not in actuales:
             actuales[url] = puntuar(prev, crit, anio)
+
+    # completa vigencia y requisitos de los anuncios relevantes que aún no los tienen
+    if not a.sin_red:
+        for it in sorted(actuales.values(), key=lambda x: -x["puntaje"]):
+            if leidos >= a.max_detalles or it["nivel"] == "Otros":
+                continue
+            if "requisitos" in it:
+                continue
+            texto = detalle_gobpe(it["url"]); leidos += 1
+            if texto:
+                analizar_detalle(it, texto, hoy)
+                it.pop("senales", None)
+                it["texto"] = texto
+                puntuar(it, crit, anio)
+            else:
+                it.update(inscripcion="", cierre="", requisitos="")
+            time.sleep(0.5)
 
     items = sorted(actuales.values(), key=lambda x: (-x["puntaje"], x["titulo"]))
     ruta_datos.write_text(json.dumps(items, ensure_ascii=False, indent=1), encoding="utf-8")
