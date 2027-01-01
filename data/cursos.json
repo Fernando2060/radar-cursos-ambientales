@@ -5,6 +5,28 @@
   "fuente": "MVCS",
   "area": "Ambiental",
   "tipo": "Campaña",
+  "horas_texto": 130,
+  "visto_desde": "2026-12-31 07:53",
+  "puntaje": 18,
+  "nivel": "Muy relevante",
+  "temas": [
+   "Gestión y fiscalización ambiental",
+   "Normativa e instrumentos de gestión ambiental",
+   "Residuos sólidos y economía circular",
+   "Agua y saneamiento",
+   "Gestión del riesgo de desastres y clima"
+  ],
+  "motivos": [
+   "certificado",
+   "virtual",
+   "largo",
+   "130 h",
+   "inscripción cerrada"
+  ],
+  "horas": 130,
+  "inscripcion": "postulación: 13 y 14 de mayo",
+  "cierre": "2026-05-14",
+  "requisitos": "Requisitos: Bachiller o titulado de universidades públicas y/o privadas a nivel nacional. Obtener nota aprobatoria igual o mayor a trece (13) en la evaluación de selección. Contar con un (01) año de experiencia relacionado a temas ambientales. DJ de no contar…",
   "senales": [
    "asincrónic",
    "asíncron",
@@ -25,25 +47,7 @@
    "resultados",
    "saneamiento",
    "virtual"
-  ],
-  "horas_texto": 130,
-  "visto_desde": "2026-12-31 07:53",
-  "puntaje": 22,
-  "nivel": "Muy relevante",
-  "temas": [
-   "Gestión y fiscalización ambiental",
-   "Normativa e instrumentos de gestión ambiental",
-   "Residuos sólidos y economía circular",
-   "Agua y saneamiento",
-   "Gestión del riesgo de desastres y clima"
-  ],
-  "motivos": [
-   "certificado",
-   "virtual",
-   "largo",
-   "130 h"
-  ],
-  "horas": 130
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/ensap/noticias/1489500-ensap-promueve-capacitacion-gratuita-de-la-ops-para-fortalecer-la-respuesta-sanitaria-frente-al-fenomeno-el-nino",
@@ -51,6 +55,24 @@
   "fuente": "ENSAP",
   "area": "Salud",
   "tipo": "Noticia",
+  "horas_texto": null,
+  "visto_desde": "2026-12-31 07:53",
+  "puntaje": 13,
+  "nivel": "Muy relevante",
+  "temas": [
+   "Agua y saneamiento",
+   "Gestión del riesgo de desastres y clima",
+   "Salud ambiental y vectores"
+  ],
+  "motivos": [
+   "gratis",
+   "certificado",
+   "virtual"
+  ],
+  "horas": null,
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
   "senales": [
    "autoaprendizaje",
    "capacitación",
@@ -68,7 +90,14 @@
    "saneamiento",
    "vigilancia epidemiológica",
    "virtual"
-  ],
+  ]
+ },
+ {
+  "url": "https://www.gob.pe/institucion/ensap/noticias/1452555-minsa-y-la-ops-lanzan-cursos-virtuales-especializados-para-preparar-a-profesionales-de-la-salud-ante-el-fenomeno-el-nino",
+  "titulo": "Minsa y la OPS lanzan cursos virtuales especializados para preparar a profesionales de la salud ante el fenómeno El Niño",
+  "fuente": "ENSAP",
+  "area": "Salud",
+  "tipo": "Noticia",
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
   "puntaje": 13,
@@ -83,14 +112,10 @@
    "certificado",
    "virtual"
   ],
-  "horas": null
- },
- {
-  "url": "https://www.gob.pe/institucion/ensap/noticias/1452555-minsa-y-la-ops-lanzan-cursos-virtuales-especializados-para-preparar-a-profesionales-de-la-salud-ante-el-fenomeno-el-nino",
-  "titulo": "Minsa y la OPS lanzan cursos virtuales especializados para preparar a profesionales de la salud ante el fenómeno El Niño",
-  "fuente": "ENSAP",
-  "area": "Salud",
-  "tipo": "Noticia",
+  "horas": null,
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
   "senales": [
    "capacitación",
    "certificación",
@@ -106,22 +131,7 @@
    "riesgo de desastres",
    "saneamiento",
    "virtual"
-  ],
-  "horas_texto": null,
-  "visto_desde": "2026-12-31 07:53",
-  "puntaje": 13,
-  "nivel": "Muy relevante",
-  "temas": [
-   "Agua y saneamiento",
-   "Gestión del riesgo de desastres y clima",
-   "Salud ambiental y vectores"
-  ],
-  "motivos": [
-   "gratis",
-   "certificado",
-   "virtual"
-  ],
-  "horas": null
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/ensap/noticias/1473471-ensap-lanza-curso-virtual-para-fortalecer-la-prevencion-diagnostico-y-manejo-del-sarampion-en-el-pais",
@@ -129,20 +139,6 @@
   "fuente": "ENSAP",
   "area": "Salud",
   "tipo": "Noticia",
-  "senales": [
-   "autoformativ",
-   "capacitación",
-   "constancia",
-   "curso",
-   "en línea",
-   "escuela",
-   "formación",
-   "gratuita",
-   "inscripciones",
-   "mooc",
-   "vigilancia epidemiológica",
-   "virtual"
-  ],
   "horas_texto": 56,
   "visto_desde": "2026-12-31 07:53",
   "puntaje": 10,
@@ -156,7 +152,24 @@
    "virtual",
    "56 h"
   ],
-  "horas": 56
+  "horas": 56,
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
+  "senales": [
+   "autoformativ",
+   "capacitación",
+   "constancia",
+   "curso",
+   "en línea",
+   "escuela",
+   "formación",
+   "gratuita",
+   "inscripciones",
+   "mooc",
+   "vigilancia epidemiológica",
+   "virtual"
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/oefa/campa%C3%B1as/146943-programa-de-extension-universitaria-del-oefa-peu-2027",
@@ -164,17 +177,6 @@
   "fuente": "OEFA",
   "area": "Ambiental",
   "tipo": "Campaña",
-  "senales": [
-   "beca del 100",
-   "egresados del",
-   "estudiantes de los",
-   "extensión universitaria",
-   "fiscalización ambiental",
-   "formación",
-   "gestión ambiental",
-   "programa de extensión",
-   "virtual"
-  ],
   "horas_texto": 160,
   "visto_desde": "2026-12-31 07:53",
   "puntaje": 10,
@@ -189,7 +191,21 @@
    "restringido",
    "160 h"
   ],
-  "horas": 160
+  "horas": 160,
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "dirigido a estudiantes de los dos últimos años de carrera y egresados del 2026 que cumplan los requisitos de la convocatoria, de las especialidades de Ciencias, Derecho y Economía . El PEU 2027 se desarrollará de manera virtual durante seis semanas, del 18 de…",
+  "senales": [
+   "beca del 100",
+   "egresados del",
+   "estudiantes de los",
+   "extensión universitaria",
+   "fiscalización ambiental",
+   "formación",
+   "gestión ambiental",
+   "programa de extensión",
+   "virtual"
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/sunass/noticias/1489195-universitarios-de-san-martin-logran-becas-y-el-primer-puesto-en-iniciativas-nacionales-de-la-sunass",
@@ -197,17 +213,6 @@
   "fuente": "SUNASS",
   "area": "Ambiental",
   "tipo": "Noticia",
-  "senales": [
-   "becas",
-   "extensión universitaria",
-   "formación",
-   "gratuita",
-   "premia",
-   "programa de extensión",
-   "resultados",
-   "saneamiento",
-   "virtual"
-  ],
   "horas_texto": 150,
   "visto_desde": "2026-12-31 07:53",
   "puntaje": 10,
@@ -221,7 +226,21 @@
    "largo",
    "150 h"
   ],
-  "horas": 150
+  "horas": 150,
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
+  "senales": [
+   "becas",
+   "extensión universitaria",
+   "formación",
+   "gratuita",
+   "premia",
+   "programa de extensión",
+   "resultados",
+   "saneamiento",
+   "virtual"
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/mincetur/campa%C3%B1as/147751-aula-virtual-mincetur-90-videos-disponibles-y-accesibles-para-ti",
@@ -229,18 +248,8 @@
   "fuente": "MINCETUR",
   "area": "Ambiental",
   "tipo": "Campaña",
-  "visto_desde": "2027-01-01 11:24",
-  "senales": [
-   "aula virtual",
-   "curso",
-   "gestión ambiental",
-   "gratuita",
-   "seminario",
-   "virtual",
-   "webinar",
-   "áreas naturales protegidas"
-  ],
   "horas_texto": null,
+  "visto_desde": "2027-01-01 11:24",
   "puntaje": 9,
   "nivel": "Muy relevante",
   "temas": [
@@ -251,7 +260,20 @@
    "gratis",
    "virtual"
   ],
-  "horas": null
+  "horas": null,
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
+  "senales": [
+   "aula virtual",
+   "curso",
+   "gestión ambiental",
+   "gratuita",
+   "seminario",
+   "virtual",
+   "webinar",
+   "áreas naturales protegidas"
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/ensap/noticias/1489049-ensap-amplia-el-acceso-a-capacitacion-virtual-sobre-cuidado-integral-en-dengue",
@@ -259,17 +281,6 @@
   "fuente": "ENSAP",
   "area": "Salud",
   "tipo": "Noticia",
-  "senales": [
-   "capacitación",
-   "curso",
-   "dengue",
-   "escuela",
-   "formación",
-   "gratuita",
-   "gratuito",
-   "mooc",
-   "virtual"
-  ],
   "horas_texto": 24,
   "visto_desde": "2026-12-31 07:53",
   "puntaje": 9,
@@ -282,7 +293,21 @@
    "virtual",
    "24 h"
   ],
-  "horas": 24
+  "horas": 24,
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "dirigido a los profesionales de la salud del Ministerio de Salud y a la sociedad civil en general. Comprende 24 horas académicas, desarrolladas a través de módulos interactivos que permiten a los participantes avanzar de manera autónoma. Su contenido está…",
+  "senales": [
+   "capacitación",
+   "curso",
+   "dengue",
+   "escuela",
+   "formación",
+   "gratuita",
+   "gratuito",
+   "mooc",
+   "virtual"
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/osinergmin/campa%C3%B1as/146162-peu-programa-de-extension-universitaria-de-osinergmin-2027",
@@ -290,17 +315,6 @@
   "fuente": "OSINERGMIN",
   "area": "Ambiental",
   "tipo": "Campaña",
-  "senales": [
-   "beca completa",
-   "capacitación",
-   "certificación",
-   "escuela",
-   "especialización",
-   "extensión universitaria",
-   "formación",
-   "programa de extensión",
-   "virtual"
-  ],
   "horas_texto": 200,
   "visto_desde": "2026-12-31 07:53",
   "puntaje": 9,
@@ -313,76 +327,21 @@
    "largo",
    "200 h"
   ],
-  "horas": 200
- },
- {
-  "url": "https://www.gob.pe/institucion/mincetur/campa%C3%B1as/142426-convocatoria-del-curso-planificacion-y-gestion-de-productos-turisticos",
-  "titulo": "Convocatoria del Curso: “Planificación y Gestión de Productos Turísticos”",
-  "fuente": "MINCETUR",
-  "area": "Ambiental",
-  "tipo": "Campaña",
+  "horas": 200,
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
   "senales": [
-   "aula virtual",
+   "beca completa",
    "capacitación",
-   "certificado",
-   "curso",
-   "ecosistemas",
-   "gratuito",
-   "inscripciones",
-   "virtual"
-  ],
-  "horas_texto": 48,
-  "visto_desde": "2026-12-31 07:53",
-  "puntaje": 8,
-  "nivel": "Muy relevante",
-  "temas": [
-   "Bosques, biodiversidad y áreas protegidas"
-  ],
-  "motivos": [
-   "gratis",
-   "certificado",
-   "virtual",
-   "48 h"
-  ],
-  "horas": 48
- },
- {
-  "url": "https://www.gob.pe/institucion/ingemmet/noticias/1486625-ingemmet-ofrece-80-becas-integrales-para-jovenes-universitarios-en-geologia-y-mineria",
-  "titulo": "INGEMMET ofrece 80 becas integrales para jóvenes universitarios en geología y minería",
-  "fuente": "INGEMMET",
-  "area": "Ambiental",
-  "tipo": "Noticia",
-  "senales": [
-   "análisis de datos",
-   "becas",
-   "becas integrales",
    "certificación",
+   "escuela",
    "especialización",
-   "estudiantes de los",
    "extensión universitaria",
    "formación",
-   "gratuita",
-   "inscripciones",
    "programa de extensión",
-   "taller",
    "virtual"
-  ],
-  "horas_texto": 160,
-  "visto_desde": "2026-12-31 07:53",
-  "puntaje": 8,
-  "nivel": "Muy relevante",
-  "temas": [
-   "Herramientas técnicas"
-  ],
-  "motivos": [
-   "gratis",
-   "certificado",
-   "virtual",
-   "largo",
-   "restringido",
-   "160 h"
-  ],
-  "horas": 160
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/vivienda/noticias/1491966-ministerio-de-vivienda-oficializa-el-iv-curso-de-extension-universitaria-en-vivienda-y-urbanismo-para-el-2027",
@@ -390,6 +349,23 @@
   "fuente": "MVCS",
   "area": "Ambiental",
   "tipo": "Noticia",
+  "horas_texto": 150,
+  "visto_desde": "2026-12-31 07:53",
+  "puntaje": 8,
+  "nivel": "Muy relevante",
+  "temas": [
+   "Agua y saneamiento"
+  ],
+  "motivos": [
+   "virtual",
+   "largo",
+   "150 h",
+   "inscripción abierta"
+  ],
+  "horas": 150,
+  "inscripcion": "inscripciones iniciaron el 23 de diciembre del 2026 y culminarán el 17 de enero del 2027. Las bases del proceso de selección, la malla curricular, el",
+  "cierre": "2027-01-17",
+  "requisitos": "dirigido a estudiantes que, durante el 2026, hayan cursado el último año académico o su equivalente en ciclos, así como a egresados de los años 2025 y 2026 que no cuenten con título profesional al momento de la inscripción. Además, podrán postular estudiantes…",
   "senales": [
    "curso",
    "extensión universitaria",
@@ -397,54 +373,7 @@
    "inscripciones",
    "saneamiento",
    "virtual"
-  ],
-  "horas_texto": 150,
-  "visto_desde": "2026-12-31 07:53",
-  "puntaje": 8,
-  "nivel": "Muy relevante",
-  "temas": [
-   "Agua y saneamiento"
-  ],
-  "motivos": [
-   "virtual",
-   "largo",
-   "150 h"
-  ],
-  "horas": 150
- },
- {
-  "url": "https://www.gob.pe/institucion/sunass/campa%C3%B1as/145212-programa-de-extension-universitaria-2027",
-  "titulo": "Programa de Extensión Universitaria 2027",
-  "fuente": "SUNASS",
-  "area": "Ambiental",
-  "tipo": "Campaña",
-  "senales": [
-   "agua potable",
-   "becas",
-   "estudiantes de los",
-   "extensión universitaria",
-   "formación",
-   "gratuita",
-   "inscripciones",
-   "programa de extensión",
-   "saneamiento",
-   "virtual"
-  ],
-  "horas_texto": 150,
-  "visto_desde": "2026-12-31 07:53",
-  "puntaje": 8,
-  "nivel": "Muy relevante",
-  "temas": [
-   "Agua y saneamiento"
-  ],
-  "motivos": [
-   "gratis",
-   "virtual",
-   "largo",
-   "restringido",
-   "150 h"
-  ],
-  "horas": 150
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/sunass/noticias/1489487-siete-universitarios-de-huancayo-ganan-becas-para-especializarse-en-la-mejora-del-servicio-de-agua-potable",
@@ -452,18 +381,6 @@
   "fuente": "SUNASS",
   "area": "Ambiental",
   "tipo": "Noticia",
-  "senales": [
-   "agua potable",
-   "becas",
-   "capacitación",
-   "extensión universitaria",
-   "formación",
-   "ganan becas",
-   "gratuita",
-   "programa de extensión",
-   "saneamiento",
-   "virtual"
-  ],
   "horas_texto": 150,
   "visto_desde": "2026-12-31 07:53",
   "puntaje": 7,
@@ -478,235 +395,22 @@
    "resultado",
    "150 h"
   ],
-  "horas": 150
- },
- {
-  "url": "https://www.gob.pe/institucion/serfor/campa%C3%B1as/141072-convocatoria-a-curso-de-especializacion-en-regencia-forestal",
-  "titulo": "Convocatoria a Curso de Especialización en Regencia Forestal",
-  "fuente": "SERFOR",
-  "area": "Ambiental",
-  "tipo": "Campaña",
+  "horas": 150,
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
   "senales": [
-   "constancia",
-   "curso",
-   "curso de especialización",
-   "cursos",
-   "diplomado",
-   "en línea",
-   "especialización",
-   "fauna silvestre",
-   "forestal",
-   "formación",
-   "regencia",
-   "resultados",
-   "virtual"
-  ],
-  "horas_texto": null,
-  "visto_desde": "2026-12-31 07:53",
-  "puntaje": 6,
-  "nivel": "Relevante",
-  "temas": [
-   "Bosques, biodiversidad y áreas protegidas"
-  ],
-  "motivos": [
-   "certificado",
-   "virtual",
-   "largo"
-  ],
-  "horas": null
- },
- {
-  "url": "https://www.gob.pe/institucion/mincetur/campa%C3%B1as/143520-convocatoria-curso-formulacion-eva-y-gestion-de-proy-de-inversion-en-turismo",
-  "titulo": "Convocatoria curso: Formulación, Eva. y Gestión de Proy. de Inversión en Turismo",
-  "fuente": "MINCETUR",
-  "area": "Ambiental",
-  "tipo": "Campaña",
-  "senales": [
-   "aula virtual",
+   "agua potable",
+   "becas",
    "capacitación",
-   "certificado",
-   "curso",
-   "gratuito",
-   "inscripciones",
-   "virtual"
-  ],
-  "horas_texto": 44,
-  "visto_desde": "2026-12-31 07:53",
-  "puntaje": 6,
-  "nivel": "Relevante",
-  "temas": [],
-  "motivos": [
-   "gratis",
-   "certificado",
-   "virtual",
-   "44 h"
-  ],
-  "horas": 44
- },
- {
-  "url": "https://www.gob.pe/institucion/serfor/campa%C3%B1as/143199-curso-de-especializacion-en-regencia-forestal",
-  "titulo": "Curso de Especialización en Regencia Forestal",
-  "fuente": "SERFOR",
-  "area": "Ambiental",
-  "tipo": "Campaña",
-  "senales": [
-   "constancia",
-   "curso",
-   "curso de especialización",
-   "cursos",
-   "diplomado",
-   "en línea",
-   "especialización",
-   "fauna silvestre",
-   "forestal",
-   "formación",
-   "regencia",
-   "resultados",
-   "virtual"
-  ],
-  "horas_texto": null,
-  "visto_desde": "2026-12-31 07:53",
-  "puntaje": 6,
-  "nivel": "Relevante",
-  "temas": [
-   "Bosques, biodiversidad y áreas protegidas"
-  ],
-  "motivos": [
-   "certificado",
-   "virtual",
-   "largo"
-  ],
-  "horas": null
- },
- {
-  "url": "https://www.gob.pe/institucion/serfor/campa%C3%B1as/146275-curso-de-especializacion-en-regencia-de-fauna-silvestre",
-  "titulo": "Curso de especialización en regencia de fauna silvestre",
-  "fuente": "SERFOR",
-  "area": "Ambiental",
-  "tipo": "Campaña",
-  "senales": [
-   "constancia",
-   "curso",
-   "curso de especialización",
-   "cursos",
-   "diplomado",
-   "en línea",
-   "especialización",
-   "fauna silvestre",
-   "forestal",
-   "formación",
-   "regencia",
-   "resultados",
-   "virtual"
-  ],
-  "horas_texto": null,
-  "visto_desde": "2026-12-31 07:53",
-  "puntaje": 6,
-  "nivel": "Relevante",
-  "temas": [
-   "Bosques, biodiversidad y áreas protegidas"
-  ],
-  "motivos": [
-   "certificado",
-   "virtual",
-   "largo"
-  ],
-  "horas": null
- },
- {
-  "url": "https://www.gob.pe/institucion/sunafil/campa%C3%B1as/123567-curso-virtual-gratuito-la-inspeccion-del-trabajo-en-el-sector-construccion",
-  "titulo": "Curso virtual gratuito: La inspección del trabajo en el sector construcción",
-  "fuente": "SUNAFIL",
-  "area": "SST",
-  "tipo": "Campaña",
-  "senales": [
-   "curso",
-   "gratuito",
-   "inscripciones",
-   "riesgos laborales",
-   "seguridad y salud en el trabajo",
-   "sst",
-   "virtual"
-  ],
-  "horas_texto": null,
-  "visto_desde": "2026-12-31 07:53",
-  "puntaje": 6,
-  "nivel": "Relevante",
-  "temas": [
-   "Seguridad y salud en el trabajo"
-  ],
-  "motivos": [
-   "gratis",
-   "virtual"
-  ],
-  "horas": null
- },
- {
-  "url": "https://www.gob.pe/institucion/ensap/noticias/1472261-ensap-pone-en-marcha-programa-de-formacion-para-fortalecer-la-prevencion-y-control-del-cancer-de-mama",
-  "titulo": "ENSAP pone en marcha programa de formación para fortalecer la prevención y control del cáncer de mama",
-  "fuente": "ENSAP",
-  "area": "Salud",
-  "tipo": "Noticia",
-  "senales": [
-   "autoformativ",
-   "capacitación",
-   "constancia",
-   "curso",
-   "escuela",
-   "formación",
-   "gratuita",
-   "inscripciones",
-   "mooc",
-   "virtual"
-  ],
-  "horas_texto": 35,
-  "visto_desde": "2026-12-31 07:53",
-  "puntaje": 6,
-  "nivel": "Relevante",
-  "temas": [],
-  "motivos": [
-   "gratis",
-   "certificado",
-   "virtual",
-   "35 h"
-  ],
-  "horas": 35
- },
- {
-  "url": "https://www.gob.pe/institucion/vivienda/campa%C3%B1as/86466-iii-curso-de-extension-universitaria-en-vivienda-y-urbanismo",
-  "titulo": "III Curso de Extensión Universitaria en Vivienda y Urbanismo",
-  "fuente": "MVCS",
-  "area": "Ambiental",
-  "tipo": "Campaña",
-  "senales": [
-   "certificación",
-   "curso",
-   "cursos",
-   "egresados del",
    "extensión universitaria",
    "formación",
+   "ganan becas",
    "gratuita",
-   "resultados",
+   "programa de extensión",
    "saneamiento",
-   "seminario",
-   "taller",
    "virtual"
-  ],
-  "horas_texto": null,
-  "visto_desde": "2026-12-31 07:53",
-  "puntaje": 6,
-  "nivel": "Relevante",
-  "temas": [
-   "Agua y saneamiento"
-  ],
-  "motivos": [
-   "gratis",
-   "certificado",
-   "virtual",
-   "largo",
-   "restringido"
-  ],
-  "horas": null
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/sunass/campa%C3%B1as/114697-programa-de-extension-universitaria-2026",
@@ -714,19 +418,6 @@
   "fuente": "SUNASS",
   "area": "Ambiental",
   "tipo": "Campaña",
-  "senales": [
-   "agua potable",
-   "certificación",
-   "diplomado",
-   "especialización",
-   "extensión universitaria",
-   "formación",
-   "gratuita",
-   "programa de especialización",
-   "programa de extensión",
-   "saneamiento",
-   "virtual"
-  ],
   "horas_texto": 150,
   "visto_desde": "2026-12-31 07:53",
   "puntaje": 6,
@@ -742,39 +433,23 @@
    "largo",
    "150 h"
   ],
-  "horas": 150
- },
- {
-  "url": "https://www.gob.pe/institucion/mincetur/campa%C3%B1as/125784-xiv-curso-de-negociaciones-comerciales-internacionales",
-  "titulo": "XIV Curso de Negociaciones Comerciales Internacionales",
-  "fuente": "MINCETUR",
-  "area": "Ambiental",
-  "tipo": "Campaña",
-  "visto_desde": "2027-01-01 11:24",
+  "horas": 150,
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
   "senales": [
-   "becas",
-   "certificado",
-   "constancia",
-   "curso",
-   "en línea",
-   "escuela",
+   "agua potable",
+   "certificación",
+   "diplomado",
    "especialización",
+   "extensión universitaria",
    "formación",
    "gratuita",
-   "gratuito",
-   "programa de especialización"
-  ],
-  "horas_texto": null,
-  "puntaje": 6,
-  "nivel": "Relevante",
-  "temas": [],
-  "motivos": [
-   "gratis",
-   "certificado",
-   "virtual",
-   "largo"
-  ],
-  "horas": null
+   "programa de especialización",
+   "programa de extensión",
+   "saneamiento",
+   "virtual"
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/mincetur/campa%C3%B1as/139995-16-nuevos-videos-entre-webinars-y-seminarios-accesibles-para-ti",
@@ -782,19 +457,6 @@
   "fuente": "MINCETUR",
   "area": "Ambiental",
   "tipo": "Campaña",
-  "senales": [
-   "aula virtual",
-   "cambio climático",
-   "curso",
-   "cursos",
-   "gestión ambiental",
-   "gratuita",
-   "proceso finalizado",
-   "seminario",
-   "virtual",
-   "webinar",
-   "áreas naturales protegidas"
-  ],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
   "puntaje": 5,
@@ -810,7 +472,23 @@
    "corto",
    "cerrado"
   ],
-  "horas": null
+  "horas": null,
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
+  "senales": [
+   "aula virtual",
+   "cambio climático",
+   "curso",
+   "cursos",
+   "gestión ambiental",
+   "gratuita",
+   "proceso finalizado",
+   "seminario",
+   "virtual",
+   "webinar",
+   "áreas naturales protegidas"
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/citeforestal-pucallpa/campa%C3%B1as/141332-capacitaciones-en-manejo-forestal-citeforestal-pucallpa-y-bps-serfor",
@@ -818,14 +496,6 @@
   "fuente": "CITEforestal Pucallpa",
   "area": "Ambiental",
   "tipo": "Campaña",
-  "senales": [
-   "capacitación",
-   "curso",
-   "cursos",
-   "forestal",
-   "gratuito",
-   "sig"
-  ],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
   "puntaje": 5,
@@ -837,7 +507,18 @@
   "motivos": [
    "gratis"
   ],
-  "horas": null
+  "horas": null,
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
+  "senales": [
+   "capacitación",
+   "curso",
+   "cursos",
+   "forestal",
+   "gratuito",
+   "sig"
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/oefa/campa%C3%B1as/82448-curso-de-extension-universitaria-del-oefa-ceu-2025",
@@ -845,15 +526,6 @@
   "fuente": "OEFA",
   "area": "Ambiental",
   "tipo": "Campaña",
-  "senales": [
-   "asincrónic",
-   "asíncron",
-   "curso",
-   "evaluación ambiental",
-   "extensión universitaria",
-   "fiscalización ambiental",
-   "virtual"
-  ],
   "horas_texto": 160,
   "visto_desde": "2026-12-31 07:53",
   "puntaje": 5,
@@ -867,7 +539,19 @@
    "largo",
    "160 h"
   ],
-  "horas": 160
+  "horas": 160,
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
+  "senales": [
+   "asincrónic",
+   "asíncron",
+   "curso",
+   "evaluación ambiental",
+   "extensión universitaria",
+   "fiscalización ambiental",
+   "virtual"
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/sernanp/noticias/1459672-peru-fortalece-su-capacidad-de-respuesta-ante-incendios-forestales-con-formacion-de-instructores-y-cooperacion-espanola",
@@ -875,16 +559,6 @@
   "fuente": "SERNANP",
   "area": "Ambiental",
   "tipo": "Noticia",
-  "senales": [
-   "cambio climático",
-   "capacitación",
-   "curso",
-   "cursos",
-   "especialización",
-   "forestal",
-   "formación",
-   "áreas naturales protegidas"
-  ],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
   "puntaje": 5,
@@ -894,7 +568,20 @@
    "Bosques, biodiversidad y áreas protegidas"
   ],
   "motivos": [],
-  "horas": null
+  "horas": null,
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
+  "senales": [
+   "cambio climático",
+   "capacitación",
+   "curso",
+   "cursos",
+   "especialización",
+   "forestal",
+   "formación",
+   "áreas naturales protegidas"
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/sunass/campa%C3%B1as/71142-programa-de-extension-universitaria-2025",
@@ -902,18 +589,6 @@
   "fuente": "SUNASS",
   "area": "Ambiental",
   "tipo": "Campaña",
-  "senales": [
-   "certificación",
-   "diplomado",
-   "especialización",
-   "extensión universitaria",
-   "formación",
-   "gratuita",
-   "programa de especialización",
-   "programa de extensión",
-   "resultados",
-   "saneamiento"
-  ],
   "horas_texto": 150,
   "visto_desde": "2026-12-31 07:53",
   "puntaje": 5,
@@ -928,7 +603,22 @@
    "largo",
    "150 h"
   ],
-  "horas": 150
+  "horas": 150,
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
+  "senales": [
+   "certificación",
+   "diplomado",
+   "especialización",
+   "extensión universitaria",
+   "formación",
+   "gratuita",
+   "programa de especialización",
+   "programa de extensión",
+   "resultados",
+   "saneamiento"
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/oefa/campa%C3%B1as/126610-programa-de-extension-universitaria-del-oefa-peu-2026",
@@ -936,16 +626,6 @@
   "fuente": "OEFA",
   "area": "Ambiental",
   "tipo": "Campaña",
-  "senales": [
-   "curso",
-   "extensión universitaria",
-   "fiscalización ambiental",
-   "formación",
-   "monitoreo ambiental",
-   "programa de extensión",
-   "taller",
-   "virtual"
-  ],
   "horas_texto": 160,
   "visto_desde": "2026-12-31 07:53",
   "puntaje": 5,
@@ -959,7 +639,20 @@
    "largo",
    "160 h"
   ],
-  "horas": 160
+  "horas": 160,
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "dirigido a estudiantes y egresados recientes de ciencias, derecho, economía y ciencias sociales. El PEU 2026 se desarrollará de forma virtual durante seis semanas, del 19 de enero al 27 de febrero de 2026, con 160 horas cronológicas que combinan clases en…",
+  "senales": [
+   "curso",
+   "extensión universitaria",
+   "fiscalización ambiental",
+   "formación",
+   "monitoreo ambiental",
+   "programa de extensión",
+   "taller",
+   "virtual"
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/otass/campa%C3%B1as/147127-taller-de-articulacion-para-impulsar-iniciativas-de-economia-circular-en-las-eps",
@@ -967,12 +660,6 @@
   "fuente": "OTASS",
   "area": "Ambiental",
   "tipo": "Campaña",
-  "senales": [
-   "economía circular",
-   "resultados",
-   "saneamiento",
-   "taller"
-  ],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
   "puntaje": 5,
@@ -982,7 +669,16 @@
    "Agua y saneamiento"
   ],
   "motivos": [],
-  "horas": null
+  "horas": null,
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
+  "senales": [
+   "economía circular",
+   "resultados",
+   "saneamiento",
+   "taller"
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/sunass/noticias/1491523-tres-universitarios-de-la-libertad-ganan-becas-para-contribuir-a-mejorar-servicios-de-agua-potable-y-saneamiento",
@@ -990,19 +686,6 @@
   "fuente": "SUNASS",
   "area": "Ambiental",
   "tipo": "Noticia",
-  "senales": [
-   "agua potable",
-   "becas",
-   "capacitación",
-   "estudiantes de los",
-   "extensión universitaria",
-   "formación",
-   "ganan becas",
-   "gratuita",
-   "programa de extensión",
-   "saneamiento",
-   "virtual"
-  ],
   "horas_texto": 150,
   "visto_desde": "2026-12-31 07:53",
   "puntaje": 5,
@@ -1018,7 +701,23 @@
    "resultado",
    "150 h"
   ],
-  "horas": 150
+  "horas": 150,
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
+  "senales": [
+   "agua potable",
+   "becas",
+   "capacitación",
+   "estudiantes de los",
+   "extensión universitaria",
+   "formación",
+   "ganan becas",
+   "gratuita",
+   "programa de extensión",
+   "saneamiento",
+   "virtual"
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/sernanp/noticias/1486873-ancash-fortalecen-la-formacion-de-brigadas-para-prevenir-y-combatir-incendios-forestales-en-la-reserva-de-biosfera-huascaran",
@@ -1026,6 +725,19 @@
   "fuente": "SERNANP",
   "area": "Ambiental",
   "tipo": "Noticia",
+  "horas_texto": null,
+  "visto_desde": "2026-12-31 07:53",
+  "puntaje": 5,
+  "nivel": "Relevante",
+  "temas": [
+   "Gestión del riesgo de desastres y clima",
+   "Bosques, biodiversidad y áreas protegidas"
+  ],
+  "motivos": [],
+  "horas": null,
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
   "senales": [
    "biodiversidad",
    "capacitación",
@@ -1036,17 +748,42 @@
    "forestal",
    "formación",
    "áreas naturales protegidas"
-  ],
-  "horas_texto": null,
+  ]
+ },
+ {
+  "url": "https://www.gob.pe/institucion/mincetur/campa%C3%B1as/142426-convocatoria-del-curso-planificacion-y-gestion-de-productos-turisticos",
+  "titulo": "Convocatoria del Curso: “Planificación y Gestión de Productos Turísticos”",
+  "fuente": "MINCETUR",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "horas_texto": 48,
   "visto_desde": "2026-12-31 07:53",
-  "puntaje": 5,
+  "puntaje": 4,
   "nivel": "Relevante",
   "temas": [
-   "Gestión del riesgo de desastres y clima",
    "Bosques, biodiversidad y áreas protegidas"
   ],
-  "motivos": [],
-  "horas": null
+  "motivos": [
+   "gratis",
+   "certificado",
+   "virtual",
+   "48 h",
+   "inscripción cerrada"
+  ],
+  "horas": 48,
+  "inscripcion": "Inscripción y convocatoria hasta el 19 de junio o agotar",
+  "cierre": "2026-06-19",
+  "requisitos": "Requisitos y mayor información AQUÍ",
+  "senales": [
+   "aula virtual",
+   "capacitación",
+   "certificado",
+   "curso",
+   "ecosistemas",
+   "gratuito",
+   "inscripciones",
+   "virtual"
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/inacal/campa%C3%B1as/146468-curso-mooc-economia-circular-e-infraestructura-de-la-calidad-sector-manufactura",
@@ -1054,15 +791,6 @@
   "fuente": "INACAL",
   "area": "Ciencia e innovación",
   "tipo": "Campaña",
-  "senales": [
-   "asíncron",
-   "autoaprendizaje",
-   "curso",
-   "economía circular",
-   "inscripciones",
-   "mooc",
-   "residuos"
-  ],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
   "puntaje": 4,
@@ -1073,7 +801,19 @@
   "motivos": [
    "virtual"
   ],
-  "horas": null
+  "horas": null,
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
+  "senales": [
+   "asíncron",
+   "autoaprendizaje",
+   "curso",
+   "economía circular",
+   "inscripciones",
+   "mooc",
+   "residuos"
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/inacal/campa%C3%B1as/145573-curso-mooc-economia-circular-e-infraestructura-de-la-calidad-sector-manufactura",
@@ -1081,6 +821,20 @@
   "fuente": "INACAL",
   "area": "Ciencia e innovación",
   "tipo": "Campaña",
+  "horas_texto": null,
+  "visto_desde": "2026-12-31 07:53",
+  "puntaje": 4,
+  "nivel": "Relevante",
+  "temas": [
+   "Residuos sólidos y economía circular"
+  ],
+  "motivos": [
+   "virtual"
+  ],
+  "horas": null,
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
   "senales": [
    "asíncron",
    "autoaprendizaje",
@@ -1089,18 +843,7 @@
    "inscripciones",
    "mooc",
    "residuos"
-  ],
-  "horas_texto": null,
-  "visto_desde": "2026-12-31 07:53",
-  "puntaje": 4,
-  "nivel": "Relevante",
-  "temas": [
-   "Residuos sólidos y economía circular"
-  ],
-  "motivos": [
-   "virtual"
-  ],
-  "horas": null
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/inacal/campa%C3%B1as/146470-curso-mooc-economia-circular-para-empresas-del-sector-turismo-noviembre",
@@ -1108,14 +851,6 @@
   "fuente": "INACAL",
   "area": "Ciencia e innovación",
   "tipo": "Campaña",
-  "senales": [
-   "asíncron",
-   "autoaprendizaje",
-   "curso",
-   "economía circular",
-   "inscripciones",
-   "mooc"
-  ],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
   "puntaje": 4,
@@ -1126,7 +861,18 @@
   "motivos": [
    "virtual"
   ],
-  "horas": null
+  "horas": null,
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "Dirigido a: Micro, pequeñas y medianas empresas (MIPYME) del sector turismo: hoteles, restaurantes, agencias de viaje, operadores turísticos y gestores de destinos. Inscríbete aquí: [ultimo cambio 2026]",
+  "senales": [
+   "asíncron",
+   "autoaprendizaje",
+   "curso",
+   "economía circular",
+   "inscripciones",
+   "mooc"
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/inacal/campa%C3%B1as/145575-curso-mooc-economia-circular-para-empresas-del-sector-turismo-octubre",
@@ -1134,15 +880,8 @@
   "fuente": "INACAL",
   "area": "Ciencia e innovación",
   "tipo": "Campaña",
-  "visto_desde": "2027-01-01 11:24",
-  "senales": [
-   "asíncron",
-   "autoaprendizaje",
-   "curso",
-   "economía circular",
-   "mooc"
-  ],
   "horas_texto": null,
+  "visto_desde": "2027-01-01 11:24",
   "puntaje": 4,
   "nivel": "Relevante",
   "temas": [
@@ -1151,7 +890,17 @@
   "motivos": [
    "virtual"
   ],
-  "horas": null
+  "horas": null,
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "Dirigido a: Micro, pequeñas y medianas empresas (MIPYME) del sector turismo: hoteles, restaurantes, agencias de viaje, operadores turísticos y gestores de destinos. Inscríbete aquí: [ultimo cambio 2026]",
+  "senales": [
+   "asíncron",
+   "autoaprendizaje",
+   "curso",
+   "economía circular",
+   "mooc"
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/enap/campa%C3%B1as/66957-curso-mooc-prevencion-y-atencion-del-hsl-en-las-entidades-publicas",
@@ -1159,7 +908,21 @@
   "fuente": "ENAP",
   "area": "Gestión pública",
   "tipo": "Campaña",
+  "horas_texto": 16,
   "visto_desde": "2027-01-01 11:24",
+  "puntaje": 4,
+  "nivel": "Relevante",
+  "temas": [],
+  "motivos": [
+   "gratis",
+   "certificado",
+   "virtual",
+   "16 h"
+  ],
+  "horas": 16,
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "Dirigido a: Servidoras y servidores civiles de entidades públicas del país. Duración: 16 horas académicas Contenidos: Módulo 1: Prevención del hostigamiento sexual laboral en las entidades públicas. Módulo 2: Atención de la víctima e investigación y sanción…",
   "senales": [
    "aula virtual",
    "autoaprendizaje",
@@ -1172,18 +935,7 @@
    "gratuito",
    "mooc",
    "virtual"
-  ],
-  "horas_texto": 16,
-  "puntaje": 4,
-  "nivel": "Relevante",
-  "temas": [],
-  "motivos": [
-   "gratis",
-   "certificado",
-   "virtual",
-   "16 h"
-  ],
-  "horas": 16
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/otass/campa%C3%B1as/144492-guias-de-capacitacion-tecnico-operativas",
@@ -1191,13 +943,6 @@
   "fuente": "OTASS",
   "area": "Ambiental",
   "tipo": "Campaña",
-  "senales": [
-   "agua potable",
-   "aguas residuales",
-   "capacitación",
-   "gratuito",
-   "saneamiento"
-  ],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
   "puntaje": 4,
@@ -1208,7 +953,59 @@
   "motivos": [
    "gratis"
   ],
-  "horas": null
+  "horas": null,
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
+  "senales": [
+   "agua potable",
+   "aguas residuales",
+   "capacitación",
+   "gratuito",
+   "saneamiento"
+  ]
+ },
+ {
+  "url": "https://www.gob.pe/institucion/ingemmet/noticias/1486625-ingemmet-ofrece-80-becas-integrales-para-jovenes-universitarios-en-geologia-y-mineria",
+  "titulo": "INGEMMET ofrece 80 becas integrales para jóvenes universitarios en geología y minería",
+  "fuente": "INGEMMET",
+  "area": "Ambiental",
+  "tipo": "Noticia",
+  "horas_texto": 160,
+  "visto_desde": "2026-12-31 07:53",
+  "puntaje": 4,
+  "nivel": "Relevante",
+  "temas": [
+   "Herramientas técnicas"
+  ],
+  "motivos": [
+   "gratis",
+   "certificado",
+   "virtual",
+   "largo",
+   "restringido",
+   "160 h",
+   "inscripción cerrada"
+  ],
+  "horas": 160,
+  "inscripcion": "inscripciones son gratuitas y estarán abiertas del 11 al 17 de diciembre de 2026 , a través de la plataforma oficial",
+  "cierre": "2026-12-17",
+  "requisitos": "dirigido a estudiantes de los últimos años y recién egresados de las universidades del país. Ofrecerá formación gratuita y oportunidades de acceso a prácticas en la institución. Fotos: INGEMMET 11 de diciembre de 2026 - 9:30 a. m. El Instituto Geológico,…",
+  "senales": [
+   "análisis de datos",
+   "becas",
+   "becas integrales",
+   "certificación",
+   "especialización",
+   "estudiantes de los",
+   "extensión universitaria",
+   "formación",
+   "gratuita",
+   "inscripciones",
+   "programa de extensión",
+   "taller",
+   "virtual"
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/senace/noticias/1477656-minam-senace-y-senamhi-unen-esfuerzos-para-fortalecer-la-gestion-ambiental-con-informacion-climatica-especializada",
@@ -1216,16 +1013,6 @@
   "fuente": "SENACE",
   "area": "Ambiental",
   "tipo": "Noticia",
-  "senales": [
-   "capacitación",
-   "certificación",
-   "certificación ambiental",
-   "evaluación ambiental",
-   "gestión ambiental",
-   "instrumentos de gestión ambiental",
-   "recursos hídricos",
-   "resultados"
-  ],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
   "puntaje": 4,
@@ -1239,7 +1026,58 @@
    "no parece un curso",
    "certificado"
   ],
-  "horas": null
+  "horas": null,
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
+  "senales": [
+   "capacitación",
+   "certificación",
+   "certificación ambiental",
+   "evaluación ambiental",
+   "gestión ambiental",
+   "instrumentos de gestión ambiental",
+   "recursos hídricos",
+   "resultados"
+  ]
+ },
+ {
+  "url": "https://www.gob.pe/institucion/sunass/campa%C3%B1as/145212-programa-de-extension-universitaria-2027",
+  "titulo": "Programa de Extensión Universitaria 2027",
+  "fuente": "SUNASS",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "horas_texto": 150,
+  "visto_desde": "2026-12-31 07:53",
+  "puntaje": 4,
+  "nivel": "Relevante",
+  "temas": [
+   "Agua y saneamiento"
+  ],
+  "motivos": [
+   "gratis",
+   "virtual",
+   "largo",
+   "restringido",
+   "150 h",
+   "inscripción cerrada"
+  ],
+  "horas": 150,
+  "inscripcion": "Inscripciones: del 21 de setiembre al 15 de noviembre de 2026",
+  "cierre": "2026-11-15",
+  "requisitos": "¿Quiénes pueden postular? Pueden postular estudiantes de los tres últimos ciclos o egresados/as recientes de: Economía Derecho Ingeniería Sanitaria Además, deberán contar con disponibilidad exclusiva durante las siete semanas del programa y no haber sido…",
+  "senales": [
+   "agua potable",
+   "becas",
+   "estudiantes de los",
+   "extensión universitaria",
+   "formación",
+   "gratuita",
+   "inscripciones",
+   "programa de extensión",
+   "saneamiento",
+   "virtual"
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/mincetur/campa%C3%B1as/140762-programacion-de-seminarios-especializados-2026",
@@ -1247,15 +1085,6 @@
   "fuente": "MINCETUR",
   "area": "Ambiental",
   "tipo": "Campaña",
-  "senales": [
-   "aula virtual",
-   "curso",
-   "gestión ambiental",
-   "gratuito",
-   "seminario",
-   "virtual",
-   "áreas naturales protegidas"
-  ],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
   "puntaje": 4,
@@ -1269,24 +1098,19 @@
    "gratis",
    "virtual"
   ],
-  "horas": null
- },
- {
-  "url": "https://www.itcilo.org/es/courses/curso-distancia-sobre-seguridad-y-salud-en-el-trabajo",
-  "titulo": "Seguridad y salud en el trabajo Curso a distancia sobre seguridad y salud en el trabajo 6 Septiembre 2027–28 Enero 2028 En línea Inglés, Español",
-  "fuente": "OIT Centro de Turín - SST",
-  "area": "SST",
-  "tipo": "Catálogo",
-  "visto_desde": "2026-12-31 08:46",
-  "puntaje": 4,
-  "nivel": "Relevante",
-  "temas": [
-   "Seguridad y salud en el trabajo"
-  ],
-  "motivos": [
-   "virtual"
-  ],
-  "horas": null
+  "horas": null,
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
+  "senales": [
+   "aula virtual",
+   "curso",
+   "gestión ambiental",
+   "gratuito",
+   "seminario",
+   "virtual",
+   "áreas naturales protegidas"
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/mincetur/campa%C3%B1as/141754-seminario-especializado-adecuacion-ambiental-de-las-actividades-turisticas",
@@ -1294,15 +1118,6 @@
   "fuente": "MINCETUR",
   "area": "Ambiental",
   "tipo": "Campaña",
-  "senales": [
-   "curso",
-   "gestión ambiental",
-   "inscripciones",
-   "instrumentos de gestión ambiental",
-   "proceso finalizado",
-   "seminario",
-   "virtual"
-  ],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
   "puntaje": 4,
@@ -1315,7 +1130,19 @@
    "virtual",
    "cerrado"
   ],
-  "horas": null
+  "horas": null,
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
+  "senales": [
+   "curso",
+   "gestión ambiental",
+   "inscripciones",
+   "instrumentos de gestión ambiental",
+   "proceso finalizado",
+   "seminario",
+   "virtual"
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/cenepred/campa%C3%B1as/147714-aviso-sobre-el-aula-virtual",
@@ -1323,11 +1150,6 @@
   "fuente": "CENEPRED",
   "area": "Gestión del riesgo",
   "tipo": "Campaña",
-  "senales": [
-   "aula virtual",
-   "riesgo de desastres",
-   "virtual"
-  ],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
   "puntaje": 4,
@@ -1338,7 +1160,15 @@
   "motivos": [
    "virtual"
   ],
-  "horas": null
+  "horas": null,
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "",
+  "senales": [
+   "aula virtual",
+   "riesgo de desastres",
+   "virtual"
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/sunafil/campa%C3%B1as/123566-curso-virtual-gratuito-la-inspeccion-del-trabajo-en-el-sector-construccion",
@@ -1542,7 +1372,6 @@
   "fuente": "MINCETUR",
   "area": "Ambiental",
   "tipo": "Campaña",
-  "visto_desde": "2027-01-01 11:24",
   "senales": [
    "aula virtual",
    "curso",
@@ -1555,6 +1384,7 @@
    "webinar"
   ],
   "horas_texto": null,
+  "visto_desde": "2027-01-01 11:24",
   "puntaje": 3,
   "nivel": "Otros",
   "temas": [
@@ -1609,6 +1439,77 @@
   ],
   "motivos": [],
   "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/serfor/campa%C3%B1as/141072-convocatoria-a-curso-de-especializacion-en-regencia-forestal",
+  "titulo": "Convocatoria a Curso de Especialización en Regencia Forestal",
+  "fuente": "SERFOR",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "horas_texto": null,
+  "visto_desde": "2026-12-31 07:53",
+  "puntaje": 2,
+  "nivel": "Otros",
+  "temas": [
+   "Bosques, biodiversidad y áreas protegidas"
+  ],
+  "motivos": [
+   "certificado",
+   "virtual",
+   "largo",
+   "inscripción cerrada"
+  ],
+  "horas": null,
+  "inscripcion": "recepción de expedientes | del 17 de abril al 3 de mayo, 2026",
+  "cierre": "2026-05-03",
+  "requisitos": "REQUISITOS Título profesional vinculado a la regencia forestal. Copia del documento que acredite la especialización (cursos, diplomados, maestrías o doctorado) afines al ejercicio de la regencia forestal. Copia de constancia de habilitación vigente expedida…",
+  "senales": [
+   "constancia",
+   "curso",
+   "curso de especialización",
+   "cursos",
+   "diplomado",
+   "en línea",
+   "especialización",
+   "fauna silvestre",
+   "forestal",
+   "formación",
+   "regencia",
+   "resultados",
+   "virtual"
+  ]
+ },
+ {
+  "url": "https://www.gob.pe/institucion/mincetur/campa%C3%B1as/143520-convocatoria-curso-formulacion-eva-y-gestion-de-proy-de-inversion-en-turismo",
+  "titulo": "Convocatoria curso: Formulación, Eva. y Gestión de Proy. de Inversión en Turismo",
+  "fuente": "MINCETUR",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "horas_texto": 44,
+  "visto_desde": "2026-12-31 07:53",
+  "puntaje": 2,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "gratis",
+   "certificado",
+   "virtual",
+   "44 h",
+   "inscripción cerrada"
+  ],
+  "horas": 44,
+  "inscripcion": "Inscripción y convocatoria hasta el 15 de agosto o agotar",
+  "cierre": "2026-08-15",
+  "requisitos": "",
+  "senales": [
+   "aula virtual",
+   "capacitación",
+   "certificado",
+   "curso",
+   "gratuito",
+   "inscripciones",
+   "virtual"
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/mincetur/campa%C3%B1as/142760-convocatoria-curso-gestion-publica-del-turismo-en-gob-regionales-y-locales",
@@ -1666,6 +1567,84 @@
   "horas": null
  },
  {
+  "url": "https://www.gob.pe/institucion/serfor/campa%C3%B1as/143199-curso-de-especializacion-en-regencia-forestal",
+  "titulo": "Curso de Especialización en Regencia Forestal",
+  "fuente": "SERFOR",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "horas_texto": null,
+  "visto_desde": "2026-12-31 07:53",
+  "puntaje": 2,
+  "nivel": "Otros",
+  "temas": [
+   "Bosques, biodiversidad y áreas protegidas"
+  ],
+  "motivos": [
+   "certificado",
+   "virtual",
+   "largo",
+   "inscripción cerrada"
+  ],
+  "horas": null,
+  "inscripcion": "recepción de expedientes: del 30 de junio al 12 de julio de 2026",
+  "cierre": "2026-07-12",
+  "requisitos": "REQUISITOS Título profesional vinculado a la regencia forestal. Copia del documento que acredite la especialización (cursos, diplomados, maestrías o doctorado) afines al ejercicio de la regencia forestal. Copia de constancia de habilitación vigente expedida…",
+  "senales": [
+   "constancia",
+   "curso",
+   "curso de especialización",
+   "cursos",
+   "diplomado",
+   "en línea",
+   "especialización",
+   "fauna silvestre",
+   "forestal",
+   "formación",
+   "regencia",
+   "resultados",
+   "virtual"
+  ]
+ },
+ {
+  "url": "https://www.gob.pe/institucion/serfor/campa%C3%B1as/146275-curso-de-especializacion-en-regencia-de-fauna-silvestre",
+  "titulo": "Curso de especialización en regencia de fauna silvestre",
+  "fuente": "SERFOR",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "horas_texto": null,
+  "visto_desde": "2026-12-31 07:53",
+  "puntaje": 2,
+  "nivel": "Otros",
+  "temas": [
+   "Bosques, biodiversidad y áreas protegidas"
+  ],
+  "motivos": [
+   "certificado",
+   "virtual",
+   "largo",
+   "inscripción cerrada"
+  ],
+  "horas": null,
+  "inscripcion": "recepción de expedientes | Del 23 al 30 de octubre, 2026",
+  "cierre": "2026-10-30",
+  "requisitos": "REQUISITOS Título profesional vinculado a la regencia de fauna silvestre (Biólogo, Médico Veterinario o carreras a fines) Copia del documento que acredite la especialización (cursos, diplomados, maestrías o doctorado) afines al ejercicio de la regencia en…",
+  "senales": [
+   "constancia",
+   "curso",
+   "curso de especialización",
+   "cursos",
+   "diplomado",
+   "en línea",
+   "especialización",
+   "fauna silvestre",
+   "forestal",
+   "formación",
+   "regencia",
+   "resultados",
+   "virtual"
+  ]
+ },
+ {
   "url": "https://www.gob.pe/institucion/sunafil/campa%C3%B1as/115419-curso-virtual-gratuito-de-la-sunafil-agosto-2025",
   "titulo": "Curso virtual gratuito de la Sunafil - agosto 2025",
   "fuente": "SUNAFIL",
@@ -1694,6 +1673,73 @@
    "virtual"
   ],
   "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/sunafil/campa%C3%B1as/123567-curso-virtual-gratuito-la-inspeccion-del-trabajo-en-el-sector-construccion",
+  "titulo": "Curso virtual gratuito: La inspección del trabajo en el sector construcción",
+  "fuente": "SUNAFIL",
+  "area": "SST",
+  "tipo": "Campaña",
+  "horas_texto": null,
+  "visto_desde": "2026-12-31 07:53",
+  "puntaje": 2,
+  "nivel": "Otros",
+  "temas": [
+   "Seguridad y salud en el trabajo"
+  ],
+  "motivos": [
+   "gratis",
+   "virtual",
+   "inscripción cerrada"
+  ],
+  "horas": null,
+  "inscripcion": "INSCRIPCIONES AQUÍ Nombre del curso: \"La inspección del trabajo en el sector construcción\" Fecha: Del 20 al 29 de octubre de 2025 Contenido: Nociones",
+  "cierre": "2025-10-29",
+  "requisitos": "Dirigido a: Empleadores, supervisores de obras, supervisores de seguridad y salud en el trabajo, miembros de comité de seguridad y salud en el trabajo, funcionarios y servidores de gobiernos locales y regionales y a los trabajadores del régimen de…",
+  "senales": [
+   "curso",
+   "gratuito",
+   "inscripciones",
+   "riesgos laborales",
+   "seguridad y salud en el trabajo",
+   "sst",
+   "virtual"
+  ]
+ },
+ {
+  "url": "https://www.gob.pe/institucion/ensap/noticias/1472261-ensap-pone-en-marcha-programa-de-formacion-para-fortalecer-la-prevencion-y-control-del-cancer-de-mama",
+  "titulo": "ENSAP pone en marcha programa de formación para fortalecer la prevención y control del cáncer de mama",
+  "fuente": "ENSAP",
+  "area": "Salud",
+  "tipo": "Noticia",
+  "horas_texto": 35,
+  "visto_desde": "2026-12-31 07:53",
+  "puntaje": 2,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "gratis",
+   "certificado",
+   "virtual",
+   "35 h",
+   "inscripción cerrada"
+  ],
+  "horas": 35,
+  "inscripcion": "INSCRIPCIONES ABIERTAS El curso estará disponible del 9 de noviembre al 10 de diciembre de 2026 . Las personas interesadas pueden inscribirse gratuita",
+  "cierre": "2026-12-10",
+  "requisitos": "",
+  "senales": [
+   "autoformativ",
+   "capacitación",
+   "constancia",
+   "curso",
+   "escuela",
+   "formación",
+   "gratuita",
+   "inscripciones",
+   "mooc",
+   "virtual"
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/mtpe/noticias/1491927-empieza-el-2027-mejor-preparado-para-el-trabajo-con-los-204-cursos-gratuitos-de-capacita-t-2-0-del-mtpe",
@@ -1753,6 +1799,46 @@
    "gratis"
   ],
   "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/vivienda/campa%C3%B1as/86466-iii-curso-de-extension-universitaria-en-vivienda-y-urbanismo",
+  "titulo": "III Curso de Extensión Universitaria en Vivienda y Urbanismo",
+  "fuente": "MVCS",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "horas_texto": null,
+  "visto_desde": "2026-12-31 07:53",
+  "puntaje": 2,
+  "nivel": "Otros",
+  "temas": [
+   "Agua y saneamiento"
+  ],
+  "motivos": [
+   "gratis",
+   "certificado",
+   "virtual",
+   "largo",
+   "restringido",
+   "inscripción cerrada"
+  ],
+  "horas": null,
+  "inscripcion": "inscripción: Del 01/12/2025 al 14/12/2025",
+  "cierre": "2025-12-14",
+  "requisitos": "¿A quiénes está dirigido? Estudiantes de universidades licenciadas de las carreras de arquitectura, derecho, economía, ingeniería económica, geografía e ingeniería geográfica que cursan el último año académico o su equivalente en ciclos en el 2025. También a…",
+  "senales": [
+   "certificación",
+   "curso",
+   "cursos",
+   "egresados del",
+   "extensión universitaria",
+   "formación",
+   "gratuita",
+   "resultados",
+   "saneamiento",
+   "seminario",
+   "taller",
+   "virtual"
+  ]
  },
  {
   "url": "https://www.gob.pe/institucion/ingemmet/noticias/1480509-ingemmet-brinda-capacitacion-sobre-catastro-y-concesiones-mineras-en-el-distrito-de-yanatile-cusco",
@@ -1841,12 +1927,47 @@
   "horas": null
  },
  {
+  "url": "https://www.gob.pe/institucion/mincetur/campa%C3%B1as/125784-xiv-curso-de-negociaciones-comerciales-internacionales",
+  "titulo": "XIV Curso de Negociaciones Comerciales Internacionales",
+  "fuente": "MINCETUR",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "horas_texto": null,
+  "visto_desde": "2027-01-01 11:24",
+  "puntaje": 2,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "gratis",
+   "certificado",
+   "virtual",
+   "largo",
+   "inscripción cerrada"
+  ],
+  "horas": null,
+  "inscripcion": "inscripción en línea puesta a disposición para los interesados en la Sede Digital del MINCETUR (www.gob.pe/mincetur), entre el 1 y el 31 de octubre de",
+  "cierre": "2026-10-31",
+  "requisitos": "Requisitos de postulación Los estudiantes y egresados interesados en postular al programa deben cumplir con los siguientes requisitos: Pertenecer o haber pertenecido a una universidad peruana, pública o privada. Ser estudiante, de nacionalidad peruana,…",
+  "senales": [
+   "becas",
+   "certificado",
+   "constancia",
+   "curso",
+   "en línea",
+   "escuela",
+   "especialización",
+   "formación",
+   "gratuita",
+   "gratuito",
+   "programa de especialización"
+  ]
+ },
+ {
   "url": "https://www.gob.pe/institucion/mincetur/campa%C3%B1as/145637-02-nuevos-contenidos-academicos-de-seminarios-especializados-accesibles",
   "titulo": "02 nuevos contenidos académicos de seminarios especializados accesibles",
   "fuente": "MINCETUR",
   "area": "Ambiental",
   "tipo": "Campaña",
-  "visto_desde": "2027-01-01 11:24",
   "senales": [
    "aula virtual",
    "curso",
@@ -1859,6 +1980,7 @@
    "áreas naturales protegidas"
   ],
   "horas_texto": null,
+  "visto_desde": "2027-01-01 11:24",
   "puntaje": 1,
   "nivel": "Otros",
   "temas": [
@@ -2092,12 +2214,12 @@
   "fuente": "MINCETUR",
   "area": "Ambiental",
   "tipo": "Campaña",
-  "visto_desde": "2027-01-01 11:24",
   "senales": [
    "seminario",
    "virtual"
   ],
   "horas_texto": null,
+  "visto_desde": "2027-01-01 11:24",
   "puntaje": 1,
   "nivel": "Otros",
   "temas": [],
@@ -2112,13 +2234,13 @@
   "fuente": "MINCETUR",
   "area": "Ambiental",
   "tipo": "Campaña",
-  "visto_desde": "2027-01-01 11:24",
   "senales": [
    "inscripciones",
    "seminario",
    "virtual"
   ],
   "horas_texto": null,
+  "visto_desde": "2027-01-01 11:24",
   "puntaje": 1,
   "nivel": "Otros",
   "temas": [],
@@ -2356,7 +2478,6 @@
   "fuente": "MINCETUR",
   "area": "Ambiental",
   "tipo": "Campaña",
-  "visto_desde": "2027-01-01 11:24",
   "senales": [
    "aula virtual",
    "autoformativ",
@@ -2373,6 +2494,7 @@
    "virtual"
   ],
   "horas_texto": 320,
+  "visto_desde": "2027-01-01 11:24",
   "puntaje": 0,
   "nivel": "Otros",
   "temas": [],
@@ -2584,11 +2706,11 @@
   "fuente": "IIAP",
   "area": "Ambiental",
   "tipo": "Campaña",
-  "visto_desde": "2027-01-01 11:24",
   "senales": [
    "taller"
   ],
   "horas_texto": null,
+  "visto_desde": "2027-01-01 11:24",
   "puntaje": 0,
   "nivel": "Otros",
   "temas": [],
@@ -2737,16 +2859,51 @@
   "horas": null
  },
  {
+  "url": "https://www.itcilo.org/es/courses/curso-distancia-sobre-seguridad-y-salud-en-el-trabajo",
+  "titulo": "Seguridad y salud en el trabajo Curso a distancia sobre seguridad y salud en el trabajo 6 Septiembre 2027–28 Enero 2028 En línea Inglés, Español",
+  "fuente": "OIT Centro de Turín - SST",
+  "area": "SST",
+  "tipo": "Catálogo",
+  "visto_desde": "2026-12-31 08:46",
+  "puntaje": 0,
+  "nivel": "Otros",
+  "temas": [
+   "Seguridad y salud en el trabajo"
+  ],
+  "motivos": [
+   "certificado",
+   "virtual",
+   "pago"
+  ],
+  "horas": null,
+  "inscripcion": "",
+  "cierre": "",
+  "requisitos": "dirigido a organizaciones gubernamentales, de empleadores y de trabajadores que participan en la promoción de la SST en las empresas. El programa también puede ser de interés para otras personas de organismos profesionales o industriales, instituciones de…",
+  "senales": [
+   "certificación",
+   "curso",
+   "cursos",
+   "en línea",
+   "formación",
+   "inscripciones",
+   "precio",
+   "seguridad y salud en el trabajo",
+   "sst",
+   "virtual"
+  ],
+  "horas_texto": null
+ },
+ {
   "url": "https://www.gob.pe/institucion/iiap/campa%C3%B1as/6844-seminario-conocimiento-de-palmeras",
   "titulo": "Seminario Conocimiento de Palmeras",
   "fuente": "IIAP",
   "area": "Ambiental",
   "tipo": "Campaña",
-  "visto_desde": "2027-01-01 11:24",
   "senales": [
    "seminario"
   ],
   "horas_texto": null,
+  "visto_desde": "2027-01-01 11:24",
   "puntaje": 0,
   "nivel": "Otros",
   "temas": [],
@@ -2759,12 +2916,12 @@
   "fuente": "SERVIR",
   "area": "Gestión pública",
   "tipo": "Campaña",
-  "visto_desde": "2027-01-01 11:24",
   "senales": [
    "escuela",
    "seminario"
   ],
   "horas_texto": null,
+  "visto_desde": "2027-01-01 11:24",
   "puntaje": 0,
   "nivel": "Otros",
   "temas": [],
@@ -3291,7 +3448,6 @@
   "fuente": "MINCETUR",
   "area": "Ambiental",
   "tipo": "Campaña",
-  "visto_desde": "2027-01-01 11:24",
   "senales": [
    "proceso finalizado",
    "seminario",
@@ -3299,6 +3455,7 @@
    "áreas naturales protegidas"
   ],
   "horas_texto": null,
+  "visto_desde": "2027-01-01 11:24",
   "puntaje": -1,
   "nivel": "Otros",
   "temas": [
@@ -30163,7 +30320,6 @@
   "fuente": "PRODUCE",
   "area": "Ciencia e innovación",
   "tipo": "Noticia",
-  "visto_desde": "2027-01-01 11:24",
   "senales": [
    "capacitación",
    "culminó",
@@ -30172,6 +30328,7 @@
    "s/ "
   ],
   "horas_texto": null,
+  "visto_desde": "2027-01-01 11:24",
   "puntaje": -8,
   "nivel": "Otros",
   "temas": [],
