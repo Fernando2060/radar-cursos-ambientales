@@ -62,7 +62,7 @@ def enlaces(pagina, base):
     for href, cuerpo in re.findall(r'(?is)<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>', pagina):
         t = texto_plano(cuerpo)
         if t:
-            yield urljoin(base, html.unescape(href)), t
+            yield urljoin(base, html.unescape(href).strip()), t
 
 
 # ---------- lectura de fuentes ----------
