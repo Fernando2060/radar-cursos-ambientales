@@ -33,7 +33,8 @@ en la página de cada entidad.
 ## Uso
 
 ```
-python radar.py                 # búsqueda completa (Python 3.11 o más, sin librerías extra)
+pip install -r requirements.txt  # pypdf, para leer las bases en PDF
+python radar.py                 # búsqueda completa (Python 3.11 o más)
 python radar.py --sin-red       # solo recalcula puntajes
 ```
 
@@ -46,5 +47,5 @@ La búsqueda diaria corre sola con GitHub Actions (`.github/workflows/diario.yml
   en `data/cursos.json` desde la primera búsqueda.
 - El puntaje se basa en palabras: puede subir alguna noticia que no es un curso o dejar
   abajo uno bueno con título poco claro.
-- Vigencia de inscripción y requisitos se toman del texto del anuncio; si no están escritos ahí (por ejemplo, solo en las bases en PDF), la tabla lo indica.
+- Vigencia de inscripción y requisitos se toman del texto del anuncio y, si no están ahí, de hasta dos PDF enlazados en él (bases, brochure, cronograma). Si el dato está en un formulario externo o en un PDF escaneado, la tabla lo indica.
 - Las aulas virtuales (OEFA, CENEPRED, Serfor Educa, ENAP) no se revisan por dentro.

@@ -102,6 +102,58 @@ def items_catalogo(cat):
                "area": cat["area"], "tipo": "Catálogo"}
 
 
+def bajar_bytes(url, maximo=8_000_000):
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=45) as r:
+            datos = r.read(maximo + 1)
+        return datos if len(datos) <= maximo else None
+    except Exception as e:
+        print(f"  ! no se pudo bajar {url}: {e}", file=sys.stderr)
+        return None
+
+
+PDF_PREFERIDOS = re.compile(r"bases|convocatoria|brochure|informaci|cronograma|requisito|curso|programa|"
+                            r"diptico|díptico|triptico|tríptico|lineamientos|extensi", re.I)
+
+
+def pdfs_de(pagina, base, maximo=2):
+    """Enlaces a PDF publicados en el anuncio (bases, brochure, cronograma), los más útiles primero."""
+    vistos, lista = set(), []
+    for href, texto in enlaces(pagina, base):
+        if not re.search(r"\.pdf($|\?)", href, re.I) or href in vistos:
+            continue
+        vistos.add(href)
+        lista.append((0 if PDF_PREFERIDOS.search(href + " " + texto) else 1, href))
+    return [h for _, h in sorted(lista)[:maximo]]
+
+
+def texto_de_pdf(datos, paginas=12):
+    try:
+        from pypdf import PdfReader
+        import io
+        lector = PdfReader(io.BytesIO(datos))
+        partes = [(lector.pages[i].extract_text() or "") for i in range(min(paginas, len(lector.pages)))]
+        return re.sub(r"\s+", " ", " ".join(partes))
+    except Exception as e:  # sin pypdf, PDF escaneado o dañado
+        print(f"  ! no se pudo leer un PDF: {e}", file=sys.stderr)
+        return ""
+
+
+def pdfs_del_anuncio(url):
+    """Texto de las bases en PDF enlazadas desde el anuncio (hasta 2 archivos)."""
+    pag = bajar(url)
+    if not pag:
+        return ""
+    textos = []
+    for h in pdfs_de(pag, url):
+        datos = bajar_bytes(h)
+        if datos:
+            textos.append(texto_de_pdf(datos))
+        time.sleep(0.5)
+    return " ".join(t for t in textos if t)
+
+
 def detalle_gobpe(url):
     pag = bajar(url)
     if not pag:
@@ -221,12 +273,25 @@ def extraer_requisitos(texto):
     return None
 
 
-def analizar_detalle(item, texto, hoy):
+def analizar_detalle(item, texto, hoy, texto_pdf=""):
+    """Saca vigencia de inscripción y requisitos del anuncio; si no están, los busca en sus PDF."""
     t = recortar(texto)
     insc = extraer_inscripcion(t, hoy.year)
+    req = extraer_requisitos(t)
+    origen = []
+    if texto_pdf and not insc:
+        insc = extraer_inscripcion(texto_pdf + " " + t[-30:], hoy.year)
+        if insc:
+            origen.append("inscripción")
+    if texto_pdf and not req:
+        req = extraer_requisitos(texto_pdf)
+        if req:
+            origen.append("requisitos")
     item["inscripcion"] = insc["texto"] if insc else ""
     item["cierre"] = insc["cierre"] if insc else ""
-    item["requisitos"] = extraer_requisitos(t) or ""
+    item["requisitos"] = req or ""
+    item["desde_pdf"] = origen
+    item["pdf_revisado"] = True
 
 
 # ---------- puntaje ----------
@@ -304,6 +369,8 @@ def puntuar(item, crit, anio):
 def celda_inscripcion(it):
     c = it.get("cierre")
     frase = html.escape(it.get("inscripcion") or "")
+    if "inscripción" in it.get("desde_pdf", []):
+        frase += " (según las bases en PDF)"
     if c:
         fecha = dt.date.fromisoformat(c).strftime("%d/%m/%Y")
         if c >= dt.date.today().isoformat():
@@ -311,7 +378,7 @@ def celda_inscripcion(it):
         return f"<span class='ce'>Cerrada el {fecha}</span><div class='f'>{frase}</div>"
     if "requisitos" not in it:
         return "<span class='nd'>Aún no revisado</span>"
-    return "<span class='nd'>Fechas no indicadas en el anuncio; revisa la página</span>"
+    return "<span class='nd'>Fechas no indicadas en el anuncio ni en sus PDF; revisa la página</span>"
 
 
 def pagina_html(items, generado):
@@ -322,7 +389,8 @@ def pagina_html(items, generado):
         filas.append(
             "<tr class='{c}'><td>{p}</td><td><a href='{u}'>{t}</a><div class='m'>{m}</div></td>"
             "<td>{ins}</td><td class='rq'>{rq}</td><td>{f}</td><td>{te}</td><td>{d}</td></tr>".format(
-                ins=celda_inscripcion(it), rq=html.escape(it.get("requisitos") or "No indicados en el anuncio; revisa la página"),
+                ins=celda_inscripcion(it), rq=html.escape((it.get("requisitos") + (" (según las bases en PDF)" if "requisitos" in it.get("desde_pdf", []) else ""))
+                             if it.get("requisitos") else "No indicados en el anuncio ni en sus PDF; revisa la página"),
                 c="muy" if it["nivel"] == "Muy relevante" else "rel", p=it["puntaje"],
                 u=html.escape(it["url"]), t=html.escape(it["titulo"]),
                 m=html.escape(", ".join(it["motivos"])), f=html.escape(it["fuente"]),
@@ -375,7 +443,8 @@ def main():
             continue
         prev = previos.get(it["url"])
         if prev:
-            for k in ("senales", "horas_texto", "visto_desde", "inscripcion", "cierre", "requisitos"):
+            for k in ("senales", "horas_texto", "visto_desde", "inscripcion", "cierre", "requisitos",
+                      "desde_pdf", "pdf_revisado"):
                 if k in prev:
                     it[k] = prev[k]
         else:
@@ -384,7 +453,8 @@ def main():
             # solo se abre el detalle de los anuncios que parecen formativos
             if it["tipo"] != "Catálogo" and leidos < a.max_detalles and any(contiene(tn, p) for p in formativo):
                 it["texto"] = detalle_gobpe(it["url"]); leidos += 1
-                analizar_detalle(it, it["texto"], hoy)
+                pdf = pdfs_del_anuncio(it["url"]) if it["texto"] else ""
+                analizar_detalle(it, it["texto"], hoy, pdf)
                 time.sleep(0.5)
             nuevos.append(it)
         actuales[it["url"]] = puntuar(it, crit, anio)
@@ -399,11 +469,11 @@ def main():
         for it in sorted(actuales.values(), key=lambda x: -x["puntaje"]):
             if leidos >= a.max_detalles or it["nivel"] == "Otros":
                 continue
-            if "requisitos" in it:
+            if it.get("pdf_revisado") or it["tipo"] == "Catálogo":
                 continue
             texto = detalle_gobpe(it["url"]); leidos += 1
             if texto:
-                analizar_detalle(it, texto, hoy)
+                analizar_detalle(it, texto, hoy, pdfs_del_anuncio(it["url"]))
                 it.pop("senales", None)
                 it["texto"] = texto
                 puntuar(it, crit, anio)
