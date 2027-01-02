@@ -9986,6 +9986,38 @@
   "horas": null
  },
  {
+  "url": "https://www.gob.pe/institucion/sunafil/campa%C3%B1as/57794-seminario-sunafil-10-anos",
+  "titulo": "Seminario \"Sunafil 10 años\"",
+  "fuente": "SUNAFIL",
+  "area": "SST",
+  "tipo": "Campaña",
+  "visto_desde": "2027-01-02 13:01",
+  "inscripcion": "Inscripciones aquí Seminario: “Sunafil 10 años: La evolución de la inspección del trabajo en el Perú” Fecha: lunes 01 de abril Hora: 15:00- 17:30 hora",
+  "cierre": "2024-04-01",
+  "requisitos": "",
+  "desde_pdf": [],
+  "lleno": false,
+  "permanente": false,
+  "revisado_v": 2,
+  "senales": [
+   "campaña finalizada",
+   "constancia",
+   "inscripciones",
+   "seminario"
+  ],
+  "horas_texto": 30,
+  "puntaje": -5,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "certificado",
+   "cerrado",
+   "30 h",
+   "inscripción cerrada"
+  ],
+  "horas": 30
+ },
+ {
   "url": "https://www.gob.pe/institucion/igp/campa%C3%B1as/74580-sistema-de-gestion-de-seguridad-de-la-informacion",
   "titulo": "Sistema de Gestión de Seguridad de la Información",
   "fuente": "IGP",
@@ -10825,6 +10857,21 @@
   "horas": null
  },
  {
+  "url": "https://www.gob.pe/institucion/essalud/noticias/1493959-adolescente-de-14-anos-rescatado-del-mar-inicia-el-2027-junto-a-su-familia-tras-superar-grave-emergencia-en-essalud",
+  "titulo": "Adolescente de 14 años rescatado del mar inicia el 2027 junto a su familia tras superar grave emergencia en EsSalud",
+  "fuente": "EsSalud",
+  "area": "Salud",
+  "tipo": "Noticia",
+  "visto_desde": "2027-01-02 13:01",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
   "url": "https://www.gob.pe/institucion/otass/campa%C3%B1as/141774-agenda-territorial-mas-inversion-para-fortalecer-a-las-eps",
   "titulo": "Agenda territorial: más inversión para fortalecer a las EPS",
   "fuente": "OTASS",
@@ -11435,6 +11482,21 @@
   "horas": null
  },
  {
+  "url": "https://www.gob.pe/institucion/vivienda/noticias/1493926-arequipa-ministro-de-vivienda-coordina-con-nuevos-alcaldes-de-atico-y-caraveli-acciones-para-reforzar-atencion-a-afectados-por-huaicos",
+  "titulo": "Arequipa: Ministro de Vivienda coordina con nuevos alcaldes de Atico y Caravelí acciones para reforzar atención a afectados por huaicos",
+  "fuente": "MVCS",
+  "area": "Ambiental",
+  "tipo": "Noticia",
+  "visto_desde": "2027-01-02 13:01",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
   "url": "https://www.gob.pe/institucion/vivienda/noticias/1493898-arequipa-ministro-de-vivienda-llego-a-atico-y-quebrada-honda-donde-permanecen-atrapados-decenas-de-buses-por-bloqueo-de-panamericana-sur",
   "titulo": "Arequipa: Ministro de Vivienda llegó a Atico y Quebrada Honda donde permanecen atrapados decenas de buses por bloqueo de Panamericana Sur",
   "fuente": "MVCS",
@@ -11618,9 +11680,9 @@
   "horas": null
  },
  {
-  "url": "https://www.gob.pe/institucion/vivienda/noticias/1491997-aumenta-a-38-la-flota-de-camiones-cisterna-para-abastecer-de-agua-en-piura-castilla-y-veintiseis-de-octubre",
+  "url": "https://www.gob.pe/institucion/otass/noticias/1491984-aumenta-a-38-la-flota-de-camiones-cisterna-para-abastecer-de-agua-en-piura-castilla-y-veintiseis-de-octubre",
   "titulo": "Aumenta a 38 la flota de camiones cisterna para abastecer de agua en Piura, Castilla y Veintiséis de Octubre",
-  "fuente": "MVCS",
+  "fuente": "OTASS",
   "area": "Ambiental",
   "tipo": "Noticia",
   "senales": [],
@@ -11635,9 +11697,9 @@
   "horas": null
  },
  {
-  "url": "https://www.gob.pe/institucion/otass/noticias/1491984-aumenta-a-38-la-flota-de-camiones-cisterna-para-abastecer-de-agua-en-piura-castilla-y-veintiseis-de-octubre",
+  "url": "https://www.gob.pe/institucion/vivienda/noticias/1491997-aumenta-a-38-la-flota-de-camiones-cisterna-para-abastecer-de-agua-en-piura-castilla-y-veintiseis-de-octubre",
   "titulo": "Aumenta a 38 la flota de camiones cisterna para abastecer de agua en Piura, Castilla y Veintiséis de Octubre",
-  "fuente": "OTASS",
+  "fuente": "MVCS",
   "area": "Ambiental",
   "tipo": "Noticia",
   "senales": [],
@@ -16035,6 +16097,21 @@
   "horas": null
  },
  {
+  "url": "https://www.gob.pe/institucion/mtpe/noticias/1493953-el-nino-ministerio-de-trabajo-crea-ventanilla-de-denuncias-para-prevenir-abusos-laborales-en-todo-el-pais",
+  "titulo": "El Niño: Ministerio de Trabajo crea ventanilla de denuncias para prevenir abusos laborales en todo el país",
+  "fuente": "MTPE",
+  "area": "SST",
+  "tipo": "Noticia",
+  "visto_desde": "2027-01-02 13:01",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
   "url": "https://www.gob.pe/institucion/otass/campa%C3%B1as/145755-el-agua-de-todos-el-futuro-tambien",
   "titulo": "El agua de todos, el futuro también",
   "fuente": "OTASS",
@@ -16466,6 +16543,21 @@
   "senales": [],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/minem/noticias/1493944-entro-en-vigor-la-declaracion-de-emergencia-del-sistema-electrico-minem-exhorta-a-la-ciudadania-a-hacer-un-uso-eficiente-de-la-energia",
+  "titulo": "Entró en vigor la declaración de emergencia del sistema eléctrico: MINEM exhorta a la ciudadanía a hacer un uso eficiente de la energía",
+  "fuente": "MINEM",
+  "area": "Ambiental",
+  "tipo": "Noticia",
+  "visto_desde": "2027-01-02 13:01",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
@@ -18830,6 +18922,21 @@
   "senales": [],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/essalud/campa%C3%B1as/53707-implementacion-de-la-segunda-etapa-de-cas-covid-en-el-marco-de-la-ley-n-31539",
+  "titulo": "Implementación de la segunda etapa de CAS COVID en el marco de la Ley n° 31539",
+  "fuente": "EsSalud",
+  "area": "Salud",
+  "tipo": "Campaña",
+  "visto_desde": "2027-01-02 13:01",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
@@ -21211,6 +21318,21 @@
   "horas": null
  },
  {
+  "url": "https://www.gob.pe/institucion/oefa/noticias/1493935-minam-oefa-continua-supervisiones-en-relleno-sanitario-de-pongor-en-ancash-y-botadero-de-jaquira-en-cusco",
+  "titulo": "MINAM: OEFA continúa supervisiones en relleno sanitario de Pongor en Áncash y botadero de Jaquira en Cusco",
+  "fuente": "OEFA",
+  "area": "Ambiental",
+  "tipo": "Noticia",
+  "visto_desde": "2027-01-02 13:01",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
   "url": "https://www.gob.pe/institucion/oefa/noticias/1492124-minam-oefa-impulsa-instalacion-de-mesas-de-trabajo-interinstitucionales-en-regiones-para-garantizar-continuidad-del-servicio-de-limpieza",
   "titulo": "MINAM: OEFA impulsa instalación de mesas de trabajo interinstitucionales en regiones para garantizar continuidad del servicio de limpieza",
   "fuente": "OEFA",
@@ -21477,6 +21599,21 @@
   "horas": null
  },
  {
+  "url": "https://www.gob.pe/institucion/minem/noticias/1493942-minem-adopta-acciones-para-garantizar-suministro-de-combustibles-en-el-norte-y-sur-del-pais",
+  "titulo": "MINEM adopta acciones para garantizar suministro de combustibles en el norte y sur del país",
+  "fuente": "MINEM",
+  "area": "Ambiental",
+  "tipo": "Noticia",
+  "visto_desde": "2027-01-02 13:01",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
   "url": "https://www.gob.pe/institucion/minem/noticias/1491703-minem-destaca-el-potencial-gasifero-de-candamo-para-fortalecer-la-seguridad-energetica-del-pais",
   "titulo": "MINEM destaca el potencial gasífero de Candamo para fortalecer la seguridad energética del país",
   "fuente": "MINEM",
@@ -21553,6 +21690,21 @@
   "senales": [],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/minem/noticias/1493943-minem-incorpora-a-mineros-ex-reinfo-vigentes-al-plazo-de-adecuacion-de-la-ley-mape",
+  "titulo": "MINEM incorpora a mineros (ex REINFO vigentes) al plazo de adecuación de la Ley MAPE",
+  "fuente": "MINEM",
+  "area": "Ambiental",
+  "tipo": "Noticia",
+  "visto_desde": "2027-01-02 13:01",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
@@ -22712,6 +22864,21 @@
   "horas": null
  },
  {
+  "url": "https://www.gob.pe/institucion/minsa/noticias/1493920-minsa-da-la-bienvenida-a-los-primeros-bebes-del-2027-en-la-maternidad-de-lima",
+  "titulo": "Minsa da la bienvenida a los primeros bebés del 2027 en la Maternidad de Lima",
+  "fuente": "MINSA",
+  "area": "Salud",
+  "tipo": "Noticia",
+  "visto_desde": "2027-01-02 13:01",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
   "url": "https://www.gob.pe/institucion/minsa/noticias/1492209-minsa-exhorta-a-municipios-a-restringir-el-acceso-a-playas-con-presencia-de-animales-marinos-muertos",
   "titulo": "Minsa exhorta a municipios a restringir el acceso a playas con presencia de animales marinos muertos",
   "fuente": "MINSA",
@@ -22869,6 +23036,21 @@
   "senales": [],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/minsa/noticias/1493921-minsa-siete-pacientes-tendran-una-nueva-oportunidad-de-vida-gracias-a-la-donacion-de-organos-y-tejidos",
+  "titulo": "Minsa: siete pacientes tendrán una nueva oportunidad de vida gracias a la donación de órganos y tejidos",
+  "fuente": "MINSA",
+  "area": "Salud",
+  "tipo": "Noticia",
+  "visto_desde": "2027-01-02 13:01",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
@@ -23422,6 +23604,21 @@
   "area": "Ambiental",
   "tipo": "Noticia",
   "visto_desde": "2027-01-01 11:24",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/minem/noticias/1493941-nueva-ley-de-la-pequena-mineria-y-mineria-artesanal-ley-mape-entra-en-vigencia-hoy-con-reglas-claras-para-su-adecuacion",
+  "titulo": "Nueva Ley de la Pequeña Minería y Minería Artesanal (Ley MAPE) entra en vigencia hoy con reglas claras para su adecuación",
+  "fuente": "MINEM",
+  "area": "Ambiental",
+  "tipo": "Noticia",
+  "visto_desde": "2027-01-02 13:01",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
@@ -24657,6 +24854,21 @@
   "senales": [],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/produce/noticias/1493939-peru-inicia-el-2027-con-cuotas-pesqueras-por-mas-de-605-mil-toneladas-para-ocho-recursos-hidrobiologicos",
+  "titulo": "Perú inicia el 2027 con cuotas pesqueras por más de 605 mil toneladas para ocho recursos hidrobiológicos",
+  "fuente": "PRODUCE",
+  "area": "Ciencia e innovación",
+  "tipo": "Noticia",
+  "visto_desde": "2027-01-02 13:01",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
@@ -26720,6 +26932,21 @@
   "senales": [],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/senamhi/noticias/1493529-senamhi-aporta-criterios-tecnicos-para-una-navegacion-fluvial-mas-segura-en-la-amazonia-peruana",
+  "titulo": "SENAMHI aporta criterios técnicos para una navegación fluvial más segura en la Amazonía peruana",
+  "fuente": "SENAMHI",
+  "area": "Ambiental",
+  "tipo": "Noticia",
+  "visto_desde": "2027-01-02 13:01",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
@@ -29255,6 +29482,21 @@
   "horas": null
  },
  {
+  "url": "https://www.gob.pe/institucion/minam/noticias/1493718-verano-2027-minam-te-recomienda-como-disfrutar-de-las-playas-cuidando-el-ambiente",
+  "titulo": "Verano 2027: MINAM te recomienda cómo disfrutar de las playas cuidando el ambiente",
+  "fuente": "MINAM",
+  "area": "Ambiental",
+  "tipo": "Noticia",
+  "visto_desde": "2027-01-02 13:01",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
   "url": "https://www.gob.pe/institucion/mincetur/noticias/1492259-viaja-seguro-mincetur-pone-a-disposicion-un-directorio-de-82-puntos-de-atencion-al-turista-en-todo-el-pais",
   "titulo": "Viaja seguro: Mincetur pone a disposición un directorio de 82 puntos de atención al turista en todo el país",
   "fuente": "MINCETUR",
@@ -30052,6 +30294,21 @@
   "senales": [],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "puntaje": -6,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso"
+  ],
+  "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/mincetur/noticias/1493919-peru-exporta-talento-mincetur-presenta-guia-para-llevar-los-servicios-de-las-mipymes-al-mundo",
+  "titulo": "¡Perú exporta talento! Mincetur presenta guía para llevar los servicios de las mipymes al mundo",
+  "fuente": "MINCETUR",
+  "area": "Ambiental",
+  "tipo": "Noticia",
+  "visto_desde": "2027-01-02 13:01",
   "puntaje": -6,
   "nivel": "Otros",
   "temas": [],
@@ -32182,6 +32439,22 @@
   "horas": null
  },
  {
+  "url": "https://www.gob.pe/institucion/ana/noticias/1493951-ana-cerro-el-2026-con-51-intervenciones-hidraulicas-culminadas-y-12-barreras-dinamicas-para-proteger-a-la-poblacion-frente-a-el-nino",
+  "titulo": "ANA cerró el 2026 con 51 intervenciones hidráulicas culminadas y 12 barreras dinámicas para proteger a la población frente a El Niño",
+  "fuente": "ANA",
+  "area": "Ambiental",
+  "tipo": "Noticia",
+  "visto_desde": "2027-01-02 13:01",
+  "puntaje": -11,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso",
+   "edición pasada"
+  ],
+  "horas": null
+ },
+ {
   "url": "https://www.gob.pe/institucion/senace/campa%C3%B1as/3120-abre-puertas-2020",
   "titulo": "Abre Puertas 2020",
   "fuente": "SENACE",
@@ -32981,6 +33254,22 @@
   ],
   "horas_texto": null,
   "visto_desde": "2026-12-31 07:53",
+  "puntaje": -11,
+  "nivel": "Otros",
+  "temas": [],
+  "motivos": [
+   "no parece un curso",
+   "edición pasada"
+  ],
+  "horas": null
+ },
+ {
+  "url": "https://www.gob.pe/institucion/mincetur/campa%C3%B1as/13380-concurso-nacional-medalla-joaquin-lopez-antay-2022",
+  "titulo": "Concurso Nacional “Medalla Joaquín López Antay 2022”",
+  "fuente": "MINCETUR",
+  "area": "Ambiental",
+  "tipo": "Campaña",
+  "visto_desde": "2027-01-02 13:01",
   "puntaje": -11,
   "nivel": "Otros",
   "temas": [],
